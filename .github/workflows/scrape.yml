@@ -1,0 +1,49 @@
+name: 每日抓取
+
+on:
+  schedule:
+    - cron: "17 2 * * *"   # UTC 02:17 = 台灣時間 10:17
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: scrape
+  cancel-in-progress: false
+
+jobs:
+  scrape:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: 配對邏輯測試
+        run: python -m unittest discover -s scraper -v
+
+      - name: 抓取所有品牌
+        id: scrape
+        continue-on-error: true   # 部分品牌失敗時，成功品牌的資料仍要 commit
+        run: python scraper/scrape.py
+
+      - name: Commit 資料檔與快取
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/data scraper/cache
+          if git diff --cached --quiet; then
+            echo "無變動，不 commit"
+          else
+            git commit -m "data: $(date -u +%Y-%m-%dT%H:%MZ)"
+            git push
+          fi
+
+      - name: 抓取失敗則標示 workflow 失敗
+        if: steps.scrape.outcome == 'failure'
+        run: |
+          echo "::error::有品牌抓取失敗（已保留該品牌上一次的資料檔），請看「抓取所有品牌」步驟的輸出"
+          exit 1

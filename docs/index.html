@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src https: data:; connect-src 'self' https://api.github.com https://open.er-api.com; script-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'">
+<title>UNIQLO／GU 台日比價</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>台日比價</h1>
+  <div class="seg" id="brands" role="group" aria-label="品牌"></div>
+  <span id="syncStatus" class="sync"></span>
+  <button id="openSettings" type="button">設定</button>
+</header>
+
+<section class="toolbar">
+  <input id="q" type="search" placeholder="🔍 搜尋商品名稱或編號（例：491160）" autocomplete="off" aria-label="搜尋">
+  <div class="seg" id="views" role="group" aria-label="檢視">
+    <button type="button" data-view="cmp">台日比價 <span id="nCmp"></span></button>
+    <button type="button" data-view="jp">僅日本 <span id="nJp"></span></button>
+  </div>
+  <select id="gender" aria-label="性別"></select>
+  <select id="sale" aria-label="特價狀態">
+    <option value="">特價：全部</option>
+    <option value="tw">台灣特價</option>
+    <option value="jp">日本特價</option>
+    <option value="none">皆無特價</option>
+  </select>
+  <select id="sort" aria-label="排序">
+    <option value="jpCheap">排序：日本便宜幅度</option>
+    <option value="twCheap">排序：台灣便宜幅度</option>
+    <option value="tw">排序：台灣價（低→高）</option>
+    <option value="jp">排序：日本價（低→高）</option>
+  </select>
+  <label><input id="jpCheaper" type="checkbox"> 只看日本較便宜</label>
+  <label><input id="favOnly" type="checkbox"> 只看收藏（<span id="nFav">0</span>）</label>
+</section>
+
+<p id="msg" class="msg" hidden></p>
+<p id="count" class="count"></p>
+<main id="list" class="grid"></main>
+<div id="more"></div>
+
+<footer id="footer"></footer>
+
+<dialog id="settings">
+  <form method="dialog" id="settingsForm">
+    <h2>設定</h2>
+    <fieldset>
+      <legend>匯率</legend>
+      <label>手動覆寫 1 日圓 = ? 台幣（留空＝自動）
+        <input id="rateOverride" type="number" step="0.0001" min="0.01" max="1" inputmode="decimal">
+      </label>
+    </fieldset>
+    <fieldset>
+      <legend>收藏跨裝置同步（GitHub 私人 repo）</legend>
+      <label>owner（帳號）<input id="ghOwner" autocomplete="off" spellcheck="false"></label>
+      <label>repo 名稱<input id="ghRepo" autocomplete="off" spellcheck="false"></label>
+      <label>權杖（fine-grained，只授權收藏 repo 的 Contents 讀寫）
+        <input id="ghToken" type="password" autocomplete="off" spellcheck="false">
+      </label>
+      <p class="hint">權杖只存在這台裝置的瀏覽器，只會送往 api.github.com。未設定時收藏為單機。</p>
+      <button id="makeLink" type="button">產生設定連結</button>
+      <button id="clearToken" type="button" class="danger">清除此裝置的權杖</button>
+      <div id="linkBox" hidden>
+        <p class="hint warn">在另一台裝置打開這條連結即可完成設定。連結內含權杖，等同鑰匙：只傳給自己，用完請刪掉訊息。</p>
+        <input id="setupLink" readonly aria-label="設定連結">
+        <button id="copyLink" type="button">複製連結</button> <span id="copyMsg" class="hint"></span>
+      </div>
+    </fieldset>
+    <p id="settingsErr" class="msg" hidden></p>
+    <div class="actions">
+      <button type="button" id="closeSettings">取消</button>
+      <button type="submit" id="saveSettings" class="primary">儲存</button>
+    </div>
+  </form>
+</dialog>
+
+<script src="app.js"></script>
+</body>
+</html>
