@@ -1,7 +1,7 @@
 'use strict';
 /* UNIQLO／GU 台日比價 — 純前端，無第三方腳本。所有來自資料檔的文字輸出前一律經 esc() 跳脫。 */
 
-const VERSION = '0.4.0';
+const VERSION = '0.5.0';
 const BRANDS = { uniqlo: 'UNIQLO', gu: 'GU' };
 const TAX = 1.1;            // 日本消費稅 10%
 const PAGE = 60;            // 每批渲染卡片數
@@ -87,16 +87,20 @@ async function loadBrand(brand) {
   state.data[brand] = { raw, items: toItems(raw, brand) };
 }
 
+/** 主要比較基準：'ex' 免稅（預設）｜'in' 含稅。存在此裝置。 */
+const getBasis = () => (store.get('basis', 'ex') === 'in' ? 'in' : 'ex');
+
+/** 每款算出含稅、免稅兩個情境（日圓、台幣、與台灣價差）；main 為主要比較基準，alt 為另一個。 */
 function calc(it, rate) {
   const jpy = it.jp.price;
-  const ex = Math.round(jpy / TAX);
-  const c = { jpy, ex, twd: Math.round(jpy * rate), exTwd: Math.round(ex * rate) };
-  if (it.tw) {
-    const p = it.tw.price;
-    c.d = p - c.twd; c.pct = c.d / p;
-    c.dEx = p - c.exTwd; c.pctEx = c.dEx / p;
-  }
-  return c;
+  const p = it.tw ? it.tw.price : null;
+  const scene = (label, y) => {
+    const twd = Math.round(y * rate);
+    return p == null ? { label, yen: y, twd } : { label, yen: y, twd, d: p - twd, pct: (p - twd) / p };
+  };
+  const inc = scene('含稅', jpy);
+  const ex = scene('免稅', Math.round(jpy / TAX));
+  return getBasis() === 'ex' ? { jpy, main: ex, alt: inc } : { jpy, main: inc, alt: ex };
 }
 
 /* ---------- 收藏（本機＋GitHub 同步） ---------- */
@@ -230,14 +234,14 @@ function applyFilters() {
     if (sale === 'none' && (twSale || jpSale)) continue;
     if (favOnly && !isFav(it.key)) continue;
     const c = calc(it, rate);
-    if (jpCheaper && !(c.d > 0)) continue;       // 僅日本商品沒有價差，一併排除
+    if (jpCheaper && !(c.main.d > 0)) continue;  // 依主要比較基準；僅日本商品沒有價差，一併排除
     out.push({ it, c });
   }
   const sort = $('#sort').value;
   const num = (v, missing) => (typeof v === 'number' ? v : missing);
   const keyOf = {
-    jpCheap: (x) => -num(x.c.pct, -Infinity),
-    twCheap: (x) => num(x.c.pct, Infinity),
+    jpCheap: (x) => -num(x.c.main.pct, -Infinity),
+    twCheap: (x) => num(x.c.main.pct, Infinity),
     tw: (x) => num(x.it.tw?.price, Infinity),
     jp: (x) => x.c.jpy,
   }[sort];
@@ -247,15 +251,16 @@ function applyFilters() {
 
 const SALE_TEXT = { limited: '期間限定', discount: '降價' };
 
-function diffLine(label, d, pct) {
-  const p = (Math.abs(pct) * 100).toFixed(1) + '%';
-  if (d > 0) return `<div class="cheap">${label}：日本便宜 ${nt(d)}（${p}）</div>`;
-  if (d < 0) return `<div class="dear">${label}：台灣便宜 ${nt(-d)}（${p}）</div>`;
-  return `<div>${label}：同價</div>`;
+function diffText(sc) {
+  const p = (Math.abs(sc.pct) * 100).toFixed(1) + '%';
+  if (sc.d > 0) return { cls: 'cheap', text: `日本便宜 ${nt(sc.d)}（${p}）` };
+  if (sc.d < 0) return { cls: 'dear', text: `台灣便宜 ${nt(-sc.d)}（${p}）` };
+  return { cls: '', text: '同價' };
 }
 
 function cardHtml({ it, c }, showKind) {
   const { tw, jp } = it;
+  const { main, alt } = c;
   const img = safeUrl(tw?.img) || safeUrl(jp.img);
   let twHtml = '<div class="tw"><span class="lbl">台灣</span> —（台灣官網無此款）</div>';
   if (tw) {
@@ -264,9 +269,11 @@ function cardHtml({ it, c }, showKind) {
       + (tw.origin ? `<s>${nt(tw.origin)}</s>` : '')
       + (tw.sale ? `<span class="tag">${esc(SALE_TEXT[tw.sale.type] || '特價')}${esc(until)}</span>` : '') + '</div>';
   }
-  // 部分顏色降價時日本官網拆成多個價格組：三欄與價差以「顏色數最多」那組計，另標示其他顏色的價格
+  // 部分顏色降價時日本官網拆成多個價格組：以「顏色數最多」那組比較，另標示其他顏色的含稅價
   const other = [jp.minPrice < jp.price && yen(jp.minPrice), jp.maxPrice > jp.price && yen(jp.maxPrice)].filter(Boolean);
-  const range = other.length ? `<span>多數色；部分色 ${other.join('、')}</span>` : '';
+  const range = other.length ? `<div class="note">以多數顏色的價格計；部分色含稅 ${other.join('、')}</div>` : '';
+  const md = tw ? diffText(main) : null;
+  const ad = tw ? diffText(alt) : null;
   const links = [tw && safeUrl(tw.url) && `<a href="${esc(tw.url)}" target="_blank" rel="noopener noreferrer">台灣官網</a>`,
     safeUrl(jp.url) && `<a href="${esc(jp.url)}" target="_blank" rel="noopener noreferrer">日本官網</a>`].filter(Boolean).join('');
   return `<article class="card">
@@ -278,13 +285,10 @@ ${showKind ? `<span class="badge">${it.kind === 'cmp' ? '台日比價' : '僅日
 ${tw ? `<p class="jpname">${esc(jp.name)}</p>` : ''}
 <p class="codes">${tw ? '台 ' + esc(it.code) + '・' : ''}日 ${esc(jp.id)}${jp.codes?.length > 1 ? '（' + esc(jp.codes.join('、')) + '）' : ''}</p>
 ${twHtml}
-<div><span class="lbl">日本</span>${jp.sale ? ` <span class="tag">${esc(SALE_TEXT[jp.sale.type] || '特價')}</span>` : ''}</div>
-<div class="jp3">
-<div><small>日圓含稅</small><b>${yen(c.jpy)}</b>${range}</div>
-<div><small>換算台幣</small><b>${nt(c.twd)}</b></div>
-<div><small>未稅</small><b>${yen(c.ex)}</b><span>${nt(c.exTwd)}</span></div>
-</div>
-${tw ? `<div class="diff">${diffLine('對含稅', c.d, c.pct)}${diffLine('對未稅', c.dEx, c.pctEx)}</div>` : ''}
+<div class="jp"><span class="lbl">日本${main.label}</span> <b>${nt(main.twd)}</b> <span class="lbl">${yen(main.yen)}</span>${jp.sale ? ` <span class="tag">${esc(SALE_TEXT[jp.sale.type] || '特價')}</span>` : ''}</div>
+${md ? `<div><span class="verdict ${md.cls}">${md.text}</span></div>` : ''}
+<div class="alt">${alt.label} ${yen(alt.yen)} ≈ ${nt(alt.twd)}${ad ? '，' + ad.text : ''}</div>
+${range}
 <div class="links">${links}</div>
 </div></article>`;
 }
@@ -322,7 +326,7 @@ function renderSummary() {
   const r = rateInfo();
   const searching = !!$('#q').value.trim();
   const n = state.shown.length;
-  const count = !d ? '' : `${searching ? '搜尋（含僅日本）' : state.view === 'cmp' ? '台日比價' : '僅日本'}：符合 ${n.toLocaleString('en-US')} 款`
+  const count = !d ? '' : `${searching ? '搜尋（含僅日本）' : state.view === 'cmp' ? '台日比價' : '僅日本'}：符合 ${n.toLocaleString('en-US')} 款（以${getBasis() === 'ex' ? '免稅' : '含稅'}價比較）`
     + (n ? '' : '。沒有符合條件的商品（僅日本商品無價差，「只看日本較便宜」會排除它們）');
   const stale = d && Date.now() - new Date(d.raw.updatedAt).getTime() > STALE_MS;
   const dataChip = d
@@ -350,7 +354,8 @@ function openInfo() {
     ['目前匯率', r ? `1 日圓 = ${r.value} 台幣` : '—（資料不足）'],
     ['匯率來源', r ? r.label : '—'],
     ...(r?.warn ? [['匯率警示', r.warn]] : []),
-    ['未稅價', '含稅價 ÷ 1.1，四捨五入到整數'],
+    ['主要比較基準', (getBasis() === 'ex' ? '免稅價' : '含稅價') + '（可在「設定」切換；排序與「只看日本較便宜」跟著它）'],
+    ['免稅價', '含稅價 ÷ 1.1，四捨五入到整數。同一店舖單日購物未稅滿 ¥5,000 才適用'],
     ['價差', '台灣售價 − 日本換算價；百分比的分母為台灣售價'],
     ['日本多種價格', '部分顏色降價的款式，以顏色數最多的價格比較'],
     ['版本', 'v' + VERSION],
@@ -391,6 +396,7 @@ async function switchBrand(brand) {
 function openSettings() {
   const manual = store.get('rateOverride', null);
   $('#rateOverride').value = manual ?? '';
+  $('#basis').value = getBasis();
   $('#ghOwner').value = sync.cfg?.owner || '';
   $('#ghRepo').value = sync.cfg?.repo || '';
   $('#ghToken').value = '';
@@ -413,6 +419,7 @@ function saveSettings(ev) {
   if (any && !(owner && repo && token)) return fail('同步需同時填寫 owner、repo 與權杖（或三者皆留空）');
   if (any && !(/^[\w.-]+$/.test(owner) && /^[\w.-]+$/.test(repo))) return fail('owner／repo 只能含英數字、-、_、.');
   if (rv) store.set('rateOverride', Number(rv)); else store.del('rateOverride');
+  store.set('basis', $('#basis').value === 'in' ? 'in' : 'ex');
   if (any) { sync.cfg = { owner, repo, token }; store.set('gh', sync.cfg); } else { sync.cfg = null; store.del('gh'); }
   sync.sha = null; sync.stopped = false;
   $('#settings').close();

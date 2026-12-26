@@ -58,6 +58,15 @@
   <form method="dialog" id="settingsForm">
     <h2>設定</h2>
     <fieldset>
+      <legend>主要比較基準</legend>
+      <label>卡片放大顯示、排序與「只看日本較便宜」所依據的日本價
+        <select id="basis">
+          <option value="ex">免稅價（預設；同店單日未稅滿 ¥5,000 適用）</option>
+          <option value="in">含稅價</option>
+        </select>
+      </label>
+    </fieldset>
+    <fieldset>
       <legend>匯率</legend>
       <label>手動覆寫 1 日圓 = ? 台幣（留空＝自動）
         <input id="rateOverride" type="number" step="0.0001" min="0.01" max="1" inputmode="decimal">
