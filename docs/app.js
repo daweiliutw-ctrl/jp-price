@@ -1,7 +1,7 @@
 'use strict';
 /* UNIQLO／GU 台日比價 — 純前端，無第三方腳本。所有來自資料檔的文字輸出前一律經 esc() 跳脫。 */
 
-const VERSION = '0.2.0';
+const VERSION = '0.3.0';
 const BRANDS = { uniqlo: 'UNIQLO', gu: 'GU' };
 const TAX = 1.1;            // 日本消費稅 10%
 const PAGE = 60;            // 每批渲染卡片數
@@ -263,8 +263,9 @@ function cardHtml({ it, c }, showKind) {
       + (tw.origin ? `<s>${nt(tw.origin)}</s>` : '')
       + (tw.sale ? `<span class="tag">${esc(SALE_TEXT[tw.sale.type] || '特價')}${esc(until)}</span>` : '') + '</div>';
   }
-  // 部分顏色降價時日本官網拆成多個價格組：三欄與價差以最低價計，另標示價格範圍
-  const range = jp.maxPrice > jp.price ? `<span>最低價；部分色 ${yen(jp.maxPrice)}</span>` : '';
+  // 部分顏色降價時日本官網拆成多個價格組：三欄與價差以「顏色數最多」那組計，另標示其他顏色的價格
+  const other = [jp.minPrice < jp.price && yen(jp.minPrice), jp.maxPrice > jp.price && yen(jp.maxPrice)].filter(Boolean);
+  const range = other.length ? `<span>多數色；部分色 ${other.join('、')}</span>` : '';
   const links = [tw && safeUrl(tw.url) && `<a href="${esc(tw.url)}" target="_blank" rel="noopener noreferrer">台灣官網</a>`,
     safeUrl(jp.url) && `<a href="${esc(jp.url)}" target="_blank" rel="noopener noreferrer">日本官網</a>`].filter(Boolean).join('');
   return `<article class="card">

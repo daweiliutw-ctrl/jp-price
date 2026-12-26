@@ -40,7 +40,7 @@ MAX_DETAIL_FAIL = 0.05  # 詳情抓取失敗比例上限
 CODE_RE = re.compile(r"(?<!\d)\d{6}(?!\d)")
 NAME_CODE_RE = re.compile(r"[\s/]*(?<!\d)\d{6}(?!\d)")
 JP_GENDER = {"WOMEN": "女裝", "MEN": "男裝", "KIDS": "童裝", "BABY": "新生兒/嬰幼兒", "UNISEX": "男女適穿",
-             "ユニセックス": "男女適穿"}
+             "ユニセックス": "男女適穿", "男女兼用": "男女適穿"}
 
 
 def log(msg):
@@ -106,15 +106,20 @@ def jp_price(it):
 
 
 def merge_price_groups(rows):
-    """同一 productId 的多個 priceGroup 併成一筆：取最低價那組為代表，另記最高價。
+    """同一 productId 的多個 priceGroup 併成一筆：取「顏色數最多」那組為代表（同數取較高價，
+    避免高估日本便宜幅度），另記全部價格組的最低價與最高價。
 
-    回傳 {productId: (item, maxPrice)}；全無價格的商品不收。
+    回傳 {productId: (item, minPrice, maxPrice)}；全無價格的商品不收。
     """
     groups = {}
     for (pid, _), it in rows.items():
         if jp_price(it) is not None:
             groups.setdefault(pid, []).append(it)
-    return {pid: (min(g, key=jp_price), max(jp_price(i) for i in g)) for pid, g in groups.items()}
+    return {
+        pid: (max(g, key=lambda i: (len(i.get("colors") or []), jp_price(i))),
+              min(jp_price(i) for i in g), max(jp_price(i) for i in g))
+        for pid, g in groups.items()
+    }
 
 
 def fetch_tw_list(brand):
@@ -271,7 +276,7 @@ def tw_record(brand, p):
     }
 
 
-def jp_record(brand, it, max_price, codes, limited_ids, discount_ids):
+def jp_record(brand, it, min_price, max_price, codes, limited_ids, discount_ids):
     main = (it.get("images") or {}).get("main") or {}
     img = (main.get(it.get("representativeColorDisplayCode")) or next(iter(main.values()), {})).get("image")
     pid = it["productId"]
@@ -282,6 +287,7 @@ def jp_record(brand, it, max_price, codes, limited_ids, discount_ids):
         "codes": codes,
         "name": it.get("name"),
         "price": jp_price(it),
+        "minPrice": min_price,
         "maxPrice": max_price,
         "sale": sale,
         "url": f"{brand['site']}/jp/ja/products/{pid}/{it['priceGroup']}",
@@ -304,7 +310,7 @@ def run_brand(key, rate):
     log(f"[{key}] 抓日本清單…")
     jp_rows = fetch_jp_list(brand)
     jp_merged = merge_price_groups(jp_rows)
-    jp_items = {pid: it for pid, (it, _) in jp_merged.items()}
+    jp_items = {pid: v[0] for pid, v in jp_merged.items()}
     if len(jp_items) < len({pid for pid, _ in jp_rows}) * MIN_COVERAGE:
         raise RuntimeError(f"日本商品無價格者過多：{len(jp_items)}/{len({pid for pid, _ in jp_rows})}")
     limited_ids = set(fetch_jp_list(brand, "limitedOffer"))
@@ -315,8 +321,9 @@ def run_brand(key, rate):
     cache, failed = fetch_l1ids(brand, key, jp_items)
 
     jp_recs = {}
-    for pid, (it, max_price) in jp_merged.items():
-        jp_recs[pid] = (it, jp_record(brand, it, max_price, jp_codes(it, cache.get(pid)), limited_ids, discount_ids))
+    for pid, (it, min_price, max_price) in jp_merged.items():
+        jp_recs[pid] = (it, jp_record(brand, it, min_price, max_price, jp_codes(it, cache.get(pid)),
+                                      limited_ids, discount_ids))
     own, alt = build_index([(pid, rec["codes"]) for pid, (_, rec) in jp_recs.items()])
 
     products, matched_jp = [], set()

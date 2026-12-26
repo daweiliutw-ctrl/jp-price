@@ -1,6 +1,6 @@
 # UNIQLO／GU 台日比價（自用）規格書
 
-版本：v0.2（2026-12-26）　狀態：已核准，實作中
+版本：v0.3（2026-12-26）　狀態：已核准，實作中
 
 v0.2 變更：納入 GU（品牌設定表、每品牌一個資料檔與快取檔、頁首切換品牌、收藏 key 加品牌前綴）；原「不做 GU」作廢。另依實測補記日本「價格組」的處理（第 3 節）。
 
@@ -55,7 +55,7 @@ v0.2 變更：納入 GU（品牌設定表、每品牌一個資料檔與快取檔
 
 - 日本清單每筆：`productId`（如 `E482992-000`）、`l1Id`、`name`、`priceGroup`、`genderName`、`prices.base.value`、`prices.promo.value`、`images`。
 - 日本售價取 `promo.value`，沒有才取 `base.value`。**日本標價為含稅價**（UNIQLO 自 2021-03-12 起全面含稅標示）。日本官網特價時不提供原價。
-- **價格組（實測補記）**：日本清單中同一 `productId` 可能出現多筆、`priceGroup` 不同（部分顏色降價時官網拆成兩筆，GU 約 7%）。處理方式：同一 `productId` 併成一款，以最低價那組為代表（售價、連結、圖片、特價標記都取該組），另記 `maxPrice`。`stats.jp` 為款數，`stats.jpPriceGroups` 為官網原始筆數（ugmtw 顯示的日本數字是後者）。
+- **價格組（實測補記）**：日本清單中同一 `productId` 可能出現多筆、`priceGroup` 不同（部分顏色降價時官網拆成兩筆，GU 約 7%）。處理方式：同一 `productId` 併成一款，以**顏色數最多**的價格組為代表（售價、連結、圖片、特價標記都取該組；顏色數相同取較高價，避免高估日本便宜幅度），另記全部價格組的 `minPrice`、`maxPrice`。卡片在代表價旁標示「多數色；部分色 ¥X」。（v0.3 變更：原以最低價為代表，會讓只有單色出清的款式排在「日本便宜幅度」最前面。）`stats.jp` 為款數，`stats.jpPriceGroups` 為官網原始筆數（ugmtw 顯示的日本數字是後者）。
 - 台灣特價判定：`originPrice > minPrice` 才算特價；`identity`／`label` 含 `time_doptimal` 為期間限定（附 `timeLimitedEnd`），其餘為降價。
 - 台灣回傳 `resp[0].productList` 與 `resp[0].productSum`。每筆：`code`、`productCode`、`name`、`minPrice`、`maxPrice`、`originPrice`、`gender`、`identity`、`label`、`timeLimitedEnd`、`styleText`、`mainPic`、`levelOne`。
 
@@ -85,7 +85,7 @@ v0.2 變更：納入 GU（品牌設定表、每品牌一個資料檔與快取檔
   "products": [ {
      "code": 台灣主編號, "name": 中文品名, "gender": ..., "category": [...],
      "tw": { "price", "maxPrice", "origin", "sale": {"type","until"}|null, "url", "img" },
-     "jp": { "id", "codes": [所有日本編號], "name", "price", "maxPrice", "sale": {"type"}|null, "url", "img" }
+     "jp": { "id", "codes": [所有日本編號], "name", "price", "minPrice", "maxPrice", "sale": {"type"}|null, "url", "img" }
   } ],
   "jpOnly": [ { "code", "name", "gender", "jp": { 同上 } } ]
 }
