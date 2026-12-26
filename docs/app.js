@@ -1,7 +1,7 @@
 'use strict';
 /* UNIQLO／GU 台日比價 — 純前端，無第三方腳本。所有來自資料檔的文字輸出前一律經 esc() 跳脫。 */
 
-const VERSION = '0.3.0';
+const VERSION = '0.4.0';
 const BRANDS = { uniqlo: 'UNIQLO', gu: 'GU' };
 const TAX = 1.1;            // 日本消費稅 10%
 const PAGE = 60;            // 每批渲染卡片數
@@ -35,14 +35,15 @@ const state = {
 
 function rateInfo() {
   const manual = store.get('rateOverride', null);
-  if (typeof manual === 'number' && manual > 0) return { value: manual, label: '手動覆寫（此裝置）', warn: null };
+  if (typeof manual === 'number' && manual > 0) return { value: manual, short: '手動', label: '手動覆寫（此裝置）', warn: null };
   if (state.liveRate) {
-    return { value: state.liveRate.value, label: `open.er-api.com 即時，${fmtTime(state.liveRate.time)}`, warn: null };
+    return { value: state.liveRate.value, short: '即時', label: `open.er-api.com 即時（對方更新於 ${fmtTime(state.liveRate.time)}）`, warn: null };
   }
   const r = state.data[state.brand]?.raw.rate;
   if (!r) return null;
   return {
     value: r.JPY_TWD,
+    short: state.liveRateError ? '資料檔，即時抓取失敗' : '資料檔',
     label: `資料檔內匯率（${r.source}，${fmtTime(r.updatedAt)}）`,
     warn: state.liveRateError ? `即時匯率抓取失敗（${state.liveRateError}），改用資料檔內匯率。` : null,
   };
@@ -306,23 +307,56 @@ function render() {
   if (d) {
     $('#nCmp').textContent = d.raw.products.length;
     $('#nJp').textContent = d.raw.jpOnly.length;
-    const searching = !!$('#q').value.trim();
-    $('#count').textContent = `${BRANDS[state.brand]}：${searching ? '搜尋（含台日比價與僅日本）' : state.view === 'cmp' ? '台日比價' : '僅日本'}，符合 ${state.shown.length} 款`
-      + (state.shown.length ? '' : '。沒有符合條件的商品（僅日本商品無價差，「只看日本較便宜」會排除它們）');
   }
   updateFavCount();
   renderMore();
-  renderFooter();
+  renderSummary();
 }
 
-function renderFooter() {
+const STALE_MS = 48 * 36e5;   // 資料超過 2 天沒更新就標示（每日排程可能失敗）
+const shortTime = (iso) => new Date(iso).toLocaleString('zh-TW', { month: 'numeric', day: 'numeric', hour: '2-digit', minute: '2-digit', hour12: false });
+
+/** 頂部一行摘要：符合款數・資料時間・匯率。點資料開「資訊」，點匯率開「設定」。 */
+function renderSummary() {
   const d = state.data[state.brand];
   const r = rateInfo();
-  $('#footer').innerHTML = (d ? `${esc(BRANDS[state.brand])} 資料更新：${esc(fmtTime(d.raw.updatedAt))}`
-      + `（台灣 ${esc(d.raw.stats.tw)}、日本 ${esc(d.raw.stats.jp)}、配對 ${esc(d.raw.stats.matched)}、僅日本 ${esc(d.raw.stats.jpOnly)}）<br>` : '')
-    + (r ? `匯率：1 日圓 = ${esc(r.value)} 台幣｜來源：${esc(r.label)}<br>` : '匯率：—（資料不足）<br>')
-    + (r?.warn ? `<span class="warn">${esc(r.warn)}</span><br>` : '')
-    + `未稅價 = 含稅價 ÷ 1.1（四捨五入）；價差分母為台灣售價。版本 v${VERSION}`;
+  const searching = !!$('#q').value.trim();
+  const n = state.shown.length;
+  const count = !d ? '' : `${searching ? '搜尋（含僅日本）' : state.view === 'cmp' ? '台日比價' : '僅日本'}：符合 ${n.toLocaleString('en-US')} 款`
+    + (n ? '' : '。沒有符合條件的商品（僅日本商品無價差，「只看日本較便宜」會排除它們）');
+  const stale = d && Date.now() - new Date(d.raw.updatedAt).getTime() > STALE_MS;
+  const dataChip = d
+    ? `<button type="button" class="chip${stale ? ' warn' : ''}" data-open="info">資料 ${esc(shortTime(d.raw.updatedAt))}${stale ? '（超過 2 天未更新）' : ''}</button>`
+    : '<button type="button" class="chip warn" data-open="info">資料 —</button>';
+  const rateChip = r
+    ? `<button type="button" class="chip${r.warn ? ' warn' : ''}" data-open="rate">匯率 ${esc(r.value.toFixed(4))}（${esc(r.short)}）</button>`
+    : '<button type="button" class="chip warn" data-open="rate">匯率 —（資料不足）</button>';
+  $('#summary').innerHTML = `<span>${esc(count)}</span>${dataChip}${rateChip}`;
+  $('#ver').textContent = ` 版本 v${VERSION}`;
+}
+
+function openInfo() {
+  const d = state.data[state.brand];
+  const r = rateInfo();
+  const st = d?.raw.stats;
+  const num = (v) => (typeof v === 'number' ? v.toLocaleString('en-US') + ' 款' : '—');
+  const rows = [
+    ['品牌', BRANDS[state.brand]],
+    ['資料更新時間', d ? fmtTime(d.raw.updatedAt) : '—（資料未載入）'],
+    ['台灣商品', num(st?.tw)],
+    ['日本商品', num(st?.jp)],
+    ['配對成功', num(st?.matched)],
+    ['僅日本', num(st?.jpOnly)],
+    ['目前匯率', r ? `1 日圓 = ${r.value} 台幣` : '—（資料不足）'],
+    ['匯率來源', r ? r.label : '—'],
+    ...(r?.warn ? [['匯率警示', r.warn]] : []),
+    ['未稅價', '含稅價 ÷ 1.1，四捨五入到整數'],
+    ['價差', '台灣售價 − 日本換算價；百分比的分母為台灣售價'],
+    ['日本多種價格', '部分顏色降價的款式，以顏色數最多的價格比較'],
+    ['版本', 'v' + VERSION],
+  ];
+  $('#infoTable').innerHTML = rows.map(([k, v]) => `<tr><th>${esc(k)}</th><td>${esc(v)}</td></tr>`).join('');
+  $('#info').showModal();
 }
 
 function fillGenders() {
@@ -456,6 +490,14 @@ function init() {
   $('#list').addEventListener('click', (e) => { const b = e.target.closest('.fav'); if (b) toggleFav(b.dataset.key); });
   new IntersectionObserver((es) => { if (es.some((x) => x.isIntersecting)) renderMore(); }, { rootMargin: '800px' }).observe($('#more'));
   $('#openSettings').addEventListener('click', openSettings);
+  $('#openInfo').addEventListener('click', openInfo);
+  $('#closeInfo').addEventListener('click', () => $('#info').close());
+  $('#summary').addEventListener('click', (e) => {
+    const b = e.target.closest('[data-open]');
+    if (!b) return;
+    if (b.dataset.open === 'info') openInfo();
+    else { openSettings(); $('#rateOverride').focus(); }
+  });
   $('#closeSettings').addEventListener('click', () => $('#settings').close());
   $('#settingsForm').addEventListener('submit', saveSettings);
   $('#clearToken').addEventListener('click', clearToken);

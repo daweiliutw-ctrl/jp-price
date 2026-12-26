@@ -14,6 +14,7 @@
   <h1>台日比價</h1>
   <div class="seg" id="brands" role="group" aria-label="品牌"></div>
   <span id="syncStatus" class="sync"></span>
+  <button id="openInfo" type="button">資訊</button>
   <button id="openSettings" type="button">設定</button>
 </header>
 
@@ -41,11 +42,17 @@
 </section>
 
 <p id="msg" class="msg" hidden></p>
-<p id="count" class="count"></p>
+<div id="summary" class="summary"></div>
 <main id="list" class="grid"></main>
 <div id="more"></div>
 
-<footer id="footer"></footer>
+<footer>本站為個人自用的比價工具，非 UNIQLO、GU 官方網站；實際售價以官網與門市為準。<span id="ver"></span></footer>
+
+<dialog id="info">
+  <h2>資料與匯率資訊</h2>
+  <table id="infoTable"></table>
+  <div class="actions"><button type="button" id="closeInfo" class="primary">關閉</button></div>
+</dialog>
 
 <dialog id="settings">
   <form method="dialog" id="settingsForm">
