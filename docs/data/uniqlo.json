@@ -1,17 +1,17 @@
 {
  "brand": "uniqlo",
- "updatedAt": "2026-12-28T09:56:08+00:00",
+ "updatedAt": "2026-12-29T09:44:03+00:00",
  "rate": {
-  "JPY_TWD": 0.203849,
+  "JPY_TWD": 0.203439,
   "source": "open.er-api.com",
-  "updatedAt": "2026-12-28T00:02:31+00:00"
+  "updatedAt": "2026-12-29T00:02:31+00:00"
  },
  "stats": {
-  "tw": 1620,
-  "jp": 1850,
-  "jpPriceGroups": 1915,
-  "matched": 1249,
-  "jpOnly": 764,
+  "tw": 1596,
+  "jp": 1863,
+  "jpPriceGroups": 1925,
+  "matched": 1238,
+  "jpOnly": 781,
   "detailFailed": 0
  },
  "products": [
@@ -166,6 +166,48 @@
    }
   },
   {
+   "code": "485824",
+   "name": "HEATTECH極暖喀什米爾混紡高領T恤(長袖)",
+   "gender": "女裝",
+   "category": [
+    "T恤/休閒上衣/刷毛",
+    "秋冬聯名系列",
+    "內衣類",
+    "HEATTECH吸濕發熱衣系列",
+    "年終特價專區",
+    "LifeWear 2026 Winter 冬季商品"
+   ],
+   "tw": {
+    "price": 490,
+    "maxPrice": 490,
+    "origin": 690,
+    "sale": {
+     "type": "discount",
+     "until": null
+    },
+    "url": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000056022",
+    "img": "https://www.uniqlo.com/tw/hmall/test/u0000000056022/main/first/561/1.jpg"
+   },
+   "jp": {
+    "id": "E471601-000",
+    "codes": [
+     "471601",
+     "485825",
+     "485824",
+     "478954"
+    ],
+    "name": "極暖ヒートテックカシミヤブレンドタートルネックT",
+    "price": 1990,
+    "minPrice": 1990,
+    "maxPrice": 1990,
+    "sale": {
+     "type": "limited"
+    },
+    "url": "https://www.uniqlo.com/jp/ja/products/E471601-000/00",
+    "img": "https://image.uniqlo.com/UQ/ST3/jp/imagesgoods/471601/item/jpgoods_09_471601_3x4.jpg"
+   }
+  },
+  {
    "code": "485826",
    "name": "HEATTECH極暖喀什米爾混紡圓領T恤(長袖)",
    "gender": "女裝",
@@ -207,6 +249,47 @@
    }
   },
   {
+   "code": "485826",
+   "name": "HEATTECH極暖喀什米爾混紡圓領T恤(長袖)",
+   "gender": "女裝",
+   "category": [
+    "HEATTECH吸濕發熱衣系列",
+    "秋冬聯名系列",
+    "年終特價專區",
+    "內衣類",
+    "LifeWear 2026 Winter 冬季商品"
+   ],
+   "tw": {
+    "price": 490,
+    "maxPrice": 490,
+    "origin": 690,
+    "sale": {
+     "type": "discount",
+     "until": null
+    },
+    "url": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000056021",
+    "img": "https://www.uniqlo.com/tw/hmall/test/u0000000056021/main/first/561/1.jpg"
+   },
+   "jp": {
+    "id": "E469765-000",
+    "codes": [
+     "469765",
+     "485827",
+     "485826",
+     "478955"
+    ],
+    "name": "極暖ヒートテックカシミヤブレンドクルーネックT",
+    "price": 1990,
+    "minPrice": 1990,
+    "maxPrice": 1990,
+    "sale": {
+     "type": "discount"
+    },
+    "url": "https://www.uniqlo.com/jp/ja/products/E469765-000/01",
+    "img": "https://image.uniqlo.com/UQ/ST3/jp/imagesgoods/469765/item/jpgoods_15_469765_3x4.jpg"
+   }
+  },
+  {
    "code": "485828",
    "name": "HEATTECH極暖喀什米爾混紡U領T恤(長袖)",
    "gender": "女裝",
@@ -226,6 +309,45 @@
     },
     "url": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000054618",
     "img": "https://www.uniqlo.com/tw/hmall/test/u0000000054618/main/first/561/1.jpg"
+   },
+   "jp": {
+    "id": "E480342-000",
+    "codes": [
+     "480342",
+     "488776",
+     "485828"
+    ],
+    "name": "極暖ヒートテックカシミヤブレンドUネックT",
+    "price": 1990,
+    "minPrice": 1990,
+    "maxPrice": 1990,
+    "sale": {
+     "type": "limited"
+    },
+    "url": "https://www.uniqlo.com/jp/ja/products/E480342-000/00",
+    "img": "https://image.uniqlo.com/UQ/ST3/jp/imagesgoods/480342/item/jpgoods_30_480342_3x4.jpg"
+   }
+  },
+  {
+   "code": "485828",
+   "name": "HEATTECH極暖喀什米爾混紡U領T恤(長袖)",
+   "gender": "女裝",
+   "category": [
+    "HEATTECH吸濕發熱衣系列",
+    "秋冬聯名系列",
+    "年終特價專區",
+    "內衣類"
+   ],
+   "tw": {
+    "price": 490,
+    "maxPrice": 490,
+    "origin": 690,
+    "sale": {
+     "type": "discount",
+     "until": null
+    },
+    "url": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000056020",
+    "img": "https://www.uniqlo.com/tw/hmall/test/u0000000056020/main/first/561/1.jpg"
    },
    "jp": {
     "id": "E480342-000",
@@ -5456,6 +5578,160 @@
    }
   },
   {
+   "code": "490316",
+   "name": "Moomin 圓領包臀衣(短袖)",
+   "gender": "新生兒/嬰幼兒",
+   "category": [
+    "新生兒系列",
+    "新品預告 (每週更新)"
+   ],
+   "tw": {
+    "price": 190,
+    "maxPrice": 190,
+    "origin": null,
+    "sale": null,
+    "url": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000055671",
+    "img": "https://www.uniqlo.com/tw/hmall/test/u0000000055671/main/first/561/1.jpg"
+   },
+   "jp": {
+    "id": "E490316-001",
+    "codes": [
+     "490316",
+     "490317"
+    ],
+    "name": "ムーミン ボディスーツ/前開き",
+    "price": 790,
+    "minPrice": 790,
+    "maxPrice": 790,
+    "sale": null,
+    "url": "https://www.uniqlo.com/jp/ja/products/E490316-001/00",
+    "img": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/490316001/item/goods_30_490316001_3x4.jpg"
+   }
+  },
+  {
+   "code": "490316",
+   "name": "Moomin 圓領包臀衣(短袖)(前開襟款)",
+   "gender": "新生兒/嬰幼兒",
+   "category": [
+    "新生兒系列",
+    "新品預告 (每週更新)"
+   ],
+   "tw": {
+    "price": 190,
+    "maxPrice": 190,
+    "origin": null,
+    "sale": null,
+    "url": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000055679",
+    "img": "https://www.uniqlo.com/tw/hmall/test/u0000000055679/main/first/561/1.jpg"
+   },
+   "jp": {
+    "id": "E490316-001",
+    "codes": [
+     "490316",
+     "490317"
+    ],
+    "name": "ムーミン ボディスーツ/前開き",
+    "price": 790,
+    "minPrice": 790,
+    "maxPrice": 790,
+    "sale": null,
+    "url": "https://www.uniqlo.com/jp/ja/products/E490316-001/00",
+    "img": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/490316001/item/goods_30_490316001_3x4.jpg"
+   }
+  },
+  {
+   "code": "490319",
+   "name": "Moomin 圓領包臀衣(短袖)(前開襟款)",
+   "gender": "新生兒/嬰幼兒",
+   "category": [
+    "新生兒系列",
+    "新品預告 (每週更新)"
+   ],
+   "tw": {
+    "price": 190,
+    "maxPrice": 190,
+    "origin": null,
+    "sale": null,
+    "url": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000055668",
+    "img": "https://www.uniqlo.com/tw/hmall/test/u0000000055668/main/first/561/1.jpg"
+   },
+   "jp": {
+    "id": "E490319-001",
+    "codes": [
+     "490319",
+     "490320"
+    ],
+    "name": "ムーミン ボディスーツ/前開き",
+    "price": 790,
+    "minPrice": 790,
+    "maxPrice": 790,
+    "sale": null,
+    "url": "https://www.uniqlo.com/jp/ja/products/E490319-001/00",
+    "img": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/490319001/item/goods_10_490319001_3x4.jpg"
+   }
+  },
+  {
+   "code": "490322",
+   "name": "Moomin 圓領包臀衣(短袖)(前開襟款)",
+   "gender": "新生兒/嬰幼兒",
+   "category": [
+    "新生兒系列",
+    "新品預告 (每週更新)"
+   ],
+   "tw": {
+    "price": 190,
+    "maxPrice": 190,
+    "origin": null,
+    "sale": null,
+    "url": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000055653",
+    "img": "https://www.uniqlo.com/tw/hmall/test/u0000000055653/main/first/561/1.jpg"
+   },
+   "jp": {
+    "id": "E490322-001",
+    "codes": [
+     "490322",
+     "490323"
+    ],
+    "name": "ムーミン ボディスーツ/前開き",
+    "price": 790,
+    "minPrice": 790,
+    "maxPrice": 790,
+    "sale": null,
+    "url": "https://www.uniqlo.com/jp/ja/products/E490322-001/00",
+    "img": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/490322001/item/goods_60_490322001_3x4.jpg"
+   }
+  },
+  {
+   "code": "491655",
+   "name": "棉質混紡拉鍊布勞森外套",
+   "gender": "女裝",
+   "category": [
+    "新品預告 (每週更新)",
+    "外套類"
+   ],
+   "tw": {
+    "price": 1490,
+    "maxPrice": 1490,
+    "origin": null,
+    "sale": null,
+    "url": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000055935",
+    "img": "https://www.uniqlo.com/tw/hmall/test/u0000000055935/main/first/561/1.jpg"
+   },
+   "jp": {
+    "id": "E491655-000",
+    "codes": [
+     "491655"
+    ],
+    "name": "コットンブレンドジップアップブルゾン",
+    "price": 4990,
+    "minPrice": 4990,
+    "maxPrice": 4990,
+    "sale": null,
+    "url": "https://www.uniqlo.com/jp/ja/products/E491655-000/00",
+    "img": "https://image.uniqlo.com/UQ/ST3/jp/imagesgoods/491655/item/jpgoods_32_491655_3x4.jpg"
+   }
+  },
+  {
    "code": "491595",
    "name": "可機洗防曬圓領開襟外套(長袖)",
    "gender": "女裝",
@@ -7757,6 +8033,35 @@
    }
   },
   {
+   "code": "491290",
+   "name": "內搭褲(10分)(羅紋印花)",
+   "gender": "新生兒/嬰幼兒",
+   "category": [
+    "寶寶／嬰幼兒衣服"
+   ],
+   "tw": {
+    "price": 249,
+    "maxPrice": 249,
+    "origin": null,
+    "sale": null,
+    "url": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000055758",
+    "img": "https://www.uniqlo.com/tw/hmall/test/u0000000055758/main/first/561/1.jpg"
+   },
+   "jp": {
+    "id": "E491290-000",
+    "codes": [
+     "491290"
+    ],
+    "name": "レギンス/10分丈/レギュラーフィット",
+    "price": 790,
+    "minPrice": 790,
+    "maxPrice": 790,
+    "sale": null,
+    "url": "https://www.uniqlo.com/jp/ja/products/E491290-000/00",
+    "img": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/491290/item/goods_11_491290_3x4.jpg"
+   }
+  },
+  {
    "code": "491662",
    "name": "仿皮革布勞森外套",
    "gender": "女裝",
@@ -8013,6 +8318,37 @@
     "sale": null,
     "url": "https://www.uniqlo.com/jp/ja/products/E486194-000/00",
     "img": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/486194/item/goods_37_486194_3x4.jpg"
+   }
+  },
+  {
+   "code": "489830",
+   "name": "平口內褲",
+   "gender": "女裝",
+   "category": [
+    "內衣類",
+    "新．輕柔生活系列"
+   ],
+   "tw": {
+    "price": 190,
+    "maxPrice": 190,
+    "origin": null,
+    "sale": null,
+    "url": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000055609",
+    "img": "https://www.uniqlo.com/tw/hmall/test/u0000000055609/main/first/561/1.jpg"
+   },
+   "jp": {
+    "id": "E487066-000",
+    "codes": [
+     "487066",
+     "489830"
+    ],
+    "name": "コットンショーツ/ボクサー",
+    "price": 590,
+    "minPrice": 590,
+    "maxPrice": 590,
+    "sale": null,
+    "url": "https://www.uniqlo.com/jp/ja/products/E487066-000/00",
+    "img": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/487066/item/goods_60_487066_3x4.jpg"
    }
   },
   {
@@ -12014,68 +12350,6 @@
    }
   },
   {
-   "code": "490316",
-   "name": "Moomin 圓領包臀衣(短袖)",
-   "gender": "新生兒/嬰幼兒",
-   "category": [
-    "新生兒系列",
-    "新品預告 (每週更新)"
-   ],
-   "tw": {
-    "price": 190,
-    "maxPrice": 190,
-    "origin": null,
-    "sale": null,
-    "url": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000055671",
-    "img": "https://www.uniqlo.com/tw/hmall/test/u0000000055671/main/first/561/1.jpg"
-   },
-   "jp": {
-    "id": "E490316-001",
-    "codes": [
-     "490316",
-     "490317"
-    ],
-    "name": "ムーミン ボディスーツ/前開き",
-    "price": 790,
-    "minPrice": 790,
-    "maxPrice": 790,
-    "sale": null,
-    "url": "https://www.uniqlo.com/jp/ja/products/E490316-001/00",
-    "img": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/490316001/item/goods_30_490316001_3x4.jpg"
-   }
-  },
-  {
-   "code": "490316",
-   "name": "Moomin 圓領包臀衣(短袖)(前開襟款)",
-   "gender": "新生兒/嬰幼兒",
-   "category": [
-    "新生兒系列",
-    "新品預告 (每週更新)"
-   ],
-   "tw": {
-    "price": 190,
-    "maxPrice": 190,
-    "origin": null,
-    "sale": null,
-    "url": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000055679",
-    "img": "https://www.uniqlo.com/tw/hmall/test/u0000000055679/main/first/561/1.jpg"
-   },
-   "jp": {
-    "id": "E490316-001",
-    "codes": [
-     "490316",
-     "490317"
-    ],
-    "name": "ムーミン ボディスーツ/前開き",
-    "price": 790,
-    "minPrice": 790,
-    "maxPrice": 790,
-    "sale": null,
-    "url": "https://www.uniqlo.com/jp/ja/products/E490316-001/00",
-    "img": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/490316001/item/goods_30_490316001_3x4.jpg"
-   }
-  },
-  {
    "code": "490319",
    "name": "Moomin 圓領包臀衣(短袖)",
    "gender": "新生兒/嬰幼兒",
@@ -12107,37 +12381,6 @@
    }
   },
   {
-   "code": "490319",
-   "name": "Moomin 圓領包臀衣(短袖)(前開襟款)",
-   "gender": "新生兒/嬰幼兒",
-   "category": [
-    "新生兒系列",
-    "新品預告 (每週更新)"
-   ],
-   "tw": {
-    "price": 190,
-    "maxPrice": 190,
-    "origin": null,
-    "sale": null,
-    "url": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000055668",
-    "img": "https://www.uniqlo.com/tw/hmall/test/u0000000055668/main/first/561/1.jpg"
-   },
-   "jp": {
-    "id": "E490319-001",
-    "codes": [
-     "490319",
-     "490320"
-    ],
-    "name": "ムーミン ボディスーツ/前開き",
-    "price": 790,
-    "minPrice": 790,
-    "maxPrice": 790,
-    "sale": null,
-    "url": "https://www.uniqlo.com/jp/ja/products/E490319-001/00",
-    "img": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/490319001/item/goods_10_490319001_3x4.jpg"
-   }
-  },
-  {
    "code": "490322",
    "name": "Moomin 圓領包臀衣(短袖)",
    "gender": "新生兒/嬰幼兒",
@@ -12152,37 +12395,6 @@
     "sale": null,
     "url": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000055644",
     "img": "https://www.uniqlo.com/tw/hmall/test/u0000000055644/main/first/561/1.jpg"
-   },
-   "jp": {
-    "id": "E490322-001",
-    "codes": [
-     "490322",
-     "490323"
-    ],
-    "name": "ムーミン ボディスーツ/前開き",
-    "price": 790,
-    "minPrice": 790,
-    "maxPrice": 790,
-    "sale": null,
-    "url": "https://www.uniqlo.com/jp/ja/products/E490322-001/00",
-    "img": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/490322001/item/goods_60_490322001_3x4.jpg"
-   }
-  },
-  {
-   "code": "490322",
-   "name": "Moomin 圓領包臀衣(短袖)(前開襟款)",
-   "gender": "新生兒/嬰幼兒",
-   "category": [
-    "新生兒系列",
-    "新品預告 (每週更新)"
-   ],
-   "tw": {
-    "price": 190,
-    "maxPrice": 190,
-    "origin": null,
-    "sale": null,
-    "url": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000055653",
-    "img": "https://www.uniqlo.com/tw/hmall/test/u0000000055653/main/first/561/1.jpg"
    },
    "jp": {
     "id": "E490322-001",
@@ -12290,36 +12502,6 @@
     "sale": null,
     "url": "https://www.uniqlo.com/jp/ja/products/E491562-000/00",
     "img": "https://image.uniqlo.com/UQ/ST3/jp/imagesgoods/491562/item/jpgoods_09_491562_3x4.jpg"
-   }
-  },
-  {
-   "code": "491655",
-   "name": "棉質混紡拉鍊布勞森外套",
-   "gender": "女裝",
-   "category": [
-    "新品預告 (每週更新)",
-    "外套類"
-   ],
-   "tw": {
-    "price": 1490,
-    "maxPrice": 1490,
-    "origin": null,
-    "sale": null,
-    "url": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000055935",
-    "img": "https://www.uniqlo.com/tw/hmall/test/u0000000055935/main/first/561/1.jpg"
-   },
-   "jp": {
-    "id": "E491655-000",
-    "codes": [
-     "491655"
-    ],
-    "name": "コットンブレンドジップアップブルゾン",
-    "price": 4990,
-    "minPrice": 4990,
-    "maxPrice": 4990,
-    "sale": null,
-    "url": "https://www.uniqlo.com/jp/ja/products/E491655-000/00",
-    "img": "https://image.uniqlo.com/UQ/ST3/jp/imagesgoods/491655/item/jpgoods_32_491655_3x4.jpg"
    }
   },
   {
@@ -12660,6 +12842,35 @@
    }
   },
   {
+   "code": "491745",
+   "name": "肩背包",
+   "gender": "女裝",
+   "category": [
+    "配件(男女適用)"
+   ],
+   "tw": {
+    "price": 790,
+    "maxPrice": 790,
+    "origin": null,
+    "sale": null,
+    "url": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000055634",
+    "img": "https://www.uniqlo.com/tw/hmall/test/u0000000055634/main/first/561/1.jpg"
+   },
+   "jp": {
+    "id": "E491745-000",
+    "codes": [
+     "491745"
+    ],
+    "name": "フェイクレザーワンハンドルバッグ",
+    "price": 2990,
+    "minPrice": 2990,
+    "maxPrice": 2990,
+    "sale": null,
+    "url": "https://www.uniqlo.com/jp/ja/products/E491745-000/00",
+    "img": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/491745/item/goods_09_491745_3x4.jpg"
+   }
+  },
+  {
    "code": "491516",
    "name": "SMART舒適長褲(稍長)",
    "gender": "女裝",
@@ -12924,14 +13135,18 @@
    "gender": "女童",
    "category": [
     "T恤/休閒/刷毛",
-    "女童GIRLS",
-    "秋冬聯名系列"
+    "秋冬聯名系列",
+    "年終特價專區",
+    "女童GIRLS"
    ],
    "tw": {
-    "price": 490,
-    "maxPrice": 490,
-    "origin": null,
-    "sale": null,
+    "price": 290,
+    "maxPrice": 290,
+    "origin": 490,
+    "sale": {
+     "type": "discount",
+     "until": null
+    },
     "url": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000055428",
     "img": "https://www.uniqlo.com/tw/hmall/test/u0000000055428/main/first/561/1.jpg"
    },
@@ -13257,8 +13472,8 @@
     "LifeWear 2026 Winter 冬季商品"
    ],
    "tw": {
-    "price": 790,
-    "maxPrice": 790,
+    "price": 590,
+    "maxPrice": 590,
     "origin": 1290,
     "sale": {
      "type": "discount",
@@ -13324,8 +13539,8 @@
     "LifeWear 2026 Winter 冬季商品"
    ],
    "tw": {
-    "price": 790,
-    "maxPrice": 790,
+    "price": 590,
+    "maxPrice": 590,
     "origin": 1290,
     "sale": {
      "type": "discount",
@@ -13560,43 +13775,6 @@
    }
   },
   {
-   "code": "486214",
-   "name": "HEATTECH毛帽",
-   "gender": "男裝",
-   "category": [
-    "秋冬聯名系列",
-    "配件(男女適用)",
-    "HEATTECH吸濕發熱衣系列",
-    "年終特價專區"
-   ],
-   "tw": {
-    "price": 290,
-    "maxPrice": 290,
-    "origin": 390,
-    "sale": {
-     "type": "discount",
-     "until": null
-    },
-    "url": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000055348",
-    "img": "https://www.uniqlo.com/tw/hmall/test/u0000000055348/main/first/561/1.jpg"
-   },
-   "jp": {
-    "id": "E486214-000",
-    "codes": [
-     "486214"
-    ],
-    "name": "ヒートテックビーニー",
-    "price": 990,
-    "minPrice": 990,
-    "maxPrice": 990,
-    "sale": {
-     "type": "limited"
-    },
-    "url": "https://www.uniqlo.com/jp/ja/products/E486214-000/00",
-    "img": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/486214/item/goods_09_486214_3x4.jpg"
-   }
-  },
-  {
    "code": "491362",
    "name": "3D織法船型領針織衫(長袖)",
    "gender": "男裝",
@@ -13606,8 +13784,8 @@
     "年終特價專區"
    ],
    "tw": {
-    "price": 590,
-    "maxPrice": 590,
+    "price": 390,
+    "maxPrice": 390,
     "origin": 1290,
     "sale": {
      "type": "discount",
@@ -13644,8 +13822,8 @@
     "T恤/休閒/刷毛"
    ],
    "tw": {
-    "price": 590,
-    "maxPrice": 590,
+    "price": 390,
+    "maxPrice": 390,
     "origin": 1290,
     "sale": {
      "type": "discount",
@@ -13668,6 +13846,42 @@
     },
     "url": "https://www.uniqlo.com/jp/ja/products/E491363-000/00",
     "img": "https://image.uniqlo.com/UQ/ST3/jp/imagesgoods/491363/item/jpgoods_09_491363_3x4.jpg"
+   }
+  },
+  {
+   "code": "492577",
+   "name": "3D織法V領針織衫(條紋)(長袖)",
+   "gender": "男裝",
+   "category": [
+    "針織衫/開襟外套",
+    "秋冬聯名系列",
+    "年終特價專區"
+   ],
+   "tw": {
+    "price": 390,
+    "maxPrice": 390,
+    "origin": 990,
+    "sale": {
+     "type": "discount",
+     "until": null
+    },
+    "url": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000055350",
+    "img": "https://www.uniqlo.com/tw/hmall/test/u0000000055350/main/first/561/1.jpg"
+   },
+   "jp": {
+    "id": "E492577-000",
+    "codes": [
+     "492577"
+    ],
+    "name": "3D Vネックセーター",
+    "price": 1290,
+    "minPrice": 1290,
+    "maxPrice": 1290,
+    "sale": {
+     "type": "discount"
+    },
+    "url": "https://www.uniqlo.com/jp/ja/products/E492577-000/00",
+    "img": "https://image.uniqlo.com/UQ/ST3/jp/imagesgoods/492577/item/jpgoods_37_492577_3x4.jpg"
    }
   },
   {
@@ -13859,8 +14073,8 @@
     "外套類"
    ],
    "tw": {
-    "price": 1490,
-    "maxPrice": 1490,
+    "price": 1290,
+    "maxPrice": 1290,
     "origin": 1990,
     "sale": {
      "type": "discount",
@@ -13895,8 +14109,8 @@
     "外套類"
    ],
    "tw": {
-    "price": 1490,
-    "maxPrice": 1490,
+    "price": 1290,
+    "maxPrice": 1290,
     "origin": 1990,
     "sale": {
      "type": "discount",
@@ -13919,6 +14133,40 @@
     },
     "url": "https://www.uniqlo.com/jp/ja/products/E487427-001/00",
     "img": "https://image.uniqlo.com/UQ/ST3/jp/imagesgoods/487427001/item/jpgoods_37_487427001_3x4.jpg"
+   }
+  },
+  {
+   "code": "487514",
+   "name": "羊毛混紡喀什米爾V領短版針織衫",
+   "gender": "女裝",
+   "category": [
+    "秋冬聯名系列",
+    "年終特價專區",
+    "針織衫/開襟外套"
+   ],
+   "tw": {
+    "price": 990,
+    "maxPrice": 990,
+    "origin": 1490,
+    "sale": {
+     "type": "discount",
+     "until": null
+    },
+    "url": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000055282",
+    "img": "https://www.uniqlo.com/tw/hmall/test/u0000000055282/main/first/561/1.jpg"
+   },
+   "jp": {
+    "id": "E487514-000",
+    "codes": [
+     "487514"
+    ],
+    "name": "ウールカシミヤVネックショートセーター",
+    "price": 5990,
+    "minPrice": 5990,
+    "maxPrice": 5990,
+    "sale": null,
+    "url": "https://www.uniqlo.com/jp/ja/products/E487514-000/00",
+    "img": "https://image.uniqlo.com/UQ/ST3/jp/imagesgoods/487514/item/jpgoods_57_487514_3x4.jpg"
    }
   },
   {
@@ -14039,8 +14287,8 @@
     "年終特價專區"
    ],
    "tw": {
-    "price": 790,
-    "maxPrice": 790,
+    "price": 590,
+    "maxPrice": 590,
     "origin": 1490,
     "sale": {
      "type": "discount",
@@ -14111,8 +14359,8 @@
     "年終特價專區"
    ],
    "tw": {
-    "price": 790,
-    "maxPrice": 790,
+    "price": 590,
+    "maxPrice": 590,
     "origin": 990,
     "sale": {
      "type": "discount",
@@ -14135,42 +14383,6 @@
     },
     "url": "https://www.uniqlo.com/jp/ja/products/E488440-000/00",
     "img": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/488440/item/goods_05_488440_3x4.jpg"
-   }
-  },
-  {
-   "code": "488441",
-   "name": "羊毛混紡喀什米爾披巾",
-   "gender": "男裝",
-   "category": [
-    "秋冬聯名系列",
-    "配件(男女適用)",
-    "年終特價專區"
-   ],
-   "tw": {
-    "price": 790,
-    "maxPrice": 790,
-    "origin": 1290,
-    "sale": {
-     "type": "discount",
-     "until": null
-    },
-    "url": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000055287",
-    "img": "https://www.uniqlo.com/tw/hmall/test/u0000000055287/main/first/561/1.jpg"
-   },
-   "jp": {
-    "id": "E488441-000",
-    "codes": [
-     "488441"
-    ],
-    "name": "ウールカシミヤマフラー",
-    "price": 4990,
-    "minPrice": 4990,
-    "maxPrice": 4990,
-    "sale": {
-     "type": "discount"
-    },
-    "url": "https://www.uniqlo.com/jp/ja/products/E488441-000/00",
-    "img": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/488441/item/goods_55_488441_3x4.jpg"
    }
   },
   {
@@ -14210,44 +14422,6 @@
    }
   },
   {
-   "code": "488774",
-   "name": "防風刷毛外套",
-   "gender": "男裝",
-   "category": [
-    "運動機能系列",
-    "秋冬聯名系列",
-    "年終特價專區",
-    "T恤/休閒/刷毛",
-    "外套類"
-   ],
-   "tw": {
-    "price": 990,
-    "maxPrice": 990,
-    "origin": 1490,
-    "sale": {
-     "type": "discount",
-     "until": null
-    },
-    "url": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000055283",
-    "img": "https://www.uniqlo.com/tw/hmall/test/u0000000055283/main/first/561/1.jpg"
-   },
-   "jp": {
-    "id": "E488774-000",
-    "codes": [
-     "488774"
-    ],
-    "name": "ウィンドプルーフフリースジャケット",
-    "price": 3990,
-    "minPrice": 3990,
-    "maxPrice": 3990,
-    "sale": {
-     "type": "discount"
-    },
-    "url": "https://www.uniqlo.com/jp/ja/products/E488774-000/00",
-    "img": "https://image.uniqlo.com/UQ/ST3/jp/imagesgoods/488774/item/jpgoods_09_488774_3x4.jpg"
-   }
-  },
-  {
    "code": "487423",
    "name": "雙面織紋長大衣",
    "gender": "女裝",
@@ -14257,8 +14431,8 @@
     "LifeWear 2026 Winter 冬季商品"
    ],
    "tw": {
-    "price": 2490,
-    "maxPrice": 2490,
+    "price": 1990,
+    "maxPrice": 1990,
     "origin": 3490,
     "sale": {
      "type": "discount",
@@ -14293,8 +14467,8 @@
     "LifeWear 2026 Winter 冬季商品"
    ],
    "tw": {
-    "price": 2490,
-    "maxPrice": 2490,
+    "price": 1990,
+    "maxPrice": 1990,
     "origin": 3490,
     "sale": {
      "type": "discount",
@@ -14355,42 +14529,6 @@
    }
   },
   {
-   "code": "487207",
-   "name": "燈芯絨繭型褲",
-   "gender": "男裝",
-   "category": [
-    "秋冬聯名系列",
-    "年終特價專區",
-    "下身類"
-   ],
-   "tw": {
-    "price": 590,
-    "maxPrice": 590,
-    "origin": 1290,
-    "sale": {
-     "type": "discount",
-     "until": null
-    },
-    "url": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000055242",
-    "img": "https://www.uniqlo.com/tw/hmall/test/u0000000055242/main/first/561/1.jpg"
-   },
-   "jp": {
-    "id": "E487207-000",
-    "codes": [
-     "487207"
-    ],
-    "name": "バレルジーンズ/コーデュロイ",
-    "price": 2990,
-    "minPrice": 2990,
-    "maxPrice": 2990,
-    "sale": {
-     "type": "discount"
-    },
-    "url": "https://www.uniqlo.com/jp/ja/products/E487207-000/00",
-    "img": "https://image.uniqlo.com/UQ/ST3/jp/imagesgoods/487207/item/jpgoods_34_487207_3x4.jpg"
-   }
-  },
-  {
    "code": "487258",
    "name": "寬版休閒長褲",
    "gender": "男裝",
@@ -14437,8 +14575,8 @@
     "年終特價專區"
    ],
    "tw": {
-    "price": 790,
-    "maxPrice": 790,
+    "price": 590,
+    "maxPrice": 590,
     "origin": 1290,
     "sale": {
      "type": "discount",
@@ -14461,40 +14599,6 @@
     },
     "url": "https://www.uniqlo.com/jp/ja/products/E487487-000/00",
     "img": "https://image.uniqlo.com/UQ/ST3/jp/imagesgoods/487487/item/jpgoods_09_487487_3x4.jpg"
-   }
-  },
-  {
-   "code": "487931",
-   "name": "刷毛喀什米爾寬版V領毛衣(長袖)",
-   "gender": "女裝",
-   "category": [
-    "秋冬聯名系列",
-    "針織衫/開襟外套",
-    "年終特價專區"
-   ],
-   "tw": {
-    "price": 2990,
-    "maxPrice": 2990,
-    "origin": 3490,
-    "sale": {
-     "type": "discount",
-     "until": null
-    },
-    "url": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000055235",
-    "img": "https://www.uniqlo.com/tw/hmall/test/u0000000055235/main/first/561/1.jpg"
-   },
-   "jp": {
-    "id": "E487931-000",
-    "codes": [
-     "487931"
-    ],
-    "name": "フラッフィカシミヤリラックスVネックセーター",
-    "price": 12900,
-    "minPrice": 12900,
-    "maxPrice": 12900,
-    "sale": null,
-    "url": "https://www.uniqlo.com/jp/ja/products/E487931-000/00",
-    "img": "https://image.uniqlo.com/UQ/ST3/jp/imagesgoods/487931/item/jpgoods_41_487931_3x4.jpg"
    }
   },
   {
@@ -14671,6 +14775,42 @@
    }
   },
   {
+   "code": "486758",
+   "name": "柔軟舒膚印花披巾",
+   "gender": "女裝",
+   "category": [
+    "配件(男女適用)",
+    "年終特價專區",
+    "LifeWear 2026 Winter 冬季商品"
+   ],
+   "tw": {
+    "price": 390,
+    "maxPrice": 390,
+    "origin": 790,
+    "sale": {
+     "type": "discount",
+     "until": null
+    },
+    "url": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000055034",
+    "img": "https://www.uniqlo.com/tw/hmall/test/u0000000055034/main/first/561/1.jpg"
+   },
+   "jp": {
+    "id": "E486758-000",
+    "codes": [
+     "486758"
+    ],
+    "name": "スフレヤーンチャンキーストール",
+    "price": 1990,
+    "minPrice": 1990,
+    "maxPrice": 1990,
+    "sale": {
+     "type": "discount"
+    },
+    "url": "https://www.uniqlo.com/jp/ja/products/E486758-000/00",
+    "img": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/486758/item/goods_17_486758_3x4.jpg"
+   }
+  },
+  {
    "code": "486760",
    "name": "喀什米爾圍巾",
    "gender": "女裝",
@@ -14714,8 +14854,8 @@
     "LifeWear 2026 Winter 冬季商品"
    ],
    "tw": {
-    "price": 790,
-    "maxPrice": 790,
+    "price": 590,
+    "maxPrice": 590,
     "origin": 1290,
     "sale": {
      "type": "discount",
@@ -14973,6 +15113,76 @@
    }
   },
   {
+   "code": "486461",
+   "name": "柔軟抽繩肩背包",
+   "gender": "女裝",
+   "category": [
+    "秋冬聯名系列",
+    "配件(男女適用)",
+    "年終特價專區"
+   ],
+   "tw": {
+    "price": 790,
+    "maxPrice": 790,
+    "origin": 990,
+    "sale": {
+     "type": "discount",
+     "until": null
+    },
+    "url": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000055137",
+    "img": "https://www.uniqlo.com/tw/hmall/test/u0000000055137/main/first/561/1.jpg"
+   },
+   "jp": {
+    "id": "E486461-000",
+    "codes": [
+     "486461"
+    ],
+    "name": "ソフトコーテッドドローストリングバッグ",
+    "price": 3990,
+    "minPrice": 3990,
+    "maxPrice": 3990,
+    "sale": null,
+    "url": "https://www.uniqlo.com/jp/ja/products/E486461-000/00",
+    "img": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/486461/item/goods_38_486461_3x4.jpg"
+   }
+  },
+  {
+   "code": "487214",
+   "name": "繭型卡其褲",
+   "gender": "男裝",
+   "category": [
+    "秋冬聯名系列",
+    "下身類",
+    "年終特價專區"
+   ],
+   "tw": {
+    "price": 390,
+    "maxPrice": 390,
+    "origin": 1290,
+    "sale": {
+     "type": "discount",
+     "until": null
+    },
+    "url": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000055132",
+    "img": "https://www.uniqlo.com/tw/hmall/test/u0000000055132/main/first/561/1.jpg"
+   },
+   "jp": {
+    "id": "E487214-000",
+    "codes": [
+     "487214"
+    ],
+    "name": "バレルチノ",
+    "price": 1990,
+    "minPrice": 1990,
+    "maxPrice": 1990,
+    "sale": {
+     "type": "discount"
+    },
+    "url": "https://www.uniqlo.com/jp/ja/products/E487214-000/00",
+    "img": "https://image.uniqlo.com/UQ/ST3/jp/imagesgoods/487214/item/jpgoods_09_487214_3x4.jpg"
+   }
+  },
+  {
    "code": "487882",
    "name": "Hybrid羽絨短版外套",
    "gender": "女裝",
@@ -14982,8 +15192,8 @@
     "外套類"
    ],
    "tw": {
-    "price": 2490,
-    "maxPrice": 2490,
+    "price": 1990,
+    "maxPrice": 1990,
     "origin": 3490,
     "sale": {
      "type": "discount",
@@ -15519,8 +15729,8 @@
     "外套類"
    ],
    "tw": {
-    "price": 1290,
-    "maxPrice": 1290,
+    "price": 990,
+    "maxPrice": 990,
     "origin": 1990,
     "sale": {
      "type": "discount",
@@ -15687,6 +15897,38 @@
     },
     "url": "https://www.uniqlo.com/jp/ja/products/E470061-000/00",
     "img": "https://image.uniqlo.com/UQ/ST3/jp/imagesgoods/470061/item/jpgoods_69_470061_3x4.jpg"
+   }
+  },
+  {
+   "code": "492359",
+   "name": "收納袋",
+   "gender": "女裝",
+   "category": [
+    "配件(男女適用)",
+    "外套類"
+   ],
+   "tw": {
+    "price": 99,
+    "maxPrice": 99,
+    "origin": null,
+    "sale": null,
+    "url": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000054880",
+    "img": "https://www.uniqlo.com/tw/hmall/test/u0000000054880/main/first/561/1.jpg"
+   },
+   "jp": {
+    "id": "E479224-000",
+    "codes": [
+     "479224",
+     "492359",
+     "492040"
+    ],
+    "name": "収納バッグ/ウィメンズ商品用",
+    "price": 290,
+    "minPrice": 290,
+    "maxPrice": 290,
+    "sale": null,
+    "url": "https://www.uniqlo.com/jp/ja/products/E479224-000/00",
+    "img": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/479224/item/goods_30_479224_3x4.jpg"
    }
   },
   {
@@ -16474,8 +16716,8 @@
     "年終特價專區"
    ],
    "tw": {
-    "price": 590,
-    "maxPrice": 590,
+    "price": 390,
+    "maxPrice": 390,
     "origin": 1290,
     "sale": {
      "type": "discount",
@@ -16585,8 +16827,8 @@
     "年終特價專區"
    ],
    "tw": {
-    "price": 590,
-    "maxPrice": 590,
+    "price": 390,
+    "maxPrice": 390,
     "origin": 1290,
     "sale": {
      "type": "discount",
@@ -17077,35 +17319,6 @@
     "sale": null,
     "url": "https://www.uniqlo.com/jp/ja/products/E491214-000/00",
     "img": "https://image.uniqlo.com/UQ/ST3/jp/imagesgoods/491214/item/jpgoods_65_491214_3x4.jpg"
-   }
-  },
-  {
-   "code": "491290",
-   "name": "內搭褲(10分)(羅紋印花)",
-   "gender": "新生兒/嬰幼兒",
-   "category": [
-    "寶寶／嬰幼兒衣服"
-   ],
-   "tw": {
-    "price": 249,
-    "maxPrice": 249,
-    "origin": null,
-    "sale": null,
-    "url": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000055758",
-    "img": "https://www.uniqlo.com/tw/hmall/test/u0000000055758/main/first/561/1.jpg"
-   },
-   "jp": {
-    "id": "E491290-000",
-    "codes": [
-     "491290"
-    ],
-    "name": "レギンス/10分丈/レギュラーフィット",
-    "price": 790,
-    "minPrice": 790,
-    "maxPrice": 790,
-    "sale": null,
-    "url": "https://www.uniqlo.com/jp/ja/products/E491290-000/00",
-    "img": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/491290/item/goods_11_491290_3x4.jpg"
    }
   },
   {
@@ -18317,37 +18530,6 @@
     "sale": null,
     "url": "https://www.uniqlo.com/jp/ja/products/E489818-000/00",
     "img": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/489818/item/goods_60_489818_3x4.jpg"
-   }
-  },
-  {
-   "code": "489830",
-   "name": "平口內褲",
-   "gender": "女裝",
-   "category": [
-    "內衣類",
-    "新．輕柔生活系列"
-   ],
-   "tw": {
-    "price": 190,
-    "maxPrice": 190,
-    "origin": null,
-    "sale": null,
-    "url": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000055609",
-    "img": "https://www.uniqlo.com/tw/hmall/test/u0000000055609/main/first/561/1.jpg"
-   },
-   "jp": {
-    "id": "E487066-000",
-    "codes": [
-     "487066",
-     "489830"
-    ],
-    "name": "コットンショーツ/ボクサー",
-    "price": 590,
-    "minPrice": 590,
-    "maxPrice": 590,
-    "sale": null,
-    "url": "https://www.uniqlo.com/jp/ja/products/E487066-000/00",
-    "img": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/487066/item/goods_60_487066_3x4.jpg"
    }
   },
   {
@@ -21432,40 +21614,6 @@
    }
   },
   {
-   "code": "492482",
-   "name": "毛絨刷毛短版背心",
-   "gender": "女裝",
-   "category": [
-    "T恤/休閒上衣/刷毛",
-    "秋冬聯名系列",
-    "年終特價專區"
-   ],
-   "tw": {
-    "price": 790,
-    "maxPrice": 790,
-    "origin": 990,
-    "sale": {
-     "type": "discount",
-     "until": null
-    },
-    "url": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000055419",
-    "img": "https://www.uniqlo.com/tw/hmall/test/u0000000055419/main/first/561/1.jpg"
-   },
-   "jp": {
-    "id": "E492482-000",
-    "codes": [
-     "492482"
-    ],
-    "name": "ボアフリースクロップドベスト",
-    "price": 3990,
-    "minPrice": 3990,
-    "maxPrice": 3990,
-    "sale": null,
-    "url": "https://www.uniqlo.com/jp/ja/products/E492482-000/00",
-    "img": "https://image.uniqlo.com/UQ/ST3/jp/imagesgoods/492482/item/jpgoods_09_492482_3x4.jpg"
-   }
-  },
-  {
    "code": "492483",
    "name": "刷毛裙",
    "gender": "女裝",
@@ -21508,13 +21656,17 @@
    "gender": "女裝",
    "category": [
     "T恤/休閒上衣/刷毛",
-    "秋冬聯名系列"
+    "秋冬聯名系列",
+    "年終特價專區"
    ],
    "tw": {
-    "price": 590,
-    "maxPrice": 590,
-    "origin": null,
-    "sale": null,
+    "price": 490,
+    "maxPrice": 490,
+    "origin": 590,
+    "sale": {
+     "type": "discount",
+     "until": null
+    },
     "url": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000055426",
     "img": "https://www.uniqlo.com/tw/hmall/test/u0000000055426/main/first/561/1.jpg"
    },
@@ -21533,17 +21685,96 @@
    }
   },
   {
-   "code": "486452",
-   "name": "Curious George絎縫家居服組(長袖)",
-   "gender": "新生兒/嬰幼兒",
+   "code": "492772",
+   "name": "毛絨刷毛背心",
+   "gender": "女童",
    "category": [
-    "寶寶／嬰幼兒衣服"
+    "外套類",
+    "T恤/休閒/刷毛",
+    "秋冬聯名系列",
+    "年終特價專區",
+    "男童(男女童適穿)",
+    "女童GIRLS"
    ],
    "tw": {
     "price": 590,
     "maxPrice": 590,
-    "origin": null,
+    "origin": 690,
+    "sale": {
+     "type": "discount",
+     "until": null
+    },
+    "url": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000055425",
+    "img": "https://www.uniqlo.com/tw/hmall/test/u0000000055425/main/first/561/1.jpg"
+   },
+   "jp": {
+    "id": "E492772-000",
+    "codes": [
+     "492772"
+    ],
+    "name": "GIRLS ボアフリースベスト",
+    "price": 2990,
+    "minPrice": 2990,
+    "maxPrice": 2990,
     "sale": null,
+    "url": "https://www.uniqlo.com/jp/ja/products/E492772-000/00",
+    "img": "https://image.uniqlo.com/UQ/ST3/jp/imagesgoods/492772/item/jpgoods_10_492772_3x4.jpg"
+   }
+  },
+  {
+   "code": "493362",
+   "name": "HEATTECH針織手套",
+   "gender": "女裝",
+   "category": [
+    "T恤/休閒上衣/刷毛",
+    "HEATTECH吸濕發熱衣系列",
+    "配件(男女適用)",
+    "秋冬聯名系列",
+    "年終特價專區"
+   ],
+   "tw": {
+    "price": 390,
+    "maxPrice": 390,
+    "origin": 590,
+    "sale": {
+     "type": "discount",
+     "until": null
+    },
+    "url": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000055417",
+    "img": "https://www.uniqlo.com/tw/hmall/test/u0000000055417/main/first/561/1.jpg"
+   },
+   "jp": {
+    "id": "E493362-000",
+    "codes": [
+     "493362"
+    ],
+    "name": "ヒートテックニットグローブ",
+    "price": 1290,
+    "minPrice": 1290,
+    "maxPrice": 1290,
+    "sale": {
+     "type": "limited"
+    },
+    "url": "https://www.uniqlo.com/jp/ja/products/E493362-000/00",
+    "img": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/493362/item/goods_09_493362_3x4.jpg"
+   }
+  },
+  {
+   "code": "486452",
+   "name": "Curious George絎縫家居服組(長袖)",
+   "gender": "新生兒/嬰幼兒",
+   "category": [
+    "寶寶／嬰幼兒衣服",
+    "年終特價專區"
+   ],
+   "tw": {
+    "price": 490,
+    "maxPrice": 490,
+    "origin": 590,
+    "sale": {
+     "type": "discount",
+     "until": null
+    },
     "url": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000055308",
     "img": "https://www.uniqlo.com/tw/hmall/test/u0000000055308/main/first/561/1.jpg"
    },
@@ -21568,13 +21799,17 @@
    "name": "Curious George絎縫家居服組(長袖)",
    "gender": "新生兒/嬰幼兒",
    "category": [
-    "寶寶／嬰幼兒衣服"
+    "寶寶／嬰幼兒衣服",
+    "年終特價專區"
    ],
    "tw": {
-    "price": 590,
-    "maxPrice": 590,
-    "origin": null,
-    "sale": null,
+    "price": 490,
+    "maxPrice": 490,
+    "origin": 590,
+    "sale": {
+     "type": "discount",
+     "until": null
+    },
     "url": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000055307",
     "img": "https://www.uniqlo.com/tw/hmall/test/u0000000055307/main/first/561/1.jpg"
    },
@@ -21631,9 +21866,9 @@
    "name": "無鋼圈美型胸罩(3D包覆)",
    "gender": "女裝",
    "category": [
-    "年終特價專區",
     "內衣類",
-    "新．輕柔生活系列"
+    "新．輕柔生活系列",
+    "年終特價專區"
    ],
    "tw": {
     "price": 590,
@@ -22404,8 +22639,8 @@
     "LifeWear 2026 Winter 冬季商品"
    ],
    "tw": {
-    "price": 790,
-    "maxPrice": 790,
+    "price": 590,
+    "maxPrice": 590,
     "origin": 1290,
     "sale": {
      "type": "discount",
@@ -22440,8 +22675,8 @@
     "LifeWear 2026 Winter 冬季商品"
    ],
    "tw": {
-    "price": 990,
-    "maxPrice": 990,
+    "price": 790,
+    "maxPrice": 790,
     "origin": 1290,
     "sale": {
      "type": "discount",
@@ -22478,8 +22713,8 @@
     "LifeWear 2026 Winter 冬季商品"
    ],
    "tw": {
-    "price": 990,
-    "maxPrice": 990,
+    "price": 790,
+    "maxPrice": 790,
     "origin": 1290,
     "sale": {
      "type": "discount",
@@ -22799,8 +23034,8 @@
     "襯衫‧POLO衫"
    ],
    "tw": {
-    "price": 590,
-    "maxPrice": 590,
+    "price": 390,
+    "maxPrice": 390,
     "origin": 1290,
     "sale": {
      "type": "discount",
@@ -22826,42 +23061,6 @@
    }
   },
   {
-   "code": "491361",
-   "name": "3D織法V領針織衫(長袖)",
-   "gender": "男裝",
-   "category": [
-    "針織衫/開襟外套",
-    "秋冬聯名系列",
-    "年終特價專區"
-   ],
-   "tw": {
-    "price": 490,
-    "maxPrice": 490,
-    "origin": 990,
-    "sale": {
-     "type": "discount",
-     "until": null
-    },
-    "url": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000055351",
-    "img": "https://www.uniqlo.com/tw/hmall/test/u0000000055351/main/first/561/1.jpg"
-   },
-   "jp": {
-    "id": "E491361-000",
-    "codes": [
-     "491361"
-    ],
-    "name": "3D Vネックセーター",
-    "price": 1290,
-    "minPrice": 1290,
-    "maxPrice": 1290,
-    "sale": {
-     "type": "discount"
-    },
-    "url": "https://www.uniqlo.com/jp/ja/products/E491361-000/00",
-    "img": "https://image.uniqlo.com/UQ/ST3/jp/imagesgoods/491361/item/jpgoods_09_491361_3x4.jpg"
-   }
-  },
-  {
    "code": "491365",
    "name": "3D織法高領針織衫(長袖)",
    "gender": "男裝",
@@ -22873,8 +23072,8 @@
     "T恤/休閒/刷毛"
    ],
    "tw": {
-    "price": 590,
-    "maxPrice": 590,
+    "price": 390,
+    "maxPrice": 390,
     "origin": 1290,
     "sale": {
      "type": "discount",
@@ -23100,8 +23299,8 @@
    "name": "Hybrid羽絨大衣",
    "gender": "男裝",
    "category": [
-    "年終特價專區",
-    "外套類"
+    "外套類",
+    "年終特價專區"
    ],
    "tw": {
     "price": 3490,
@@ -23216,8 +23415,8 @@
     "年終特價專區"
    ],
    "tw": {
-    "price": 1290,
-    "maxPrice": 1290,
+    "price": 990,
+    "maxPrice": 990,
     "origin": 1490,
     "sale": {
      "type": "discount",
@@ -23289,8 +23488,8 @@
     "外套類"
    ],
    "tw": {
-    "price": 1490,
-    "maxPrice": 1490,
+    "price": 1290,
+    "maxPrice": 1290,
     "origin": 1990,
     "sale": {
      "type": "discount",
@@ -23818,7 +24017,7 @@
     ],
     "name": "ヒートテックライニングミトン",
     "price": 1290,
-    "minPrice": 990,
+    "minPrice": 1290,
     "maxPrice": 1290,
     "sale": {
      "type": "limited"
@@ -24404,8 +24603,8 @@
    "gender": "新生兒/嬰幼兒",
    "category": [
     "寶寶／嬰幼兒衣服",
-    "年終特價專區",
-    "LifeWear 2026 Winter 冬季商品"
+    "LifeWear 2026 Winter 冬季商品",
+    "年終特價專區"
    ],
    "tw": {
     "price": 390,
@@ -24440,8 +24639,8 @@
    "gender": "新生兒/嬰幼兒",
    "category": [
     "寶寶／嬰幼兒衣服",
-    "年終特價專區",
-    "LifeWear 2026 Winter 冬季商品"
+    "LifeWear 2026 Winter 冬季商品",
+    "年終特價專區"
    ],
    "tw": {
     "price": 390,
@@ -24546,8 +24745,8 @@
    "gender": "新生兒/嬰幼兒",
    "category": [
     "寶寶／嬰幼兒衣服",
-    "年終特價專區",
-    "LifeWear 2026 Winter 冬季商品"
+    "LifeWear 2026 Winter 冬季商品",
+    "年終特價專區"
    ],
    "tw": {
     "price": 790,
@@ -24582,8 +24781,8 @@
    "gender": "新生兒/嬰幼兒",
    "category": [
     "寶寶／嬰幼兒衣服",
-    "年終特價專區",
-    "LifeWear 2026 Winter 冬季商品"
+    "LifeWear 2026 Winter 冬季商品",
+    "年終特價專區"
    ],
    "tw": {
     "price": 790,
@@ -25089,8 +25288,8 @@
     "外套類"
    ],
    "tw": {
-    "price": 1690,
-    "maxPrice": 1690,
+    "price": 1490,
+    "maxPrice": 1490,
     "origin": 2990,
     "sale": {
      "type": "discount",
@@ -25198,8 +25397,8 @@
     "LifeWear 2026 Winter 冬季商品"
    ],
    "tw": {
-    "price": 790,
-    "maxPrice": 790,
+    "price": 590,
+    "maxPrice": 590,
     "origin": 990,
     "sale": {
      "type": "discount",
@@ -25407,7 +25606,7 @@
     ],
     "name": "フリースジャケット",
     "price": 2990,
-    "minPrice": 1990,
+    "minPrice": 2990,
     "maxPrice": 2990,
     "sale": null,
     "url": "https://www.uniqlo.com/jp/ja/products/E469956-000/00",
@@ -25891,41 +26090,6 @@
    }
   },
   {
-   "code": "488902",
-   "name": "絎縫連身衣(長袖)",
-   "gender": "新生兒/嬰幼兒",
-   "category": [
-    "新生兒系列",
-    "年終特價專區"
-   ],
-   "tw": {
-    "price": 490,
-    "maxPrice": 490,
-    "origin": 590,
-    "sale": {
-     "type": "discount",
-     "until": null
-    },
-    "url": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000055105",
-    "img": "https://www.uniqlo.com/tw/hmall/test/u0000000055105/main/first/561/1.jpg"
-   },
-   "jp": {
-    "id": "E488902-000",
-    "codes": [
-     "488902"
-    ],
-    "name": "キルトカバーオール",
-    "price": 1290,
-    "minPrice": 1290,
-    "maxPrice": 1290,
-    "sale": {
-     "type": "discount"
-    },
-    "url": "https://www.uniqlo.com/jp/ja/products/E488902-000/00",
-    "img": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/488902/item/goods_60_488902_3x4.jpg"
-   }
-  },
-  {
    "code": "488903",
    "name": "絎縫連身衣(長袖)(拼色)",
    "gender": "新生兒/嬰幼兒",
@@ -25935,8 +26099,8 @@
     "LifeWear 2026 Winter 冬季商品"
    ],
    "tw": {
-    "price": 490,
-    "maxPrice": 490,
+    "price": 390,
+    "maxPrice": 390,
     "origin": 590,
     "sale": {
      "type": "discount",
@@ -26040,8 +26204,8 @@
     "年終特價專區"
    ],
    "tw": {
-    "price": 490,
-    "maxPrice": 490,
+    "price": 390,
+    "maxPrice": 390,
     "origin": 590,
     "sale": {
      "type": "discount",
@@ -26132,7 +26296,7 @@
      "type": "discount"
     },
     "url": "https://www.uniqlo.com/jp/ja/products/E491268-000/00",
-    "img": "https://image.uniqlo.com/UQ/ST3/jp/imagesgoods/491268/item/jpgoods_19_491268_3x4.jpg"
+    "img": "https://image.uniqlo.com/UQ/ST3/jp/imagesgoods/491268/item/jpgoods_08_491268_3x4.jpg"
    }
   },
   {
@@ -26244,42 +26408,6 @@
     },
     "url": "https://www.uniqlo.com/jp/ja/products/E488210-000/00",
     "img": "https://image.uniqlo.com/UQ/ST3/jp/imagesgoods/488210/item/jpgoods_69_488210_3x4.jpg"
-   }
-  },
-  {
-   "code": "491086",
-   "name": "美麗諾混紡亨利領針織衫(長袖)",
-   "gender": "女裝",
-   "category": [
-    "秋冬聯名系列",
-    "年終特價專區",
-    "針織衫/開襟外套"
-   ],
-   "tw": {
-    "price": 790,
-    "maxPrice": 790,
-    "origin": 990,
-    "sale": {
-     "type": "discount",
-     "until": null
-    },
-    "url": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000055027",
-    "img": "https://www.uniqlo.com/tw/hmall/test/u0000000055027/main/first/561/1.jpg"
-   },
-   "jp": {
-    "id": "E491086-000",
-    "codes": [
-     "491086"
-    ],
-    "name": "メリノブレンドヘンリーネックセーター",
-    "price": 1990,
-    "minPrice": 1990,
-    "maxPrice": 1990,
-    "sale": {
-     "type": "discount"
-    },
-    "url": "https://www.uniqlo.com/jp/ja/products/E491086-000/00",
-    "img": "https://image.uniqlo.com/UQ/ST3/jp/imagesgoods/491086/item/jpgoods_69_491086_3x4.jpg"
    }
   },
   {
@@ -27012,8 +27140,8 @@
     "外套類"
    ],
    "tw": {
-    "price": 790,
-    "maxPrice": 790,
+    "price": 590,
+    "maxPrice": 590,
     "origin": 1290,
     "sale": {
      "type": "discount",
@@ -27070,43 +27198,6 @@
     "sale": null,
     "url": "https://www.uniqlo.com/jp/ja/products/E486120-000/00",
     "img": "https://image.uniqlo.com/UQ/ST3/jp/imagesgoods/486120/item/jpgoods_31_486120_3x4.jpg"
-   }
-  },
-  {
-   "code": "488007",
-   "name": "Mickey＆Friends 印花休閒上衣",
-   "gender": "新生兒/嬰幼兒",
-   "category": [
-    "寶寶／嬰幼兒衣服",
-    "年終特價專區",
-    "UT印花T恤系列",
-    "UT 印花T恤系列"
-   ],
-   "tw": {
-    "price": 490,
-    "maxPrice": 490,
-    "origin": 590,
-    "sale": {
-     "type": "discount",
-     "until": null
-    },
-    "url": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000054877",
-    "img": "https://www.uniqlo.com/tw/hmall/test/u0000000054877/main/first/561/1.jpg"
-   },
-   "jp": {
-    "id": "E488007-000",
-    "codes": [
-     "488007"
-    ],
-    "name": "ミッキー&フレンズ スウェットシャツ",
-    "price": 1290,
-    "minPrice": 1290,
-    "maxPrice": 1290,
-    "sale": {
-     "type": "discount"
-    },
-    "url": "https://www.uniqlo.com/jp/ja/products/E488007-000/00",
-    "img": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/488007/item/goods_55_488007_3x4.jpg"
    }
   },
   {
@@ -27616,47 +27707,6 @@
     },
     "url": "https://www.uniqlo.com/jp/ja/products/E485422-000/00",
     "img": "https://image.uniqlo.com/UQ/ST3/jp/imagesgoods/485422/item/jpgoods_12_485422_3x4.jpg"
-   }
-  },
-  {
-   "code": "485826",
-   "name": "HEATTECH極暖喀什米爾混紡圓領T恤(長袖)",
-   "gender": "女裝",
-   "category": [
-    "秋冬聯名系列",
-    "內衣類",
-    "HEATTECH吸濕發熱衣系列",
-    "年終特價專區",
-    "LifeWear 2026 Winter 冬季商品"
-   ],
-   "tw": {
-    "price": 490,
-    "maxPrice": 490,
-    "origin": 690,
-    "sale": {
-     "type": "discount",
-     "until": null
-    },
-    "url": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000056021",
-    "img": "https://www.uniqlo.com/tw/hmall/test/u0000000056021/main/first/561/1.jpg"
-   },
-   "jp": {
-    "id": "E469765-000",
-    "codes": [
-     "469765",
-     "485827",
-     "485826",
-     "478955"
-    ],
-    "name": "極暖ヒートテックカシミヤブレンドクルーネックT",
-    "price": 1990,
-    "minPrice": 1990,
-    "maxPrice": 1990,
-    "sale": {
-     "type": "discount"
-    },
-    "url": "https://www.uniqlo.com/jp/ja/products/E469765-000/01",
-    "img": "https://image.uniqlo.com/UQ/ST3/jp/imagesgoods/469765/item/jpgoods_15_469765_3x4.jpg"
    }
   },
   {
@@ -29522,7 +29572,44 @@
      "type": "discount"
     },
     "url": "https://www.uniqlo.com/jp/ja/products/E488288-000/00",
-    "img": "https://image.uniqlo.com/UQ/ST3/jp/imagesgoods/488288/item/jpgoods_60_488288_3x4.jpg"
+    "img": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/488288/item/goods_62_488288_3x4.jpg"
+   }
+  },
+  {
+   "code": "488816",
+   "name": "百褶褲裙(條紋)",
+   "gender": "女裝",
+   "category": [
+    "下身類",
+    "年終特價專區",
+    "洋裝/裙子",
+    "LifeWear 2026 Winter 冬季商品"
+   ],
+   "tw": {
+    "price": 390,
+    "maxPrice": 390,
+    "origin": 790,
+    "sale": {
+     "type": "discount",
+     "until": null
+    },
+    "url": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000054384",
+    "img": "https://www.uniqlo.com/tw/hmall/test/u0000000054384/main/first/561/1.jpg"
+   },
+   "jp": {
+    "id": "E488816-000",
+    "codes": [
+     "488816"
+    ],
+    "name": "プリーツスコート/ストライプ",
+    "price": 990,
+    "minPrice": 990,
+    "maxPrice": 990,
+    "sale": {
+     "type": "discount"
+    },
+    "url": "https://www.uniqlo.com/jp/ja/products/E488816-000/00",
+    "img": "https://image.uniqlo.com/UQ/ST3/jp/imagesgoods/488816/item/jpgoods_69_488816_3x4.jpg"
    }
   },
   {
@@ -31246,13 +31333,13 @@
    "name": "合身卡其褲",
    "gender": "男裝",
    "category": [
+    "年終特價專區",
     "下身類",
-    "LifeWear 2026 Winter 冬季商品",
-    "年終特價專區"
+    "LifeWear 2026 Winter 冬季商品"
    ],
    "tw": {
-    "price": 590,
-    "maxPrice": 590,
+    "price": 390,
+    "maxPrice": 390,
     "origin": 1290,
     "sale": {
      "type": "discount",
@@ -31359,8 +31446,8 @@
     "LifeWear 2026 Winter 冬季商品"
    ],
    "tw": {
-    "price": 790,
-    "maxPrice": 790,
+    "price": 590,
+    "maxPrice": 590,
     "origin": 1290,
     "sale": {
      "type": "discount",
@@ -31384,43 +31471,6 @@
     },
     "url": "https://www.uniqlo.com/jp/ja/products/E487978-000/00",
     "img": "https://image.uniqlo.com/UQ/ST3/jp/imagesgoods/487978/item/jpgoods_66_487978_3x4.jpg"
-   }
-  },
-  {
-   "code": "488010",
-   "name": "SMART寬褲",
-   "gender": "女裝",
-   "category": [
-    "下身類",
-    "年終特價專區",
-    "洋裝/裙子",
-    "LifeWear 2026 Winter 冬季商品"
-   ],
-   "tw": {
-    "price": 490,
-    "maxPrice": 490,
-    "origin": 790,
-    "sale": {
-     "type": "discount",
-     "until": null
-    },
-    "url": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000054417",
-    "img": "https://www.uniqlo.com/tw/hmall/test/u0000000054417/main/first/561/1.jpg"
-   },
-   "jp": {
-    "id": "E488010-000",
-    "codes": [
-     "488010"
-    ],
-    "name": "スマートキュロット",
-    "price": 990,
-    "minPrice": 990,
-    "maxPrice": 990,
-    "sale": {
-     "type": "discount"
-    },
-    "url": "https://www.uniqlo.com/jp/ja/products/E488010-000/01",
-    "img": "https://image.uniqlo.com/UQ/ST3/jp/imagesgoods/488010/item/jpgoods_30_488010_3x4.jpg"
    }
   },
   {
@@ -31490,141 +31540,6 @@
    }
   },
   {
-   "code": "488094",
-   "name": "拼色長襪",
-   "gender": "男裝",
-   "category": [
-    "內衣類",
-    "年終特價專區"
-   ],
-   "tw": {
-    "price": 79,
-    "maxPrice": 79,
-    "origin": 120,
-    "sale": {
-     "type": "discount",
-     "until": null
-    },
-    "url": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000054552",
-    "img": "https://www.uniqlo.com/tw/hmall/test/u0000000054552/main/first/561/1.jpg"
-   },
-   "jp": {
-    "id": "E488094-000",
-    "codes": [
-     "488094"
-    ],
-    "name": "ソックス/メランジカラーブロック",
-    "price": 390,
-    "minPrice": 390,
-    "maxPrice": 390,
-    "sale": null,
-    "url": "https://www.uniqlo.com/jp/ja/products/E488094-000/00",
-    "img": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/488094/item/goods_65_488094_3x4.jpg"
-   }
-  },
-  {
-   "code": "488828",
-   "name": "工裝外套(牛仔)",
-   "gender": "男裝",
-   "category": [
-    "年終特價專區",
-    "外套類"
-   ],
-   "tw": {
-    "price": 790,
-    "maxPrice": 790,
-    "origin": 1490,
-    "sale": {
-     "type": "discount",
-     "until": null
-    },
-    "url": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000054616",
-    "img": "https://www.uniqlo.com/tw/hmall/test/u0000000054616/main/first/561/1.jpg"
-   },
-   "jp": {
-    "id": "E488828-000",
-    "codes": [
-     "488828",
-     "488829"
-    ],
-    "name": "カバーオール/デニム",
-    "price": 2990,
-    "minPrice": 2990,
-    "maxPrice": 2990,
-    "sale": {
-     "type": "discount"
-    },
-    "url": "https://www.uniqlo.com/jp/ja/products/E488828-000/00",
-    "img": "https://image.uniqlo.com/UQ/ST3/jp/imagesgoods/488828/item/jpgoods_68_488828_3x4.jpg"
-   }
-  },
-  {
-   "code": "488922",
-   "name": "寬版舒適內搭褲(10分)",
-   "gender": "新生兒/嬰幼兒",
-   "category": [
-    "寶寶／嬰幼兒衣服",
-    "年終特價專區"
-   ],
-   "tw": {
-    "price": 190,
-    "maxPrice": 190,
-    "origin": 249,
-    "sale": {
-     "type": "discount",
-     "until": null
-    },
-    "url": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000055807",
-    "img": "https://www.uniqlo.com/tw/hmall/test/u0000000055807/main/first/561/1.jpg"
-   },
-   "jp": {
-    "id": "E488922-000",
-    "codes": [
-     "488922"
-    ],
-    "name": "レギンス/10分丈/リラックスフィット",
-    "price": 790,
-    "minPrice": 500,
-    "maxPrice": 790,
-    "sale": null,
-    "url": "https://www.uniqlo.com/jp/ja/products/E488922-000/00",
-    "img": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/488922/item/goods_03_488922_3x4.jpg"
-   }
-  },
-  {
-   "code": "488961",
-   "name": "中筒泡泡襪2雙",
-   "gender": "女裝",
-   "category": [
-    "內衣類",
-    "年終特價專區"
-   ],
-   "tw": {
-    "price": 190,
-    "maxPrice": 190,
-    "origin": 290,
-    "sale": {
-     "type": "discount",
-     "until": null
-    },
-    "url": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000054402",
-    "img": "https://www.uniqlo.com/tw/hmall/test/u0000000054402/main/first/561/1.jpg"
-   },
-   "jp": {
-    "id": "E488961-000",
-    "codes": [
-     "488961"
-    ],
-    "name": "ロングルーズソックス2P",
-    "price": 990,
-    "minPrice": 990,
-    "maxPrice": 990,
-    "sale": null,
-    "url": "https://www.uniqlo.com/jp/ja/products/E488961-000/00",
-    "img": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/488961/item/goods_01_488961_3x4.jpg"
-   }
-  },
-  {
    "code": "489483",
    "name": "羅紋背心(條紋)",
    "gender": "女裝",
@@ -31670,8 +31585,8 @@
     "年終特價專區"
    ],
    "tw": {
-    "price": 790,
-    "maxPrice": 790,
+    "price": 590,
+    "maxPrice": 590,
     "origin": 1290,
     "sale": {
      "type": "discount",
@@ -31725,87 +31640,6 @@
     "sale": null,
     "url": "https://www.uniqlo.com/jp/ja/products/E485408-000/00",
     "img": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/485408/item/goods_00_485408_3x4.jpg"
-   }
-  },
-  {
-   "code": "485824",
-   "name": "HEATTECH極暖喀什米爾混紡高領T恤(長袖)",
-   "gender": "女裝",
-   "category": [
-    "T恤/休閒上衣/刷毛",
-    "秋冬聯名系列",
-    "內衣類",
-    "HEATTECH吸濕發熱衣系列",
-    "年終特價專區",
-    "LifeWear 2026 Winter 冬季商品"
-   ],
-   "tw": {
-    "price": 490,
-    "maxPrice": 490,
-    "origin": 690,
-    "sale": {
-     "type": "discount",
-     "until": null
-    },
-    "url": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000056022",
-    "img": "https://www.uniqlo.com/tw/hmall/test/u0000000056022/main/first/561/1.jpg"
-   },
-   "jp": {
-    "id": "E471601-000",
-    "codes": [
-     "471601",
-     "485825",
-     "485824",
-     "478954"
-    ],
-    "name": "極暖ヒートテックカシミヤブレンドタートルネックT",
-    "price": 1990,
-    "minPrice": 1990,
-    "maxPrice": 1990,
-    "sale": {
-     "type": "limited"
-    },
-    "url": "https://www.uniqlo.com/jp/ja/products/E471601-000/00",
-    "img": "https://image.uniqlo.com/UQ/ST3/jp/imagesgoods/471601/item/jpgoods_09_471601_3x4.jpg"
-   }
-  },
-  {
-   "code": "485828",
-   "name": "HEATTECH極暖喀什米爾混紡U領T恤(長袖)",
-   "gender": "女裝",
-   "category": [
-    "HEATTECH吸濕發熱衣系列",
-    "秋冬聯名系列",
-    "年終特價專區",
-    "內衣類"
-   ],
-   "tw": {
-    "price": 490,
-    "maxPrice": 490,
-    "origin": 690,
-    "sale": {
-     "type": "discount",
-     "until": null
-    },
-    "url": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000056020",
-    "img": "https://www.uniqlo.com/tw/hmall/test/u0000000056020/main/first/561/1.jpg"
-   },
-   "jp": {
-    "id": "E480342-000",
-    "codes": [
-     "480342",
-     "488776",
-     "485828"
-    ],
-    "name": "極暖ヒートテックカシミヤブレンドUネックT",
-    "price": 1990,
-    "minPrice": 1990,
-    "maxPrice": 1990,
-    "sale": {
-     "type": "limited"
-    },
-    "url": "https://www.uniqlo.com/jp/ja/products/E480342-000/00",
-    "img": "https://image.uniqlo.com/UQ/ST3/jp/imagesgoods/480342/item/jpgoods_30_480342_3x4.jpg"
    }
   },
   {
@@ -31876,8 +31710,8 @@
    "name": "牛津襯衫(長袖)",
    "gender": "男裝",
    "category": [
-    "年終特價專區",
-    "襯衫‧POLO衫"
+    "襯衫‧POLO衫",
+    "年終特價專區"
    ],
    "tw": {
     "price": 590,
@@ -31919,8 +31753,8 @@
    "name": "牛津襯衫(長袖)(條紋)",
    "gender": "男裝",
    "category": [
-    "年終特價專區",
-    "襯衫‧POLO衫"
+    "襯衫‧POLO衫",
+    "年終特價專區"
    ],
    "tw": {
     "price": 590,
@@ -32255,42 +32089,6 @@
    }
   },
   {
-   "code": "487088",
-   "name": "襪子3雙",
-   "gender": "女裝",
-   "category": [
-    "內衣類",
-    "年終特價專區"
-   ],
-   "tw": {
-    "price": 190,
-    "maxPrice": 190,
-    "origin": 290,
-    "sale": {
-     "type": "discount",
-     "until": null
-    },
-    "url": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000055582",
-    "img": "https://www.uniqlo.com/tw/hmall/test/u0000000055582/main/first/561/1.jpg"
-   },
-   "jp": {
-    "id": "E477074-000",
-    "codes": [
-     "477074",
-     "487088",
-     "482721",
-     "480277"
-    ],
-    "name": "ルーズソックス/3足組",
-    "price": 990,
-    "minPrice": 990,
-    "maxPrice": 990,
-    "sale": null,
-    "url": "https://www.uniqlo.com/jp/ja/products/E477074-000/00",
-    "img": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/477074/item/goods_04_477074_3x4.jpg"
-   }
-  },
-  {
    "code": "487092",
    "name": "襪子3雙",
    "gender": "女裝",
@@ -32390,6 +32188,44 @@
    }
   },
   {
+   "code": "487338",
+   "name": "PEANUTS DRY印花休閒上衣(長袖)",
+   "gender": "童裝",
+   "category": [
+    "UT印花T恤系列",
+    "T恤/休閒/刷毛",
+    "年終特價專區",
+    "男童(男女童適穿)",
+    "女童GIRLS",
+    "UT 印花T恤系列",
+    "LifeWear 2026 Winter 冬季商品"
+   ],
+   "tw": {
+    "price": 490,
+    "maxPrice": 490,
+    "origin": 590,
+    "sale": {
+     "type": "discount",
+     "until": null
+    },
+    "url": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000054375",
+    "img": "https://www.uniqlo.com/tw/hmall/test/u0000000054375/main/first/561/1.jpg"
+   },
+   "jp": {
+    "id": "E487338-000",
+    "codes": [
+     "487338"
+    ],
+    "name": "ピーナッツ ドライスウェットシャツ",
+    "price": 1990,
+    "minPrice": 1990,
+    "maxPrice": 1990,
+    "sale": null,
+    "url": "https://www.uniqlo.com/jp/ja/products/E487338-000/00",
+    "img": "https://image.uniqlo.com/UQ/ST3/jp/imagesgoods/487338/item/jpgoods_02_487338_3x4.jpg"
+   }
+  },
+  {
    "code": "487340",
    "name": "PEANUTS DRY印花休閒上衣(長袖)",
    "gender": "童裝",
@@ -32433,13 +32269,17 @@
    "gender": "女裝",
    "category": [
     "家居系列",
-    "下身類"
+    "下身類",
+    "年終特價專區"
    ],
    "tw": {
-    "price": 790,
-    "maxPrice": 790,
-    "origin": null,
-    "sale": null,
+    "price": 590,
+    "maxPrice": 590,
+    "origin": 790,
+    "sale": {
+     "type": "discount",
+     "until": null
+    },
     "url": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000054381",
     "img": "https://www.uniqlo.com/tw/hmall/test/u0000000054381/main/first/561/1.jpg"
    },
@@ -32766,43 +32606,6 @@
     "sale": null,
     "url": "https://www.uniqlo.com/jp/ja/products/E489058-000/00",
     "img": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/489058/item/goods_59_489058_3x4.jpg"
-   }
-  },
-  {
-   "code": "490634",
-   "name": "繭型褲",
-   "gender": "男裝",
-   "category": [
-    "秋冬聯名系列",
-    "下身類",
-    "年終特價專區",
-    "LifeWear 2026 Winter 冬季商品"
-   ],
-   "tw": {
-    "price": 590,
-    "maxPrice": 590,
-    "origin": 1290,
-    "sale": {
-     "type": "discount",
-     "until": null
-    },
-    "url": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000055317",
-    "img": "https://www.uniqlo.com/tw/hmall/test/u0000000055317/main/first/561/1.jpg"
-   },
-   "jp": {
-    "id": "E484875-000",
-    "codes": [
-     "484875",
-     "493505",
-     "490634"
-    ],
-    "name": "バレルレッグパンツ",
-    "price": 4990,
-    "minPrice": 4990,
-    "maxPrice": 4990,
-    "sale": null,
-    "url": "https://www.uniqlo.com/jp/ja/products/E484875-000/00",
-    "img": "https://image.uniqlo.com/UQ/ST3/jp/imagesgoods/484875/item/jpgoods_01_484875_3x4.jpg"
    }
   },
   {
@@ -33772,6 +33575,38 @@
    }
   },
   {
+   "code": "486458",
+   "name": "弧形迷你肩背包",
+   "gender": "女裝",
+   "category": [
+    "童裝配件",
+    "配件(男女適用)",
+    "LifeWear 2026 Winter 冬季商品"
+   ],
+   "tw": {
+    "price": 390,
+    "maxPrice": 390,
+    "origin": null,
+    "sale": null,
+    "url": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000054229",
+    "img": "https://www.uniqlo.com/tw/hmall/test/u0000000054229/main/first/561/1.jpg"
+   },
+   "jp": {
+    "id": "E481610-000",
+    "codes": [
+     "481610",
+     "486458"
+    ],
+    "name": "ラウンドミニショルダーバッグ",
+    "price": 1500,
+    "minPrice": 1500,
+    "maxPrice": 1500,
+    "sale": null,
+    "url": "https://www.uniqlo.com/jp/ja/products/E481610-000/00",
+    "img": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/481610/item/goods_09_481610_3x4.jpg"
+   }
+  },
+  {
    "code": "486581",
    "name": "府綢襯衫(長袖)(鈕釦領)",
    "gender": "男裝",
@@ -34415,46 +34250,6 @@
    }
   },
   {
-   "code": "486612",
-   "name": "牛仔襯衫(長袖)",
-   "gender": "男裝",
-   "category": [
-    "T恤/休閒上衣/刷毛",
-    "秋冬聯名系列",
-    "休閒襯衫．設計上衣．POLO衫",
-    "年終特價專區",
-    "T恤/休閒/刷毛",
-    "襯衫‧POLO衫",
-    "LifeWear 2026 Winter 冬季商品"
-   ],
-   "tw": {
-    "price": 590,
-    "maxPrice": 590,
-    "origin": 990,
-    "sale": {
-     "type": "discount",
-     "until": null
-    },
-    "url": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000054436",
-    "img": "https://www.uniqlo.com/tw/hmall/test/u0000000054436/main/first/561/1.jpg"
-   },
-   "jp": {
-    "id": "E486612-000",
-    "codes": [
-     "486612"
-    ],
-    "name": "デニムシャツ",
-    "price": 1990,
-    "minPrice": 1990,
-    "maxPrice": 1990,
-    "sale": {
-     "type": "discount"
-    },
-    "url": "https://www.uniqlo.com/jp/ja/products/E486612-000/00",
-    "img": "https://image.uniqlo.com/UQ/ST3/jp/imagesgoods/486612/item/jpgoods_08_486612_3x4.jpg"
-   }
-  },
-  {
    "code": "486875",
    "name": "棉質條紋平口內褲(中腰)",
    "gender": "男裝",
@@ -34999,8 +34794,8 @@
     "LifeWear 2026 Winter 冬季商品"
    ],
    "tw": {
-    "price": 790,
-    "maxPrice": 790,
+    "price": 590,
+    "maxPrice": 590,
     "origin": 1290,
     "sale": {
      "type": "discount",
@@ -35034,8 +34829,8 @@
     "年終特價專區"
    ],
    "tw": {
-    "price": 790,
-    "maxPrice": 790,
+    "price": 590,
+    "maxPrice": 590,
     "origin": 1290,
     "sale": {
      "type": "discount",
@@ -35068,8 +34863,8 @@
     "年終特價專區"
    ],
    "tw": {
-    "price": 790,
-    "maxPrice": 790,
+    "price": 590,
+    "maxPrice": 590,
     "origin": 1290,
     "sale": {
      "type": "discount",
@@ -35122,45 +34917,6 @@
     "sale": null,
     "url": "https://www.uniqlo.com/jp/ja/products/E482722-000/00",
     "img": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/482722/item/goods_09_482722_3x4.jpg"
-   }
-  },
-  {
-   "code": "487091",
-   "name": "襪子3雙",
-   "gender": "女裝",
-   "category": [
-    "內衣類",
-    "年終特價專區"
-   ],
-   "tw": {
-    "price": 190,
-    "maxPrice": 190,
-    "origin": 290,
-    "sale": {
-     "type": "discount",
-     "until": null
-    },
-    "url": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000055581",
-    "img": "https://www.uniqlo.com/tw/hmall/test/u0000000055581/main/first/561/1.jpg"
-   },
-   "jp": {
-    "id": "E460431-000",
-    "codes": [
-     "460431",
-     "487091",
-     "482724",
-     "480701",
-     "473956",
-     "469806",
-     "464379"
-    ],
-    "name": "ソックス/3足組/リブ",
-    "price": 990,
-    "minPrice": 990,
-    "maxPrice": 990,
-    "sale": null,
-    "url": "https://www.uniqlo.com/jp/ja/products/E460431-000/00",
-    "img": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/460431/item/goods_01_460431_3x4.jpg"
    }
   },
   {
@@ -35303,6 +35059,41 @@
     "sale": null,
     "url": "https://www.uniqlo.com/jp/ja/products/E464149-000/00",
     "img": "https://image.uniqlo.com/UQ/ST3/jp/imagesgoods/464149/item/jpgoods_68_464149_3x4.jpg"
+   }
+  },
+  {
+   "code": "488089",
+   "name": "壓褶長裙",
+   "gender": "女裝",
+   "category": [
+    "洋裝/裙子",
+    "年終特價專區"
+   ],
+   "tw": {
+    "price": 190,
+    "maxPrice": 190,
+    "origin": 1290,
+    "sale": {
+     "type": "discount",
+     "until": null
+    },
+    "url": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000054105",
+    "img": "https://www.uniqlo.com/tw/hmall/test/u0000000054105/main/first/561/1.jpg"
+   },
+   "jp": {
+    "id": "E488089-000",
+    "codes": [
+     "488089"
+    ],
+    "name": "シャーリングスカート",
+    "price": 990,
+    "minPrice": 990,
+    "maxPrice": 990,
+    "sale": {
+     "type": "discount"
+    },
+    "url": "https://www.uniqlo.com/jp/ja/products/E488089-000/00",
+    "img": "https://image.uniqlo.com/UQ/ST3/jp/imagesgoods/488089/item/jpgoods_15_488089_3x4.jpg"
    }
   },
   {
@@ -38827,8 +38618,8 @@
     "年終特價專區"
    ],
    "tw": {
-    "price": 590,
-    "maxPrice": 590,
+    "price": 390,
+    "maxPrice": 390,
     "origin": 790,
     "sale": {
      "type": "discount",
@@ -38863,8 +38654,8 @@
     "年終特價專區"
    ],
    "tw": {
-    "price": 590,
-    "maxPrice": 590,
+    "price": 390,
+    "maxPrice": 390,
     "origin": 1290,
     "sale": {
      "type": "discount",
@@ -38892,42 +38683,6 @@
     },
     "url": "https://www.uniqlo.com/jp/ja/products/E463820-002/00",
     "img": "https://image.uniqlo.com/UQ/ST3/jp/imagesgoods/463820002/item/jpgoods_37_463820002_3x4.jpg"
-   }
-  },
-  {
-   "code": "484875",
-   "name": "繭型褲",
-   "gender": "男裝",
-   "category": [
-    "下身類",
-    "2026夏季精選系列",
-    "年終特價專區"
-   ],
-   "tw": {
-    "price": 590,
-    "maxPrice": 590,
-    "origin": 1290,
-    "sale": {
-     "type": "discount",
-     "until": null
-    },
-    "url": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000055318",
-    "img": "https://www.uniqlo.com/tw/hmall/test/u0000000055318/main/first/561/1.jpg"
-   },
-   "jp": {
-    "id": "E484875-000",
-    "codes": [
-     "484875",
-     "493505",
-     "490634"
-    ],
-    "name": "バレルレッグパンツ",
-    "price": 4990,
-    "minPrice": 4990,
-    "maxPrice": 4990,
-    "sale": null,
-    "url": "https://www.uniqlo.com/jp/ja/products/E484875-000/00",
-    "img": "https://image.uniqlo.com/UQ/ST3/jp/imagesgoods/484875/item/jpgoods_01_484875_3x4.jpg"
    }
   },
   {
@@ -38961,6 +38716,43 @@
     "sale": null,
     "url": "https://www.uniqlo.com/jp/ja/products/E465203-000/00",
     "img": "https://image.uniqlo.com/UQ/ST3/jp/imagesgoods/465203/item/jpgoods_09_465203_3x4.jpg"
+   }
+  },
+  {
+   "code": "484928",
+   "name": "牛津寬版襯衫(長袖)",
+   "gender": "女裝",
+   "category": [
+    "T恤/休閒上衣/刷毛",
+    "休閒襯衫．設計上衣．POLO衫",
+    "2026夏季精選系列",
+    "年終特價專區"
+   ],
+   "tw": {
+    "price": 390,
+    "maxPrice": 390,
+    "origin": 790,
+    "sale": {
+     "type": "discount",
+     "until": null
+    },
+    "url": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000053154",
+    "img": "https://www.uniqlo.com/tw/hmall/test/u0000000053154/main/first/561/1.jpg"
+   },
+   "jp": {
+    "id": "E484928-000",
+    "codes": [
+     "484928"
+    ],
+    "name": "オックスフォードシャツ",
+    "price": 2990,
+    "minPrice": 2990,
+    "maxPrice": 2990,
+    "sale": {
+     "type": "discount"
+    },
+    "url": "https://www.uniqlo.com/jp/ja/products/E484928-000/00",
+    "img": "https://image.uniqlo.com/UQ/ST3/jp/imagesgoods/484928/item/jpgoods_00_484928_3x4.jpg"
    }
   },
   {
@@ -39538,38 +39330,6 @@
    }
   },
   {
-   "code": "482590",
-   "name": "格紋四角褲",
-   "gender": "男裝",
-   "category": [
-    "內衣類"
-   ],
-   "tw": {
-    "price": 190,
-    "maxPrice": 190,
-    "origin": null,
-    "sale": null,
-    "url": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000052967",
-    "img": "https://www.uniqlo.com/tw/hmall/test/u0000000052967/main/first/561/1.jpg"
-   },
-   "jp": {
-    "id": "E479488-000",
-    "codes": [
-     "479488",
-     "490805",
-     "486867",
-     "482590"
-    ],
-    "name": "トランクス/前開き",
-    "price": 590,
-    "minPrice": 590,
-    "maxPrice": 590,
-    "sale": null,
-    "url": "https://www.uniqlo.com/jp/ja/products/E479488-000/00",
-    "img": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/479488/item/goods_35_479488_3x4.jpg"
-   }
-  },
-  {
    "code": "482591",
    "name": "格紋四角褲",
    "gender": "男裝",
@@ -39704,41 +39464,6 @@
     "sale": null,
     "url": "https://www.uniqlo.com/jp/ja/products/E482605-000/00",
     "img": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/482605/item/goods_01_482605_3x4.jpg"
-   }
-  },
-  {
-   "code": "482929",
-   "name": "特級彈性長褲(稍長)",
-   "gender": "男裝",
-   "category": [
-    "運動機能系列",
-    "年終特價專區",
-    "下身類"
-   ],
-   "tw": {
-    "price": 590,
-    "maxPrice": 590,
-    "origin": 1290,
-    "sale": {
-     "type": "discount",
-     "until": null
-    },
-    "url": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000055315",
-    "img": "https://www.uniqlo.com/tw/hmall/test/u0000000055315/main/first/561/1.jpg"
-   },
-   "jp": {
-    "id": "E477837-000",
-    "codes": [
-     "477837",
-     "482929"
-    ],
-    "name": "ウルトラストレッチパンツ/丈長め",
-    "price": 3990,
-    "minPrice": 3990,
-    "maxPrice": 3990,
-    "sale": null,
-    "url": "https://www.uniqlo.com/jp/ja/products/E477837-000/00",
-    "img": "https://image.uniqlo.com/UQ/ST3/jp/imagesgoods/477837/item/jpgoods_69_477837_3x4.jpg"
    }
   },
   {
@@ -40070,8 +39795,9 @@
    "name": "特級彈性Active窄管長褲",
    "gender": "男裝",
    "category": [
+    "運動機能系列",
     "下身類",
-    "運動機能系列"
+    "AIRism 系列"
    ],
    "tw": {
     "price": 990,
@@ -40213,47 +39939,6 @@
     "sale": null,
     "url": "https://www.uniqlo.com/jp/ja/products/E464149-000/00",
     "img": "https://image.uniqlo.com/UQ/ST3/jp/imagesgoods/464149/item/jpgoods_68_464149_3x4.jpg"
-   }
-  },
-  {
-   "code": "483438",
-   "name": "AIRism棉質圓領T恤(長袖)",
-   "gender": "童裝",
-   "category": [
-    "AIRism 系列",
-    "T恤/休閒/刷毛",
-    "年終特價專區",
-    "男童(男女童適穿)",
-    "女童GIRLS"
-   ],
-   "tw": {
-    "price": 290,
-    "maxPrice": 290,
-    "origin": 390,
-    "sale": {
-     "type": "discount",
-     "until": null
-    },
-    "url": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000052741",
-    "img": "https://www.uniqlo.com/tw/hmall/test/u0000000052741/main/first/561/1.jpg"
-   },
-   "jp": {
-    "id": "E474832-000",
-    "codes": [
-     "474832",
-     "486647",
-     "483438",
-     "478133"
-    ],
-    "name": "エアリズムコットンクルーネックTシャツ",
-    "price": 990,
-    "minPrice": 990,
-    "maxPrice": 990,
-    "sale": {
-     "type": "discount"
-    },
-    "url": "https://www.uniqlo.com/jp/ja/products/E474832-000/00",
-    "img": "https://image.uniqlo.com/UQ/ST3/jp/imagesgoods/474832/item/jpgoods_09_474832_3x4.jpg"
    }
   },
   {
@@ -40916,8 +40601,8 @@
     "年終特價專區"
    ],
    "tw": {
-    "price": 590,
-    "maxPrice": 590,
+    "price": 390,
+    "maxPrice": 390,
     "origin": 1290,
     "sale": {
      "type": "discount",
@@ -40953,8 +40638,8 @@
     "下身類"
    ],
    "tw": {
-    "price": 590,
-    "maxPrice": 590,
+    "price": 390,
+    "maxPrice": 390,
     "origin": 1290,
     "sale": {
      "type": "discount",
@@ -41015,45 +40700,6 @@
    }
   },
   {
-   "code": "482297",
-   "name": "SUPIMA COTTON T恤(短袖)",
-   "gender": "男裝",
-   "category": [
-    "T恤/休閒上衣/刷毛",
-    "2026夏季精選系列",
-    "年終特價專區",
-    "T恤/休閒/刷毛"
-   ],
-   "tw": {
-    "price": 190,
-    "maxPrice": 190,
-    "origin": 590,
-    "sale": {
-     "type": "discount",
-     "until": null
-    },
-    "url": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000055072",
-    "img": "https://www.uniqlo.com/tw/hmall/test/u0000000055072/main/first/561/1.jpg"
-   },
-   "jp": {
-    "id": "E455365-000",
-    "codes": [
-     "455365",
-     "489931",
-     "482297",
-     "475357",
-     "465494"
-    ],
-    "name": "スーピマコットンクルーネックTシャツ",
-    "price": 1990,
-    "minPrice": 1990,
-    "maxPrice": 1990,
-    "sale": null,
-    "url": "https://www.uniqlo.com/jp/ja/products/E455365-000/00",
-    "img": "https://image.uniqlo.com/UQ/ST3/jp/imagesgoods/455365/item/jpgoods_51_455365_3x4.jpg"
-   }
-  },
-  {
    "code": "479004",
    "name": "直筒牛仔褲",
    "gender": "女裝",
@@ -41062,8 +40708,8 @@
     "年終特價專區"
    ],
    "tw": {
-    "price": 790,
-    "maxPrice": 790,
+    "price": 590,
+    "maxPrice": 590,
     "origin": 1290,
     "sale": {
      "type": "discount",
@@ -41228,42 +40874,6 @@
     "sale": null,
     "url": "https://www.uniqlo.com/jp/ja/products/E484287-000/00",
     "img": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/484287/item/goods_62_484287_3x4.jpg"
-   }
-  },
-  {
-   "code": "478577",
-   "name": "無縫羽絨連帽外套",
-   "gender": "女裝",
-   "category": [
-    "外套類",
-    "年終特價專區"
-   ],
-   "tw": {
-    "price": 1690,
-    "maxPrice": 1690,
-    "origin": 3490,
-    "sale": {
-     "type": "discount",
-     "until": null
-    },
-    "url": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000052104",
-    "img": "https://www.uniqlo.com/tw/hmall/test/u0000000052104/main/first/561/1.jpg"
-   },
-   "jp": {
-    "id": "E478577-000",
-    "codes": [
-     "478577",
-     "487410"
-    ],
-    "name": "シームレスダウンパーカ",
-    "price": 9990,
-    "minPrice": 9990,
-    "maxPrice": 9990,
-    "sale": {
-     "type": "limited"
-    },
-    "url": "https://www.uniqlo.com/jp/ja/products/E478577-000/00",
-    "img": "https://image.uniqlo.com/UQ/ST3/jp/imagesgoods/478577/item/jpgoods_01_478577_3x4.jpg"
    }
   },
   {
@@ -43202,26 +42812,6 @@
    }
   },
   {
-   "code": "492577",
-   "name": "3D Vネックセーター",
-   "gender": "男女適穿",
-   "jp": {
-    "id": "E492577-000",
-    "codes": [
-     "492577"
-    ],
-    "name": "3D Vネックセーター",
-    "price": 1290,
-    "minPrice": 1290,
-    "maxPrice": 1290,
-    "sale": {
-     "type": "discount"
-    },
-    "url": "https://www.uniqlo.com/jp/ja/products/E492577-000/00",
-    "img": "https://image.uniqlo.com/UQ/ST3/jp/imagesgoods/492577/item/jpgoods_37_492577_3x4.jpg"
-   }
-  },
-  {
    "code": "492555",
    "name": "オープンカラーシャツ/江戸浮世絵",
    "gender": "男裝",
@@ -43537,7 +43127,7 @@
      "type": "discount"
     },
     "url": "https://www.uniqlo.com/jp/ja/products/E492379-000/00",
-    "img": "https://image.uniqlo.com/UQ/ST3/jp/imagesgoods/492379/item/jpgoods_69_492379_3x4.jpg"
+    "img": "https://image.uniqlo.com/UQ/ST3/jp/imagesgoods/492379/item/jpgoods_09_492379_3x4.jpg"
    }
   },
   {
@@ -43884,7 +43474,7 @@
     ],
     "name": "フリースジョガーパンツ/丈長め",
     "price": 1990,
-    "minPrice": 1290,
+    "minPrice": 1990,
     "maxPrice": 1990,
     "sale": {
      "type": "discount"
@@ -44285,26 +43875,6 @@
    }
   },
   {
-   "code": "491503",
-   "name": "タックバレルレッグパンツ/丈長め",
-   "gender": "女裝",
-   "jp": {
-    "id": "E491503-000",
-    "codes": [
-     "491503"
-    ],
-    "name": "タックバレルレッグパンツ/丈長め",
-    "price": 2990,
-    "minPrice": 2990,
-    "maxPrice": 2990,
-    "sale": {
-     "type": "discount"
-    },
-    "url": "https://www.uniqlo.com/jp/ja/products/E491503-000/00",
-    "img": "https://image.uniqlo.com/UQ/ST3/jp/imagesgoods/491503/item/jpgoods_38_491503_3x4.jpg"
-   }
-  },
-  {
    "code": "491501",
    "name": "コットンブレンドシャツ/ストライプ",
    "gender": "女裝",
@@ -44345,23 +43915,23 @@
    }
   },
   {
-   "code": "491377",
-   "name": "マリオカートワールド スウェットシャツ",
-   "gender": "童裝",
+   "code": "491361",
+   "name": "3D Vネックセーター",
+   "gender": "男女適穿",
    "jp": {
-    "id": "E491377-000",
+    "id": "E491361-000",
     "codes": [
-     "491377"
+     "491361"
     ],
-    "name": "マリオカートワールド スウェットシャツ",
+    "name": "3D Vネックセーター",
     "price": 1290,
     "minPrice": 1290,
     "maxPrice": 1290,
     "sale": {
      "type": "discount"
     },
-    "url": "https://www.uniqlo.com/jp/ja/products/E491377-000/00",
-    "img": "https://image.uniqlo.com/UQ/ST3/jp/imagesgoods/491377/item/jpgoods_02_491377_3x4.jpg"
+    "url": "https://www.uniqlo.com/jp/ja/products/E491361-000/00",
+    "img": "https://image.uniqlo.com/UQ/ST3/jp/imagesgoods/491361/item/jpgoods_09_491361_3x4.jpg"
    }
   },
   {
@@ -44608,6 +44178,26 @@
     },
     "url": "https://www.uniqlo.com/jp/ja/products/E491117-000/00",
     "img": "https://image.uniqlo.com/UQ/ST3/jp/imagesgoods/491117/item/jpgoods_66_491117_3x4.jpg"
+   }
+  },
+  {
+   "code": "491086",
+   "name": "メリノブレンドヘンリーネックセーター",
+   "gender": "女裝",
+   "jp": {
+    "id": "E491086-000",
+    "codes": [
+     "491086"
+    ],
+    "name": "メリノブレンドヘンリーネックセーター",
+    "price": 1990,
+    "minPrice": 1990,
+    "maxPrice": 1990,
+    "sale": {
+     "type": "discount"
+    },
+    "url": "https://www.uniqlo.com/jp/ja/products/E491086-000/00",
+    "img": "https://image.uniqlo.com/UQ/ST3/jp/imagesgoods/491086/item/jpgoods_69_491086_3x4.jpg"
    }
   },
   {
@@ -45290,7 +44880,7 @@
      "type": "discount"
     },
     "url": "https://www.uniqlo.com/jp/ja/products/E489675-000/00",
-    "img": "https://image.uniqlo.com/UQ/ST3/jp/imagesgoods/489675/item/jpgoods_09_489675_3x4.jpg"
+    "img": "https://image.uniqlo.com/UQ/ST3/jp/imagesgoods/489675/item/jpgoods_35_489675_3x4.jpg"
    }
   },
   {
@@ -45664,6 +45254,26 @@
    }
   },
   {
+   "code": "489540",
+   "name": "絵本コレクション キルトパジャマ/メイシーちゃん",
+   "gender": "新生兒/嬰幼兒",
+   "jp": {
+    "id": "E489540-000",
+    "codes": [
+     "489540"
+    ],
+    "name": "絵本コレクション キルトパジャマ/メイシーちゃん",
+    "price": 1990,
+    "minPrice": 1990,
+    "maxPrice": 1990,
+    "sale": {
+     "type": "discount"
+    },
+    "url": "https://www.uniqlo.com/jp/ja/products/E489540-000/00",
+    "img": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/489540/item/goods_12_489540_3x4.jpg"
+   }
+  },
+  {
    "code": "489486",
    "name": "GIRLS ストレッチコットンショーツ/3枚組",
    "gender": "童裝",
@@ -45744,27 +45354,6 @@
     },
     "url": "https://www.uniqlo.com/jp/ja/products/E489469-001/00",
     "img": "https://image.uniqlo.com/UQ/ST3/jp/imagesgoods/489469001/item/jpgoods_10_489469001_3x4.jpg"
-   }
-  },
-  {
-   "code": "489466",
-   "name": "絵本コレクション ボディスーツ/ミッフィー/前開き",
-   "gender": "新生兒/嬰幼兒",
-   "jp": {
-    "id": "E489466-001",
-    "codes": [
-     "489466",
-     "489467"
-    ],
-    "name": "絵本コレクション ボディスーツ/ミッフィー/前開き",
-    "price": 500,
-    "minPrice": 500,
-    "maxPrice": 500,
-    "sale": {
-     "type": "discount"
-    },
-    "url": "https://www.uniqlo.com/jp/ja/products/E489466-001/00",
-    "img": "https://image.uniqlo.com/UQ/ST3/jp/imagesgoods/489466001/item/jpgoods_53_489466001_3x4.jpg"
    }
   },
   {
@@ -46472,6 +46061,24 @@
    }
   },
   {
+   "code": "488961",
+   "name": "ロングルーズソックス2P",
+   "gender": "女裝",
+   "jp": {
+    "id": "E488961-000",
+    "codes": [
+     "488961"
+    ],
+    "name": "ロングルーズソックス2P",
+    "price": 990,
+    "minPrice": 990,
+    "maxPrice": 990,
+    "sale": null,
+    "url": "https://www.uniqlo.com/jp/ja/products/E488961-000/00",
+    "img": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/488961/item/goods_01_488961_3x4.jpg"
+   }
+  },
+  {
    "code": "488960",
    "name": "シアーハイソックス2P",
    "gender": "女裝",
@@ -46626,6 +46233,24 @@
    }
   },
   {
+   "code": "488922",
+   "name": "レギンス/10分丈/リラックスフィット",
+   "gender": "新生兒/嬰幼兒",
+   "jp": {
+    "id": "E488922-000",
+    "codes": [
+     "488922"
+    ],
+    "name": "レギンス/10分丈/リラックスフィット",
+    "price": 790,
+    "minPrice": 500,
+    "maxPrice": 790,
+    "sale": null,
+    "url": "https://www.uniqlo.com/jp/ja/products/E488922-000/00",
+    "img": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/488922/item/goods_03_488922_3x4.jpg"
+   }
+  },
+  {
    "code": "488867",
    "name": "スマートイージーパンツ/ストライプ/丈長め",
    "gender": "女裝",
@@ -46702,6 +46327,47 @@
     },
     "url": "https://www.uniqlo.com/jp/ja/products/E488850-000/00",
     "img": "https://image.uniqlo.com/UQ/ST3/jp/imagesgoods/488850/item/jpgoods_31_488850_3x4.jpg"
+   }
+  },
+  {
+   "code": "488828",
+   "name": "カバーオール/デニム",
+   "gender": "男女適穿",
+   "jp": {
+    "id": "E488828-000",
+    "codes": [
+     "488828",
+     "488829"
+    ],
+    "name": "カバーオール/デニム",
+    "price": 2990,
+    "minPrice": 2990,
+    "maxPrice": 2990,
+    "sale": {
+     "type": "discount"
+    },
+    "url": "https://www.uniqlo.com/jp/ja/products/E488828-000/00",
+    "img": "https://image.uniqlo.com/UQ/ST3/jp/imagesgoods/488828/item/jpgoods_68_488828_3x4.jpg"
+   }
+  },
+  {
+   "code": "488774",
+   "name": "ウィンドプルーフフリースジャケット",
+   "gender": "男女適穿",
+   "jp": {
+    "id": "E488774-000",
+    "codes": [
+     "488774"
+    ],
+    "name": "ウィンドプルーフフリースジャケット",
+    "price": 3990,
+    "minPrice": 3990,
+    "maxPrice": 3990,
+    "sale": {
+     "type": "discount"
+    },
+    "url": "https://www.uniqlo.com/jp/ja/products/E488774-000/00",
+    "img": "https://image.uniqlo.com/UQ/ST3/jp/imagesgoods/488774/item/jpgoods_09_488774_3x4.jpg"
    }
   },
   {
@@ -47447,6 +47113,26 @@
    }
   },
   {
+   "code": "488441",
+   "name": "ウールカシミヤマフラー",
+   "gender": "男女適穿",
+   "jp": {
+    "id": "E488441-000",
+    "codes": [
+     "488441"
+    ],
+    "name": "ウールカシミヤマフラー",
+    "price": 4990,
+    "minPrice": 4990,
+    "maxPrice": 4990,
+    "sale": {
+     "type": "discount"
+    },
+    "url": "https://www.uniqlo.com/jp/ja/products/E488441-000/00",
+    "img": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/488441/item/goods_55_488441_3x4.jpg"
+   }
+  },
+  {
    "code": "488349",
    "name": "レーヨンリラコ",
    "gender": "女裝",
@@ -47579,7 +47265,7 @@
      "type": "discount"
     },
     "url": "https://www.uniqlo.com/jp/ja/products/E488204-000/00",
-    "img": "https://image.uniqlo.com/UQ/ST3/jp/imagesgoods/488204/item/jpgoods_67_488204_3x4.jpg"
+    "img": "https://image.uniqlo.com/UQ/ST3/jp/imagesgoods/488204/item/jpgoods_08_488204_3x4.jpg"
    }
   },
   {
@@ -47791,6 +47477,26 @@
    }
   },
   {
+   "code": "487961",
+   "name": "ウォームスマートパンツ",
+   "gender": "女裝",
+   "jp": {
+    "id": "E487961-000",
+    "codes": [
+     "487961"
+    ],
+    "name": "ウォームスマートパンツ",
+    "price": 3990,
+    "minPrice": 3990,
+    "maxPrice": 3990,
+    "sale": {
+     "type": "discount"
+    },
+    "url": "https://www.uniqlo.com/jp/ja/products/E487961-000/00",
+    "img": "https://image.uniqlo.com/UQ/ST3/jp/imagesgoods/487961/item/jpgoods_69_487961_3x4.jpg"
+   }
+  },
+  {
    "code": "487939",
    "name": "スフレヤーンポロセーター",
    "gender": "男女適穿",
@@ -47808,6 +47514,24 @@
     },
     "url": "https://www.uniqlo.com/jp/ja/products/E487939-000/01",
     "img": "https://image.uniqlo.com/UQ/ST3/jp/imagesgoods/487939/item/jpgoods_38_487939_3x4.jpg"
+   }
+  },
+  {
+   "code": "487931",
+   "name": "フラッフィカシミヤリラックスVネックセーター",
+   "gender": "男女適穿",
+   "jp": {
+    "id": "E487931-000",
+    "codes": [
+     "487931"
+    ],
+    "name": "フラッフィカシミヤリラックスVネックセーター",
+    "price": 12900,
+    "minPrice": 12900,
+    "maxPrice": 12900,
+    "sale": null,
+    "url": "https://www.uniqlo.com/jp/ja/products/E487931-000/00",
+    "img": "https://image.uniqlo.com/UQ/ST3/jp/imagesgoods/487931/item/jpgoods_41_487931_3x4.jpg"
    }
   },
   {
@@ -47976,6 +47700,26 @@
     "sale": null,
     "url": "https://www.uniqlo.com/jp/ja/products/E487606-000/00",
     "img": "https://image.uniqlo.com/UQ/ST3/jp/imagesgoods/487606/item/jpgoods_03_487606_3x4.jpg"
+   }
+  },
+  {
+   "code": "487585",
+   "name": "ハーフボタンスウェットプルオーバー",
+   "gender": "女裝",
+   "jp": {
+    "id": "E487585-000",
+    "codes": [
+     "487585"
+    ],
+    "name": "ハーフボタンスウェットプルオーバー",
+    "price": 1990,
+    "minPrice": 1990,
+    "maxPrice": 1990,
+    "sale": {
+     "type": "discount"
+    },
+    "url": "https://www.uniqlo.com/jp/ja/products/E487585-000/00",
+    "img": "https://image.uniqlo.com/UQ/ST3/jp/imagesgoods/487585/item/jpgoods_69_487585_3x4.jpg"
    }
   },
   {
@@ -48195,24 +47939,6 @@
    }
   },
   {
-   "code": "487338",
-   "name": "ピーナッツ ドライスウェットシャツ",
-   "gender": "童裝",
-   "jp": {
-    "id": "E487338-000",
-    "codes": [
-     "487338"
-    ],
-    "name": "ピーナッツ ドライスウェットシャツ",
-    "price": 1990,
-    "minPrice": 1990,
-    "maxPrice": 1990,
-    "sale": null,
-    "url": "https://www.uniqlo.com/jp/ja/products/E487338-000/00",
-    "img": "https://image.uniqlo.com/UQ/ST3/jp/imagesgoods/487338/item/jpgoods_02_487338_3x4.jpg"
-   }
-  },
-  {
    "code": "487278",
    "name": "キャミソールワンピース",
    "gender": "女裝",
@@ -48356,23 +48082,23 @@
    }
   },
   {
-   "code": "487214",
-   "name": "バレルチノ",
+   "code": "487207",
+   "name": "バレルジーンズ/コーデュロイ",
    "gender": "男女適穿",
    "jp": {
-    "id": "E487214-000",
+    "id": "E487207-000",
     "codes": [
-     "487214"
+     "487207"
     ],
-    "name": "バレルチノ",
-    "price": 1990,
-    "minPrice": 1990,
-    "maxPrice": 1990,
+    "name": "バレルジーンズ/コーデュロイ",
+    "price": 2990,
+    "minPrice": 2990,
+    "maxPrice": 2990,
     "sale": {
      "type": "discount"
     },
-    "url": "https://www.uniqlo.com/jp/ja/products/E487214-000/00",
-    "img": "https://image.uniqlo.com/UQ/ST3/jp/imagesgoods/487214/item/jpgoods_09_487214_3x4.jpg"
+    "url": "https://www.uniqlo.com/jp/ja/products/E487207-000/00",
+    "img": "https://image.uniqlo.com/UQ/ST3/jp/imagesgoods/487207/item/jpgoods_34_487207_3x4.jpg"
    }
   },
   {
@@ -48673,26 +48399,6 @@
    }
   },
   {
-   "code": "486758",
-   "name": "スフレヤーンチャンキーストール",
-   "gender": "男女適穿",
-   "jp": {
-    "id": "E486758-000",
-    "codes": [
-     "486758"
-    ],
-    "name": "スフレヤーンチャンキーストール",
-    "price": 1990,
-    "minPrice": 1990,
-    "maxPrice": 1990,
-    "sale": {
-     "type": "discount"
-    },
-    "url": "https://www.uniqlo.com/jp/ja/products/E486758-000/00",
-    "img": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/486758/item/goods_17_486758_3x4.jpg"
-   }
-  },
-  {
    "code": "486757",
    "name": "スフレヤーンチャンキーストール",
    "gender": "男女適穿",
@@ -48748,6 +48454,26 @@
     "sale": null,
     "url": "https://www.uniqlo.com/jp/ja/products/E486631-000/00",
     "img": "https://image.uniqlo.com/UQ/ST3/jp/imagesgoods/486631/item/jpgoods_67_486631_3x4.jpg"
+   }
+  },
+  {
+   "code": "486612",
+   "name": "デニムシャツ",
+   "gender": "男女適穿",
+   "jp": {
+    "id": "E486612-000",
+    "codes": [
+     "486612"
+    ],
+    "name": "デニムシャツ",
+    "price": 1990,
+    "minPrice": 1990,
+    "maxPrice": 1990,
+    "sale": {
+     "type": "discount"
+    },
+    "url": "https://www.uniqlo.com/jp/ja/products/E486612-000/00",
+    "img": "https://image.uniqlo.com/UQ/ST3/jp/imagesgoods/486612/item/jpgoods_08_486612_3x4.jpg"
    }
   },
   {
@@ -48869,21 +48595,23 @@
    }
   },
   {
-   "code": "486461",
-   "name": "ソフトコーテッドドローストリングバッグ",
-   "gender": "男女適穿",
+   "code": "486449",
+   "name": "絵本コレクション キルトパジャマ/くまのがっこう",
+   "gender": "新生兒/嬰幼兒",
    "jp": {
-    "id": "E486461-000",
+    "id": "E486449-000",
     "codes": [
-     "486461"
+     "486449"
     ],
-    "name": "ソフトコーテッドドローストリングバッグ",
-    "price": 3990,
-    "minPrice": 3990,
-    "maxPrice": 3990,
-    "sale": null,
-    "url": "https://www.uniqlo.com/jp/ja/products/E486461-000/00",
-    "img": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/486461/item/goods_38_486461_3x4.jpg"
+    "name": "絵本コレクション キルトパジャマ/くまのがっこう",
+    "price": 1990,
+    "minPrice": 1990,
+    "maxPrice": 1990,
+    "sale": {
+     "type": "discount"
+    },
+    "url": "https://www.uniqlo.com/jp/ja/products/E486449-000/00",
+    "img": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/486449/item/goods_67_486449_3x4.jpg"
    }
   },
   {
@@ -49624,6 +49352,26 @@
    }
   },
   {
+   "code": "485272",
+   "name": "カウズ ウィンター カシミヤクルーネックセーター",
+   "gender": "男女適穿",
+   "jp": {
+    "id": "E485272-000",
+    "codes": [
+     "485272"
+    ],
+    "name": "カウズ ウィンター カシミヤクルーネックセーター",
+    "price": 6990,
+    "minPrice": 6990,
+    "maxPrice": 6990,
+    "sale": {
+     "type": "discount"
+    },
+    "url": "https://www.uniqlo.com/jp/ja/products/E485272-000/00",
+    "img": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/485272/item/goods_09_485272_3x4.jpg"
+   }
+  },
+  {
    "code": "485261",
    "name": "エアリズムアセトリキャミソール",
    "gender": "女裝",
@@ -49699,6 +49447,26 @@
    }
   },
   {
+   "code": "485242",
+   "name": "バレルレッグジーンズ",
+   "gender": "女裝",
+   "jp": {
+    "id": "E485242-000",
+    "codes": [
+     "485242"
+    ],
+    "name": "バレルレッグジーンズ",
+    "price": 4990,
+    "minPrice": 4990,
+    "maxPrice": 4990,
+    "sale": {
+     "type": "discount"
+    },
+    "url": "https://www.uniqlo.com/jp/ja/products/E485242-000/00",
+    "img": "https://image.uniqlo.com/UQ/ST3/jp/imagesgoods/485242/item/jpgoods_08_485242_3x4.jpg"
+   }
+  },
+  {
    "code": "485241",
    "name": "パデッドベスト",
    "gender": "女裝",
@@ -49720,23 +49488,21 @@
    }
   },
   {
-   "code": "485144",
-   "name": "エアリズムレギンス/7分丈/リラックスフィット",
-   "gender": "新生兒/嬰幼兒",
+   "code": "485189",
+   "name": "ユーティリティーボリュームロングコート",
+   "gender": "女裝",
    "jp": {
-    "id": "E485144-001",
+    "id": "E485189-000",
     "codes": [
-     "485144"
+     "485189"
     ],
-    "name": "エアリズムレギンス/7分丈/リラックスフィット",
-    "price": 500,
-    "minPrice": 500,
-    "maxPrice": 500,
-    "sale": {
-     "type": "discount"
-    },
-    "url": "https://www.uniqlo.com/jp/ja/products/E485144-001/00",
-    "img": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/485144001/item/goods_52_485144001_3x4.jpg"
+    "name": "ユーティリティーボリュームロングコート",
+    "price": 14900,
+    "minPrice": 14900,
+    "maxPrice": 14900,
+    "sale": null,
+    "url": "https://www.uniqlo.com/jp/ja/products/E485189-000/00",
+    "img": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/485189/item/goods_38_485189_3x4.jpg"
    }
   },
   {
@@ -50008,6 +49774,26 @@
     "sale": null,
     "url": "https://www.uniqlo.com/jp/ja/products/E484813-000/00",
     "img": "https://image.uniqlo.com/UQ/ST3/jp/imagesgoods/484813/item/jpgoods_04_484813_3x4.jpg"
+   }
+  },
+  {
+   "code": "484811",
+   "name": "ストレートジーンズ丈長め",
+   "gender": "女裝",
+   "jp": {
+    "id": "E484811-000",
+    "codes": [
+     "484811"
+    ],
+    "name": "ストレートジーンズ丈長め",
+    "price": 1290,
+    "minPrice": 1290,
+    "maxPrice": 1290,
+    "sale": {
+     "type": "discount"
+    },
+    "url": "https://www.uniqlo.com/jp/ja/products/E484811-000/00",
+    "img": "https://image.uniqlo.com/UQ/ST3/jp/imagesgoods/484811/item/jpgoods_01_484811_3x4.jpg"
    }
   },
   {
@@ -50428,24 +50214,6 @@
     "sale": null,
     "url": "https://www.uniqlo.com/jp/ja/products/E484212-000/00",
     "img": "https://image.uniqlo.com/UQ/ST3/jp/imagesgoods/484212/item/jpgoods_61_484212_3x4.jpg"
-   }
-  },
-  {
-   "code": "484178",
-   "name": "ユリ・カーネーションブーケ",
-   "gender": "男女適穿",
-   "jp": {
-    "id": "E484178-000",
-    "codes": [
-     "484178"
-    ],
-    "name": "ユリ・カーネーションブーケ",
-    "price": 1990,
-    "minPrice": 1990,
-    "maxPrice": 1990,
-    "sale": null,
-    "url": "https://www.uniqlo.com/jp/ja/products/E484178-000/00",
-    "img": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/484178/item/goods_99_484178_3x4.jpg"
    }
   },
   {
@@ -51070,6 +50838,26 @@
    }
   },
   {
+   "code": "482982",
+   "name": "ウルトラストレッチエアリズムワンピース/ノースリーブ",
+   "gender": "女裝",
+   "jp": {
+    "id": "E482982-000",
+    "codes": [
+     "482982"
+    ],
+    "name": "ウルトラストレッチエアリズムワンピース/ノースリーブ",
+    "price": 1990,
+    "minPrice": 1990,
+    "maxPrice": 1990,
+    "sale": {
+     "type": "discount"
+    },
+    "url": "https://www.uniqlo.com/jp/ja/products/E482982-000/00",
+    "img": "https://image.uniqlo.com/UQ/ST3/jp/imagesgoods/482982/item/jpgoods_41_482982_3x4.jpg"
+   }
+  },
+  {
    "code": "482965",
    "name": "タックワイドショーツ",
    "gender": "男女適穿",
@@ -51142,24 +50930,6 @@
     "sale": null,
     "url": "https://www.uniqlo.com/jp/ja/products/E482858-000/00",
     "img": "https://image.uniqlo.com/UQ/ST3/jp/imagesgoods/482858/item/jpgoods_69_482858_3x4.jpg"
-   }
-  },
-  {
-   "code": "482787",
-   "name": "UVカットペーパーブレイドハット",
-   "gender": "女裝",
-   "jp": {
-    "id": "E482787-000",
-    "codes": [
-     "482787"
-    ],
-    "name": "UVカットペーパーブレイドハット",
-    "price": 2990,
-    "minPrice": 2990,
-    "maxPrice": 2990,
-    "sale": null,
-    "url": "https://www.uniqlo.com/jp/ja/products/E482787-000/00",
-    "img": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/482787/item/goods_30_482787_3x4.jpg"
    }
   },
   {
@@ -51548,7 +51318,7 @@
      "type": "limited"
     },
     "url": "https://www.uniqlo.com/jp/ja/products/E482160-000/00",
-    "img": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/482160/item/goods_08_482160_3x4.jpg"
+    "img": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/482160/item/goods_30_482160_3x4.jpg"
    }
   },
   {
@@ -52222,7 +51992,7 @@
     "maxPrice": 2990,
     "sale": null,
     "url": "https://www.uniqlo.com/jp/ja/products/E480868-000/00",
-    "img": "https://image.uniqlo.com/UQ/ST3/jp/imagesgoods/480868/item/jpgoods_01_480868_3x4.jpg"
+    "img": "https://image.uniqlo.com/UQ/ST3/jp/imagesgoods/480868/item/jpgoods_39_480868_3x4.jpg"
    }
   },
   {
@@ -52267,6 +52037,24 @@
     "sale": null,
     "url": "https://www.uniqlo.com/jp/ja/products/E480785-000/00",
     "img": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/480785/item/goods_09_480785_3x4.jpg"
+   }
+  },
+  {
+   "code": "480736",
+   "name": "ヒートテックタイツ/着圧",
+   "gender": "女裝",
+   "jp": {
+    "id": "E480736-000",
+    "codes": [
+     "480736"
+    ],
+    "name": "ヒートテックタイツ/着圧",
+    "price": 1500,
+    "minPrice": 1500,
+    "maxPrice": 1500,
+    "sale": null,
+    "url": "https://www.uniqlo.com/jp/ja/products/E480736-000/00",
+    "img": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/480736/item/goods_09_480736_3x4.jpg"
    }
   },
   {
@@ -52582,6 +52370,26 @@
    }
   },
   {
+   "code": "479375",
+   "name": "ウォームイージーパンツ",
+   "gender": "男裝",
+   "jp": {
+    "id": "E479375-000",
+    "codes": [
+     "479375"
+    ],
+    "name": "ウォームイージーパンツ",
+    "price": 2990,
+    "minPrice": 2990,
+    "maxPrice": 2990,
+    "sale": {
+     "type": "discount"
+    },
+    "url": "https://www.uniqlo.com/jp/ja/products/E479375-000/00",
+    "img": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/479375/item/goods_57_479375_3x4.jpg"
+   }
+  },
+  {
    "code": "479373",
    "name": "ウォームストレッチパンツ/丈長め",
    "gender": "男裝",
@@ -52600,6 +52408,26 @@
     },
     "url": "https://www.uniqlo.com/jp/ja/products/E479373-000/00",
     "img": "https://image.uniqlo.com/UQ/ST3/jp/imagesgoods/479373/item/jpgoods_69_479373_3x4.jpg"
+   }
+  },
+  {
+   "code": "479353",
+   "name": "ウォームスマートパンツ",
+   "gender": "男裝",
+   "jp": {
+    "id": "E479353-000",
+    "codes": [
+     "479353"
+    ],
+    "name": "ウォームスマートパンツ",
+    "price": 1990,
+    "minPrice": 1990,
+    "maxPrice": 1990,
+    "sale": {
+     "type": "discount"
+    },
+    "url": "https://www.uniqlo.com/jp/ja/products/E479353-000/00",
+    "img": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/479353/item/goods_09_479353_3x4.jpg"
    }
   },
   {
@@ -53149,6 +52977,25 @@
    }
   },
   {
+   "code": "477837",
+   "name": "ウルトラストレッチパンツ/丈長め",
+   "gender": "男裝",
+   "jp": {
+    "id": "E477837-000",
+    "codes": [
+     "477837",
+     "482929"
+    ],
+    "name": "ウルトラストレッチパンツ/丈長め",
+    "price": 3990,
+    "minPrice": 3990,
+    "maxPrice": 3990,
+    "sale": null,
+    "url": "https://www.uniqlo.com/jp/ja/products/E477837-000/00",
+    "img": "https://image.uniqlo.com/UQ/ST3/jp/imagesgoods/477837/item/jpgoods_69_477837_3x4.jpg"
+   }
+  },
+  {
    "code": "477829",
    "name": "ファインクロスシャツ/セミワイド",
    "gender": "男裝",
@@ -53544,6 +53391,26 @@
    }
   },
   {
+   "code": "474562",
+   "name": "感動ジャケット",
+   "gender": "女裝",
+   "jp": {
+    "id": "E474562-000",
+    "codes": [
+     "474562"
+    ],
+    "name": "感動ジャケット",
+    "price": 4990,
+    "minPrice": 4990,
+    "maxPrice": 4990,
+    "sale": {
+     "type": "discount"
+    },
+    "url": "https://www.uniqlo.com/jp/ja/products/E474562-000/00",
+    "img": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/474562/item/goods_56_474562_3x4.jpg"
+   }
+  },
+  {
    "code": "474458",
    "name": "浮世絵ボストン美術館 UT",
    "gender": "男裝",
@@ -53748,7 +53615,7 @@
     "minPrice": 3990,
     "maxPrice": 3990,
     "sale": null,
-    "url": "https://www.uniqlo.com/jp/ja/products/E473179-000/00",
+    "url": "https://www.uniqlo.com/jp/ja/products/E473179-000/01",
     "img": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/473179/item/goods_00_473179_3x4.jpg"
    }
   },
@@ -53836,8 +53703,53 @@
     "minPrice": 3990,
     "maxPrice": 3990,
     "sale": null,
-    "url": "https://www.uniqlo.com/jp/ja/products/E470202-000/01",
+    "url": "https://www.uniqlo.com/jp/ja/products/E470202-000/00",
     "img": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/470202/item/goods_64_470202_3x4.jpg"
+   }
+  },
+  {
+   "code": "470173",
+   "name": "ウォッシャブルニットリブパンツ",
+   "gender": "女裝",
+   "jp": {
+    "id": "E470173-000",
+    "codes": [
+     "470173",
+     "482244",
+     "483301",
+     "478847",
+     "473802"
+    ],
+    "name": "ウォッシャブルニットリブパンツ",
+    "price": 1290,
+    "minPrice": 1290,
+    "maxPrice": 1290,
+    "sale": {
+     "type": "discount"
+    },
+    "url": "https://www.uniqlo.com/jp/ja/products/E470173-000/00",
+    "img": "https://image.uniqlo.com/UQ/ST3/jp/imagesgoods/470173/item/jpgoods_64_470173_3x4.jpg"
+   }
+  },
+  {
+   "code": "470077",
+   "name": "シームレスダウンパーカ",
+   "gender": "男女適穿",
+   "jp": {
+    "id": "E470077-000",
+    "codes": [
+     "470077",
+     "478279"
+    ],
+    "name": "シームレスダウンパーカ",
+    "price": 7990,
+    "minPrice": 7990,
+    "maxPrice": 7990,
+    "sale": {
+     "type": "discount"
+    },
+    "url": "https://www.uniqlo.com/jp/ja/products/E470077-000/00",
+    "img": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/470077/item/goods_09_470077_3x4.jpg"
    }
   },
   {
@@ -53857,6 +53769,25 @@
     "sale": null,
     "url": "https://www.uniqlo.com/jp/ja/products/E469869-000/00",
     "img": "https://image.uniqlo.com/UQ/ST3/jp/imagesgoods/469869/item/jpgoods_01_469869_3x4.jpg"
+   }
+  },
+  {
+   "code": "469849",
+   "name": "ヒートテックニットリブタイツ",
+   "gender": "女裝",
+   "jp": {
+    "id": "E469849-000",
+    "codes": [
+     "469849",
+     "480735"
+    ],
+    "name": "ヒートテックニットリブタイツ",
+    "price": 1500,
+    "minPrice": 1500,
+    "maxPrice": 1500,
+    "sale": null,
+    "url": "https://www.uniqlo.com/jp/ja/products/E469849-000/00",
+    "img": "https://image.uniqlo.com/UQ/ST3/jp/imagesgoods/469849/item/jpgoods_09_469849_3x4.jpg"
    }
   },
   {
@@ -54603,6 +54534,30 @@
     "sale": null,
     "url": "https://www.uniqlo.com/jp/ja/products/E460456-000/00",
     "img": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/460456/item/goods_01_460456_3x4.jpg"
+   }
+  },
+  {
+   "code": "460431",
+   "name": "ソックス/3足組/リブ",
+   "gender": "女裝",
+   "jp": {
+    "id": "E460431-000",
+    "codes": [
+     "460431",
+     "487091",
+     "482724",
+     "480701",
+     "473956",
+     "469806",
+     "464379"
+    ],
+    "name": "ソックス/3足組/リブ",
+    "price": 990,
+    "minPrice": 990,
+    "maxPrice": 990,
+    "sale": null,
+    "url": "https://www.uniqlo.com/jp/ja/products/E460431-000/00",
+    "img": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/460431/item/goods_01_460431_3x4.jpg"
    }
   },
   {
