@@ -1,17 +1,17 @@
 {
  "brand": "gu",
- "updatedAt": "2026-12-29T09:44:38+00:00",
+ "updatedAt": "2026-12-30T09:30:11+00:00",
  "rate": {
-  "JPY_TWD": 0.203439,
+  "JPY_TWD": 0.202986,
   "source": "open.er-api.com",
-  "updatedAt": "2026-12-29T00:02:31+00:00"
+  "updatedAt": "2026-12-30T00:02:32+00:00"
  },
  "stats": {
-  "tw": 884,
-  "jp": 1159,
-  "jpPriceGroups": 1245,
-  "matched": 740,
-  "jpOnly": 491,
+  "tw": 885,
+  "jp": 1158,
+  "jpPriceGroups": 1243,
+  "matched": 739,
+  "jpOnly": 490,
   "detailFailed": 0
  },
  "products": [
@@ -519,6 +519,43 @@
    }
   },
   {
+   "code": "361480",
+   "name": "雙排釦大衣CL",
+   "gender": "女裝",
+   "category": [
+    "外套",
+    "新價格商品",
+    "2026秋冬系列",
+    "零碼搶購商品"
+   ],
+   "tw": {
+    "price": 990,
+    "maxPrice": 990,
+    "origin": 2490,
+    "sale": {
+     "type": "discount",
+     "until": null
+    },
+    "url": "https://www.gu-global.com/tw/zh_TW/product-detail.html?productCode=u0000000053388",
+    "img": "https://www.gu-global.com/tw/hmall/test/u0000000053388/main/first/561/1.jpg"
+   },
+   "jp": {
+    "id": "E361480-000",
+    "codes": [
+     "361480"
+    ],
+    "name": "ダブルブレストロングコート",
+    "price": 3990,
+    "minPrice": 3990,
+    "maxPrice": 3990,
+    "sale": {
+     "type": "discount"
+    },
+    "url": "https://www.gu-global.com/jp/ja/products/E361480-000/00",
+    "img": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/361480/item/jpgoods_69_361480_3x4.jpg"
+   }
+  },
+  {
    "code": "360435",
    "name": "COZY MELTON麥爾登短版連帽大衣CL",
    "gender": "女裝",
@@ -658,7 +695,7 @@
      "type": "discount"
     },
     "url": "https://www.gu-global.com/jp/ja/products/E361673-000/00",
-    "img": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/361673/item/jpgoods_69_361673_3x4.jpg"
+    "img": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/361673/item/jpgoods_48_361673_3x4.jpg"
    }
   },
   {
@@ -3380,6 +3417,7 @@
     "外套",
     "新價格商品",
     "2026秋冬系列",
+    "零碼搶購商品",
     "輕正裝系列"
    ],
    "tw": {
@@ -3467,7 +3505,7 @@
     "img": "https://www.gu-global.com/tw/hmall/test/u0000000053247/main/first/561/1.jpg"
    },
    "jp": {
-    "id": "E361327-000",
+    "id": "E361327-001",
     "codes": [
      "361327"
     ],
@@ -3478,80 +3516,8 @@
     "sale": {
      "type": "discount"
     },
-    "url": "https://www.gu-global.com/jp/ja/products/E361327-000/00",
-    "img": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/361327/item/jpgoods_57_361327_3x4.jpg"
-   }
-  },
-  {
-   "code": "361430",
-   "name": "毛絨襯衫外套PF",
-   "gender": "女裝",
-   "category": [
-    "外套",
-    "新價格商品",
-    "2026秋冬系列"
-   ],
-   "tw": {
-    "price": 390,
-    "maxPrice": 390,
-    "origin": 1290,
-    "sale": {
-     "type": "discount",
-     "until": null
-    },
-    "url": "https://www.gu-global.com/tw/zh_TW/product-detail.html?productCode=u0000000053128",
-    "img": "https://www.gu-global.com/tw/hmall/test/u0000000053128/main/first/561/1.jpg"
-   },
-   "jp": {
-    "id": "E361430-000",
-    "codes": [
-     "361430"
-    ],
-    "name": "フラッフィーボアCPOジャケット(オーバーサイズフィット)",
-    "price": 1990,
-    "minPrice": 1990,
-    "maxPrice": 1990,
-    "sale": {
-     "type": "discount"
-    },
-    "url": "https://www.gu-global.com/jp/ja/products/E361430-000/00",
-    "img": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/361430/item/jpgoods_31_361430_3x4.jpg"
-   }
-  },
-  {
-   "code": "361567",
-   "name": "男女適用 麻花針織毛帽ST",
-   "gender": "女裝",
-   "category": [
-    "2026秋冬系列",
-    "新價格商品",
-    "配件"
-   ],
-   "tw": {
-    "price": 190,
-    "maxPrice": 190,
-    "origin": 390,
-    "sale": {
-     "type": "discount",
-     "until": null
-    },
-    "url": "https://www.gu-global.com/tw/zh_TW/product-detail.html?productCode=u0000000053293",
-    "img": "https://www.gu-global.com/tw/hmall/test/u0000000053293/main/first/561/1.jpg"
-   },
-   "jp": {
-    "id": "E361567-000",
-    "codes": [
-     "361567"
-    ],
-    "name": "ケーブルニットボンネット",
-    "price": 590,
-    "minPrice": 590,
-    "maxPrice": 590,
-    "sale": {
-     "type": "discount"
-    },
-    "url": "https://www.gu-global.com/jp/ja/products/E361567-000/00",
-    "img": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/361567/item/goods_45_361567_3x4.jpg"
+    "url": "https://www.gu-global.com/jp/ja/products/E361327-001/00",
+    "img": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/361327001/item/jpgoods_32_361327001_3x4.jpg"
    }
   },
   {
@@ -3626,6 +3592,7 @@
    "category": [
     "外套",
     "新價格商品",
+    "零碼搶購商品",
     "聯名系列"
    ],
    "tw": {
@@ -3699,7 +3666,8 @@
    "category": [
     "襯衫・設計上衣",
     "新價格商品",
-    "2026秋冬系列"
+    "2026秋冬系列",
+    "零碼搶購商品"
    ],
    "tw": {
     "price": 390,
@@ -3974,44 +3942,6 @@
     },
     "url": "https://www.gu-global.com/jp/ja/products/E360866-000/00",
     "img": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/360866/item/goods_09_360866_3x4.jpg"
-   }
-  },
-  {
-   "code": "361776",
-   "name": "COZY MELTON麥爾登繭形雙排釦大衣CL",
-   "gender": "女裝",
-   "category": [
-    "外套",
-    "新價格商品",
-    "2026秋冬系列",
-    "零碼搶購商品",
-    "輕正裝系列"
-   ],
-   "tw": {
-    "price": 790,
-    "maxPrice": 790,
-    "origin": 1990,
-    "sale": {
-     "type": "discount",
-     "until": null
-    },
-    "url": "https://www.gu-global.com/tw/zh_TW/product-detail.html?productCode=u0000000053186",
-    "img": "https://www.gu-global.com/tw/hmall/test/u0000000053186/main/first/561/1.jpg"
-   },
-   "jp": {
-    "id": "E361776-000",
-    "codes": [
-     "361776"
-    ],
-    "name": "コージーメルトンコクーンピーコート(スーパーオーバーサイズフィット)",
-    "price": 3990,
-    "minPrice": 3990,
-    "maxPrice": 3990,
-    "sale": {
-     "type": "discount"
-    },
-    "url": "https://www.gu-global.com/jp/ja/products/E361776-000/00",
-    "img": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/361776/item/jpgoods_08_361776_3x4.jpg"
    }
   },
   {
@@ -5135,6 +5065,7 @@
     "鞋子",
     "新價格商品",
     "2026秋冬系列",
+    "零碼搶購商品",
     "輕正裝系列",
     "配件"
    ],
@@ -5173,6 +5104,7 @@
     "襯衫・設計上衣",
     "新價格商品",
     "2026秋冬系列",
+    "零碼搶購商品",
     "輕正裝系列"
    ],
    "tw": {
@@ -5268,6 +5200,42 @@
     "sale": null,
     "url": "https://www.gu-global.com/jp/ja/products/E361024-000/00",
     "img": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/361024/item/jpgoods_32_361024_3x4.jpg"
+   }
+  },
+  {
+   "code": "361550",
+   "name": "打褶錐形褲(織紋)(成套穿搭推薦)MN",
+   "gender": "女裝",
+   "category": [
+    "褲裝",
+    "新價格商品",
+    "2026秋冬系列",
+    "零碼搶購商品",
+    "輕正裝系列"
+   ],
+   "tw": {
+    "price": 390,
+    "maxPrice": 390,
+    "origin": 890,
+    "sale": {
+     "type": "discount",
+     "until": null
+    },
+    "url": "https://www.gu-global.com/tw/zh_TW/product-detail.html?productCode=u0000000052796",
+    "img": "https://www.gu-global.com/tw/hmall/test/u0000000052796/main/first/561/1.jpg"
+   },
+   "jp": {
+    "id": "E361550-000",
+    "codes": [
+     "361550"
+    ],
+    "name": "タックテーパードパンツ(ツイーディー)",
+    "price": 2990,
+    "minPrice": 2990,
+    "maxPrice": 2990,
+    "sale": null,
+    "url": "https://www.gu-global.com/jp/ja/products/E361550-000/00",
+    "img": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/361550/item/jpgoods_08_361550_3x4.jpg"
    }
   },
   {
@@ -5408,6 +5376,42 @@
    }
   },
   {
+   "code": "361455",
+   "name": "不規則百褶裙(成套穿搭推薦)CL",
+   "gender": "女裝",
+   "category": [
+    "裙裝",
+    "新價格商品",
+    "2026秋冬系列",
+    "零碼搶購商品",
+    "輕正裝系列"
+   ],
+   "tw": {
+    "price": 390,
+    "maxPrice": 390,
+    "origin": 890,
+    "sale": {
+     "type": "discount",
+     "until": null
+    },
+    "url": "https://www.gu-global.com/tw/zh_TW/product-detail.html?productCode=u0000000052747",
+    "img": "https://www.gu-global.com/tw/hmall/test/u0000000052747/main/first/561/1.jpg"
+   },
+   "jp": {
+    "id": "E361455-000",
+    "codes": [
+     "361455"
+    ],
+    "name": "ランダムプリーツスカート",
+    "price": 2990,
+    "minPrice": 1490,
+    "maxPrice": 2990,
+    "sale": null,
+    "url": "https://www.gu-global.com/jp/ja/products/E361455-000/00",
+    "img": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/361455/item/jpgoods_38_361455_3x4.jpg"
+   }
+  },
+  {
    "code": "361458",
    "name": "氣球中長裙(成套穿搭推薦)MN",
    "gender": "女裝",
@@ -5442,43 +5446,6 @@
     },
     "url": "https://www.gu-global.com/jp/ja/products/E361458-000/00",
     "img": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/361458/item/jpgoods_02_361458_3x4.jpg"
-   }
-  },
-  {
-   "code": "361554",
-   "name": "箱褶毛呢裙MN",
-   "gender": "女裝",
-   "category": [
-    "裙裝",
-    "新價格商品",
-    "2026秋冬系列",
-    "零碼搶購商品"
-   ],
-   "tw": {
-    "price": 390,
-    "maxPrice": 390,
-    "origin": 890,
-    "sale": {
-     "type": "discount",
-     "until": null
-    },
-    "url": "https://www.gu-global.com/tw/zh_TW/product-detail.html?productCode=u0000000052741",
-    "img": "https://www.gu-global.com/tw/hmall/test/u0000000052741/main/first/561/1.jpg"
-   },
-   "jp": {
-    "id": "E361554-000",
-    "codes": [
-     "361554"
-    ],
-    "name": "ボックスプリーツスカート(ツイーディー)",
-    "price": 990,
-    "minPrice": 990,
-    "maxPrice": 990,
-    "sale": {
-     "type": "discount"
-    },
-    "url": "https://www.gu-global.com/jp/ja/products/E361554-000/00",
-    "img": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/361554/item/jpgoods_08_361554_3x4.jpg"
    }
   },
   {
@@ -5624,6 +5591,7 @@
    "category": [
     "新價格商品",
     "2026秋冬系列",
+    "零碼搶購商品",
     "本季潮流推薦",
     "配件"
    ],
@@ -6131,44 +6099,6 @@
     },
     "url": "https://www.gu-global.com/jp/ja/products/E359970-000/00",
     "img": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/359970/item/goods_10_359970_3x4.jpg"
-   }
-  },
-  {
-   "code": "359821",
-   "name": "TUNIC 細肩帶長版裙擺背心",
-   "gender": "女裝",
-   "category": [
-    "襯衫・設計上衣",
-    "新價格商品",
-    "連身裙",
-    "零碼搶購商品",
-    "T恤・休閒上衣"
-   ],
-   "tw": {
-    "price": 390,
-    "maxPrice": 390,
-    "origin": 790,
-    "sale": {
-     "type": "discount",
-     "until": null
-    },
-    "url": "https://www.gu-global.com/tw/zh_TW/product-detail.html?productCode=u0000000052310",
-    "img": "https://www.gu-global.com/tw/hmall/test/u0000000052310/main/first/561/1.jpg"
-   },
-   "jp": {
-    "id": "E359821-000",
-    "codes": [
-     "359821"
-    ],
-    "name": "キャミソールチュニック",
-    "price": 990,
-    "minPrice": 990,
-    "maxPrice": 990,
-    "sale": {
-     "type": "discount"
-    },
-    "url": "https://www.gu-global.com/jp/ja/products/E359821-000/00",
-    "img": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/359821/item/goods_01_359821_3x4.jpg"
    }
   },
   {
@@ -7797,6 +7727,43 @@
    }
   },
   {
+   "code": "360835",
+   "name": "花朵緹花寬版針織上衣PF",
+   "gender": "女裝",
+   "category": [
+    "新價格商品",
+    "針織上衣・開襟外套",
+    "2026秋冬系列",
+    "零碼搶購商品"
+   ],
+   "tw": {
+    "price": 190,
+    "maxPrice": 190,
+    "origin": 990,
+    "sale": {
+     "type": "discount",
+     "until": null
+    },
+    "url": "https://www.gu-global.com/tw/zh_TW/product-detail.html?productCode=u0000000053304",
+    "img": "https://www.gu-global.com/tw/hmall/test/u0000000053304/main/first/561/1.jpg"
+   },
+   "jp": {
+    "id": "E360835-000",
+    "codes": [
+     "360835"
+    ],
+    "name": "フラワージャカードオーバーサイズニットチュニック",
+    "price": 990,
+    "minPrice": 990,
+    "maxPrice": 990,
+    "sale": {
+     "type": "discount"
+    },
+    "url": "https://www.gu-global.com/jp/ja/products/E360835-000/00",
+    "img": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/360835/item/jpgoods_69_360835_3x4.jpg"
+   }
+  },
+  {
    "code": "360839",
    "name": "花朵緹花寬版針織罩衫PF",
    "gender": "女裝",
@@ -7902,6 +7869,43 @@
     },
     "url": "https://www.gu-global.com/jp/ja/products/E361304-000/00",
     "img": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/361304/item/goods_31_361304_3x4.jpg"
+   }
+  },
+  {
+   "code": "361317",
+   "name": "Puffy蓬鬆柔軟雙色針織上衣by rokh",
+   "gender": "女裝",
+   "category": [
+    "新價格商品",
+    "針織上衣・開襟外套",
+    "聯名系列",
+    "零碼搶購商品"
+   ],
+   "tw": {
+    "price": 390,
+    "maxPrice": 390,
+    "origin": 990,
+    "sale": {
+     "type": "discount",
+     "until": null
+    },
+    "url": "https://www.gu-global.com/tw/zh_TW/product-detail.html?productCode=u0000000053240",
+    "img": "https://www.gu-global.com/tw/hmall/test/u0000000053240/main/first/561/1.jpg"
+   },
+   "jp": {
+    "id": "E361317-000",
+    "codes": [
+     "361317"
+    ],
+    "name": "パフィータッチニットカラーコンビネーションセーター by rokh",
+    "price": 1990,
+    "minPrice": 1990,
+    "maxPrice": 1990,
+    "sale": {
+     "type": "discount"
+    },
+    "url": "https://www.gu-global.com/jp/ja/products/E361317-000/00",
+    "img": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/361317/item/jpgoods_06_361317_3x4.jpg"
    }
   },
   {
@@ -8462,45 +8466,6 @@
    }
   },
   {
-   "code": "360838",
-   "name": "毛絨領開襟外套MN (可拆領)",
-   "gender": "女裝",
-   "category": [
-    "外套",
-    "新價格商品",
-    "2026秋冬系列",
-    "零碼搶購商品",
-    "針織上衣・開襟外套",
-    "輕正裝系列"
-   ],
-   "tw": {
-    "price": 390,
-    "maxPrice": 390,
-    "origin": 990,
-    "sale": {
-     "type": "discount",
-     "until": null
-    },
-    "url": "https://www.gu-global.com/tw/zh_TW/product-detail.html?productCode=u0000000053088",
-    "img": "https://www.gu-global.com/tw/hmall/test/u0000000053088/main/first/561/1.jpg"
-   },
-   "jp": {
-    "id": "E360838-000",
-    "codes": [
-     "360838"
-    ],
-    "name": "フラッフィーカラーカーディガン",
-    "price": 1490,
-    "minPrice": 1490,
-    "maxPrice": 1490,
-    "sale": {
-     "type": "discount"
-    },
-    "url": "https://www.gu-global.com/jp/ja/products/E360838-000/00",
-    "img": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/360838/item/jpgoods_30_360838_3x4.jpg"
-   }
-  },
-  {
    "code": "360882",
    "name": "保暖羅紋抓皺袖T恤(長袖)(吸濕發熱)CL",
    "gender": "女裝",
@@ -8568,42 +8533,6 @@
     },
     "url": "https://www.gu-global.com/jp/ja/products/E360897-000/00",
     "img": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/360897/item/goods_47_360897_3x4.jpg"
-   }
-  },
-  {
-   "code": "361513",
-   "name": "超寬版針織罩衫MN",
-   "gender": "女裝",
-   "category": [
-    "新價格商品",
-    "針織上衣・開襟外套",
-    "2026秋冬系列"
-   ],
-   "tw": {
-    "price": 390,
-    "maxPrice": 390,
-    "origin": 1290,
-    "sale": {
-     "type": "discount",
-     "until": null
-    },
-    "url": "https://www.gu-global.com/tw/zh_TW/product-detail.html?productCode=u0000000053086",
-    "img": "https://www.gu-global.com/tw/hmall/test/u0000000053086/main/first/561/1.jpg"
-   },
-   "jp": {
-    "id": "E361513-000",
-    "codes": [
-     "361513"
-    ],
-    "name": "スーパーオーバーサイズニットガウン",
-    "price": 1990,
-    "minPrice": 1990,
-    "maxPrice": 1990,
-    "sale": {
-     "type": "discount"
-    },
-    "url": "https://www.gu-global.com/jp/ja/products/E361513-000/00",
-    "img": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/361513/item/jpgoods_69_361513_3x4.jpg"
    }
   },
   {
@@ -12011,70 +11940,6 @@
    }
   },
   {
-   "code": "363690",
-   "name": "男女適穿 Boxy棉質T恤(長袖)UL",
-   "gender": "男裝",
-   "category": [
-    "2026秋冬系列",
-    "T恤・休閒上衣",
-    "2027春夏系列"
-   ],
-   "tw": {
-    "price": 590,
-    "maxPrice": 590,
-    "origin": null,
-    "sale": null,
-    "url": "https://www.gu-global.com/tw/zh_TW/product-detail.html?productCode=u0000000053713",
-    "img": "https://www.gu-global.com/tw/hmall/test/u0000000053713/main/first/561/1.jpg"
-   },
-   "jp": {
-    "id": "E361525-000",
-    "codes": [
-     "361525",
-     "363690"
-    ],
-    "name": "コットンボクシーT(長袖)",
-    "price": 1990,
-    "minPrice": 1990,
-    "maxPrice": 1990,
-    "sale": null,
-    "url": "https://www.gu-global.com/jp/ja/products/E361525-000/00",
-    "img": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/361525/item/jpgoods_00_361525_3x4.jpg"
-   }
-  },
-  {
-   "code": "363691",
-   "name": "男女適穿 Boxy水洗棉質T恤(長袖)UL",
-   "gender": "男裝",
-   "category": [
-    "2026秋冬系列",
-    "T恤・休閒上衣",
-    "2027春夏系列"
-   ],
-   "tw": {
-    "price": 590,
-    "maxPrice": 590,
-    "origin": null,
-    "sale": null,
-    "url": "https://www.gu-global.com/tw/zh_TW/product-detail.html?productCode=u0000000053467",
-    "img": "https://www.gu-global.com/tw/hmall/test/u0000000053467/main/first/561/1.jpg"
-   },
-   "jp": {
-    "id": "E361573-000",
-    "codes": [
-     "361573",
-     "363691"
-    ],
-    "name": "ウォッシュドコットンボクシーT(長袖)",
-    "price": 1990,
-    "minPrice": 1990,
-    "maxPrice": 1990,
-    "sale": null,
-    "url": "https://www.gu-global.com/jp/ja/products/E361573-000/00",
-    "img": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/361573/item/jpgoods_08_361573_3x4.jpg"
-   }
-  },
-  {
    "code": "361915",
    "name": "男女適穿 印花Ｔ恤Yu Osawa1",
    "gender": "男裝",
@@ -12529,6 +12394,70 @@
     "sale": null,
     "url": "https://www.gu-global.com/jp/ja/products/E360532-000/00",
     "img": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/360532/item/jpgoods_78_360532_3x4.jpg"
+   }
+  },
+  {
+   "code": "363690",
+   "name": "男女適穿 Boxy棉質T恤(長袖)UL",
+   "gender": "男裝",
+   "category": [
+    "2026秋冬系列",
+    "T恤・休閒上衣",
+    "2027春夏系列"
+   ],
+   "tw": {
+    "price": 590,
+    "maxPrice": 590,
+    "origin": null,
+    "sale": null,
+    "url": "https://www.gu-global.com/tw/zh_TW/product-detail.html?productCode=u0000000053713",
+    "img": "https://www.gu-global.com/tw/hmall/test/u0000000053713/main/first/561/1.jpg"
+   },
+   "jp": {
+    "id": "E361525-000",
+    "codes": [
+     "361525",
+     "363690"
+    ],
+    "name": "コットンボクシーT(長袖)",
+    "price": 1990,
+    "minPrice": 1990,
+    "maxPrice": 1990,
+    "sale": null,
+    "url": "https://www.gu-global.com/jp/ja/products/E361525-000/00",
+    "img": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/361525/item/jpgoods_00_361525_3x4.jpg"
+   }
+  },
+  {
+   "code": "363691",
+   "name": "男女適穿 Boxy水洗棉質T恤(長袖)UL",
+   "gender": "男裝",
+   "category": [
+    "2026秋冬系列",
+    "T恤・休閒上衣",
+    "2027春夏系列"
+   ],
+   "tw": {
+    "price": 590,
+    "maxPrice": 590,
+    "origin": null,
+    "sale": null,
+    "url": "https://www.gu-global.com/tw/zh_TW/product-detail.html?productCode=u0000000053467",
+    "img": "https://www.gu-global.com/tw/hmall/test/u0000000053467/main/first/561/1.jpg"
+   },
+   "jp": {
+    "id": "E361573-000",
+    "codes": [
+     "361573",
+     "363691"
+    ],
+    "name": "ウォッシュドコットンボクシーT(長袖)",
+    "price": 1990,
+    "minPrice": 1990,
+    "maxPrice": 1990,
+    "sale": null,
+    "url": "https://www.gu-global.com/jp/ja/products/E361573-000/00",
+    "img": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/361573/item/jpgoods_08_361573_3x4.jpg"
    }
   },
   {
@@ -14215,6 +14144,43 @@
    }
   },
   {
+   "code": "361377",
+   "name": "Fine gauge針織高領上衣(可機洗)MN(可機洗)",
+   "gender": "男裝",
+   "category": [
+    "新價格商品",
+    "2026秋冬系列",
+    "針織上衣・開襟外套",
+    "零碼搶購商品"
+   ],
+   "tw": {
+    "price": 390,
+    "maxPrice": 390,
+    "origin": 590,
+    "sale": {
+     "type": "discount",
+     "until": null
+    },
+    "url": "https://www.gu-global.com/tw/zh_TW/product-detail.html?productCode=u0000000053188",
+    "img": "https://www.gu-global.com/tw/hmall/test/u0000000053188/main/first/561/1.jpg"
+   },
+   "jp": {
+    "id": "E361377-000",
+    "codes": [
+     "361377"
+    ],
+    "name": "ファインゲージニットタートルネックセーター",
+    "price": 990,
+    "minPrice": 990,
+    "maxPrice": 990,
+    "sale": {
+     "type": "discount"
+    },
+    "url": "https://www.gu-global.com/jp/ja/products/E361377-000/00",
+    "img": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/361377/item/jpgoods_18_361377_3x4.jpg"
+   }
+  },
+  {
    "code": "361737",
    "name": "男女適用 WARM PADDED圍脖ST(防風)(防潑水)",
    "gender": "男裝",
@@ -14243,43 +14209,6 @@
     "sale": null,
     "url": "https://www.gu-global.com/jp/ja/products/E361737-000/00",
     "img": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/361737/item/goods_68_361737_3x4.jpg"
-   }
-  },
-  {
-   "code": "361753",
-   "name": "男女適穿 米蘭羅紋高領針織上衣ST",
-   "gender": "男裝",
-   "category": [
-    "新價格商品",
-    "2026秋冬系列",
-    "輕正裝系列",
-    "針織上衣・開襟外套"
-   ],
-   "tw": {
-    "price": 390,
-    "maxPrice": 390,
-    "origin": 690,
-    "sale": {
-     "type": "discount",
-     "until": null
-    },
-    "url": "https://www.gu-global.com/tw/zh_TW/product-detail.html?productCode=u0000000053299",
-    "img": "https://www.gu-global.com/tw/hmall/test/u0000000053299/main/first/561/1.jpg"
-   },
-   "jp": {
-    "id": "E361753-000",
-    "codes": [
-     "361753"
-    ],
-    "name": "ミラノリブタートルネックセーター",
-    "price": 1490,
-    "minPrice": 1490,
-    "maxPrice": 1490,
-    "sale": {
-     "type": "discount"
-    },
-    "url": "https://www.gu-global.com/jp/ja/products/E361753-000/00",
-    "img": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/361753/item/jpgoods_09_361753_3x4.jpg"
    }
   },
   {
@@ -14651,42 +14580,6 @@
    }
   },
   {
-   "code": "361575",
-   "name": "男女適穿 刷毛繭形拉鍊外套(條紋)UL",
-   "gender": "男裝",
-   "category": [
-    "外套",
-    "新價格商品",
-    "2026秋冬系列"
-   ],
-   "tw": {
-    "price": 390,
-    "maxPrice": 390,
-    "origin": 990,
-    "sale": {
-     "type": "discount",
-     "until": null
-    },
-    "url": "https://www.gu-global.com/tw/zh_TW/product-detail.html?productCode=u0000000053158",
-    "img": "https://www.gu-global.com/tw/hmall/test/u0000000053158/main/first/561/1.jpg"
-   },
-   "jp": {
-    "id": "E361575-000",
-    "codes": [
-     "361575"
-    ],
-    "name": "フリースコクーンフルジップパーカ(ボーダー)(オーバーサイズフィット)",
-    "price": 1990,
-    "minPrice": 1990,
-    "maxPrice": 1990,
-    "sale": {
-     "type": "discount"
-    },
-    "url": "https://www.gu-global.com/jp/ja/products/E361575-000/00",
-    "img": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/361575/item/jpgoods_67_361575_3x4.jpg"
-   }
-  },
-  {
    "code": "361577",
    "name": "棉質高領Boxy T恤(長袖)PF",
    "gender": "男裝",
@@ -14892,42 +14785,6 @@
     },
     "url": "https://www.gu-global.com/jp/ja/products/E360559-000/00",
     "img": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/360559/item/jpgoods_32_360559_3x4.jpg"
-   }
-  },
-  {
-   "code": "360795",
-   "name": "男女適用 毛絨五片帽CL",
-   "gender": "男裝",
-   "category": [
-    "新價格商品",
-    "2026秋冬系列",
-    "配件"
-   ],
-   "tw": {
-    "price": 190,
-    "maxPrice": 190,
-    "origin": 390,
-    "sale": {
-     "type": "discount",
-     "until": null
-    },
-    "url": "https://www.gu-global.com/tw/zh_TW/product-detail.html?productCode=u0000000053114",
-    "img": "https://www.gu-global.com/tw/hmall/test/u0000000053114/main/first/561/1.jpg"
-   },
-   "jp": {
-    "id": "E360795-000",
-    "codes": [
-     "360795"
-    ],
-    "name": "シャギージェットキャップ",
-    "price": 990,
-    "minPrice": 990,
-    "maxPrice": 990,
-    "sale": {
-     "type": "discount"
-    },
-    "url": "https://www.gu-global.com/jp/ja/products/E360795-000/00",
-    "img": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/360795/item/goods_69_360795_3x4.jpg"
    }
   },
   {
@@ -15431,7 +15288,8 @@
    "category": [
     "新價格商品",
     "2026秋冬系列",
-    "針織上衣・開襟外套"
+    "針織上衣・開襟外套",
+    "零碼搶購商品"
    ],
    "tw": {
     "price": 390,
@@ -15457,7 +15315,7 @@
      "type": "discount"
     },
     "url": "https://www.gu-global.com/jp/ja/products/E361305-000/00",
-    "img": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/361305/item/jpgoods_31_361305_3x4.jpg"
+    "img": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/361305/item/jpgoods_09_361305_3x4.jpg"
    }
   },
   {
@@ -15504,7 +15362,8 @@
     "新價格商品",
     "2026秋冬系列",
     "輕正裝系列",
-    "針織上衣・開襟外套"
+    "針織上衣・開襟外套",
+    "零碼搶購商品"
    ],
    "tw": {
     "price": 390,
@@ -16224,7 +16083,8 @@
     "2026秋冬系列",
     "休閒帽T・大學T・棉褲",
     "褲裝",
-    "本季潮流推薦"
+    "本季潮流推薦",
+    "零碼搶購商品"
    ],
    "tw": {
     "price": 590,
@@ -17289,7 +17149,7 @@
      "type": "discount"
     },
     "url": "https://www.gu-global.com/jp/ja/products/E359241-000/00",
-    "img": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/359241/item/jpgoods_03_359241_3x4.jpg"
+    "img": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/359241/item/jpgoods_30_359241_3x4.jpg"
    }
   },
   {
@@ -17299,7 +17159,8 @@
    "category": [
     "褲裝",
     "新價格商品",
-    "本季潮流推薦"
+    "本季潮流推薦",
+    "零碼搶購商品"
    ],
    "tw": {
     "price": 290,
@@ -19574,42 +19435,6 @@
    }
   },
   {
-   "code": "360627",
-   "name": "內刷毛Barrel leg錐形輕便褲UL",
-   "gender": "女童",
-   "category": [
-    "新價格商品",
-    "褲裝．裙裝",
-    "男童(男女童適穿)",
-    "2026秋冬系列",
-    "女童​"
-   ],
-   "tw": {
-    "price": 390,
-    "maxPrice": 390,
-    "origin": 590,
-    "sale": {
-     "type": "discount",
-     "until": null
-    },
-    "url": "https://www.gu-global.com/tw/zh_TW/product-detail.html?productCode=u0000000053344",
-    "img": "https://www.gu-global.com/tw/hmall/test/u0000000053344/main/first/561/1.jpg"
-   },
-   "jp": {
-    "id": "E360627-000",
-    "codes": [
-     "360627"
-    ],
-    "name": "KIDS裏フリースバレルイージーパンツ",
-    "price": 1990,
-    "minPrice": 1990,
-    "maxPrice": 1990,
-    "sale": null,
-    "url": "https://www.gu-global.com/jp/ja/products/E360627-000/00",
-    "img": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/360627/item/jpgoods_09_360627_3x4.jpg"
-   }
-  },
-  {
    "code": "360692",
    "name": "刷毛條紋拉鍊外套UL",
    "gender": "童裝",
@@ -19876,11 +19701,12 @@
    "name": "彈性刷毛家居服組(熊)CZ",
    "gender": "童裝",
    "category": [
-    "2026秋冬系列",
     "新價格商品",
+    "男童(男女童適穿)",
+    "2026秋冬系列",
+    "零碼搶購商品",
     "家居服",
-    "女童​",
-    "男童(男女童適穿)"
+    "女童​"
    ],
    "tw": {
     "price": 390,
@@ -20709,6 +20535,7 @@
    "name": "棉質家居服組(短袖)(貓)",
    "gender": "童裝",
    "category": [
+    "零碼搶購商品",
     "新價格商品",
     "家居服",
     "女童​"
@@ -20780,8 +20607,9 @@
    "category": [
     "新價格商品",
     "褲裝．裙裝",
-    "女童​",
-    "男童(男女童適穿)"
+    "男童(男女童適穿)",
+    "零碼搶購商品",
+    "女童​"
    ],
    "tw": {
     "price": 190,
@@ -22068,35 +21896,35 @@
    }
   },
   {
-   "code": "362065",
-   "name": "可機洗寬羅紋開襟外套(短袖)UL",
-   "gender": "女裝",
+   "code": "362235",
+   "name": "男女適穿 工裝教練襯衫UL",
+   "gender": "男裝",
    "category": [
+    "襯衫・設計上衣",
     "2027春夏系列",
     "新品預告",
-    "針織上衣・開襟外套",
-    "輕正裝系列"
+    "襯衫・POLO衫"
    ],
    "tw": {
-    "price": 590,
-    "maxPrice": 590,
+    "price": 790,
+    "maxPrice": 790,
     "origin": null,
     "sale": null,
-    "url": "https://www.gu-global.com/tw/zh_TW/product-detail.html?productCode=u0000000053744",
-    "img": "https://www.gu-global.com/tw/hmall/test/u0000000053744/main/first/561/1.jpg"
+    "url": "https://www.gu-global.com/tw/zh_TW/product-detail.html?productCode=u0000000053817",
+    "img": "https://www.gu-global.com/tw/hmall/test/u0000000053817/main/first/561/1.jpg"
    },
    "jp": {
-    "id": "E362065-000",
+    "id": "E362235-000",
     "codes": [
-     "362065"
+     "362235"
     ],
-    "name": "ウォッシャブルワイドリブカーディガン(半袖)",
-    "price": 1990,
-    "minPrice": 1990,
-    "maxPrice": 1990,
+    "name": "ユーティリティコーチシャツ",
+    "price": 2990,
+    "minPrice": 2990,
+    "maxPrice": 2990,
     "sale": null,
-    "url": "https://www.gu-global.com/jp/ja/products/E362065-000/00",
-    "img": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/362065/item/jpgoods_08_362065_3x4.jpg"
+    "url": "https://www.gu-global.com/jp/ja/products/E362235-000/00",
+    "img": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/362235/item/jpgoods_09_362235_3x4.jpg"
    }
   },
   {
@@ -22256,96 +22084,34 @@
    }
   },
   {
-   "code": "362432",
-   "name": "DRY工作束口褲UL",
-   "gender": "女童",
+   "code": "362448",
+   "name": "兩件式針織背心Ｔ恤組(短袖)PF",
+   "gender": "童裝",
    "category": [
     "新品預告",
-    "褲裝．裙裝",
-    "2027春夏系列"
+    "2027春夏系列",
+    "T恤・休閒上衣・針織上衣"
    ],
    "tw": {
     "price": 590,
     "maxPrice": 590,
     "origin": null,
     "sale": null,
-    "url": "https://www.gu-global.com/tw/zh_TW/product-detail.html?productCode=u0000000053762",
-    "img": "https://www.gu-global.com/tw/hmall/test/u0000000053762/main/first/561/1.jpg"
+    "url": "https://www.gu-global.com/tw/zh_TW/product-detail.html?productCode=u0000000053818",
+    "img": "https://www.gu-global.com/tw/hmall/test/u0000000053818/main/first/561/1.jpg"
    },
    "jp": {
-    "id": "E362432-000",
+    "id": "E362448-000",
     "codes": [
-     "362432"
+     "362448"
     ],
-    "name": "KIDSドライワークジョガーパンツ",
+    "name": "GIRLS2ピースニットキャミソールT(半袖)",
     "price": 1990,
     "minPrice": 1990,
     "maxPrice": 1990,
     "sale": null,
-    "url": "https://www.gu-global.com/jp/ja/products/E362432-000/00",
-    "img": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362432/item/goods_02_362432_3x4.jpg"
-   }
-  },
-  {
-   "code": "362457",
-   "name": "棉質家居服組(短袖)(兔子)CZ",
-   "gender": "童裝",
-   "category": [
-    "新品預告",
-    "家居服",
-    "2027春夏系列"
-   ],
-   "tw": {
-    "price": 390,
-    "maxPrice": 390,
-    "origin": null,
-    "sale": null,
-    "url": "https://www.gu-global.com/tw/zh_TW/product-detail.html?productCode=u0000000053756",
-    "img": "https://www.gu-global.com/tw/hmall/test/u0000000053756/main/first/561/1.jpg"
-   },
-   "jp": {
-    "id": "E362457-000",
-    "codes": [
-     "362457"
-    ],
-    "name": "GIRLSコットンラウンジセット(半袖＆ショートパンツ)(ラビット)",
-    "price": 1290,
-    "minPrice": 1290,
-    "maxPrice": 1290,
-    "sale": null,
-    "url": "https://www.gu-global.com/jp/ja/products/E362457-000/00",
-    "img": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/362457/item/jpgoods_11_362457_3x4.jpg"
-   }
-  },
-  {
-   "code": "362459",
-   "name": "棉質家居服組(短袖)(貓)CZ",
-   "gender": "童裝",
-   "category": [
-    "新品預告",
-    "家居服",
-    "2027春夏系列"
-   ],
-   "tw": {
-    "price": 390,
-    "maxPrice": 390,
-    "origin": null,
-    "sale": null,
-    "url": "https://www.gu-global.com/tw/zh_TW/product-detail.html?productCode=u0000000053748",
-    "img": "https://www.gu-global.com/tw/hmall/test/u0000000053748/main/first/561/1.jpg"
-   },
-   "jp": {
-    "id": "E362459-000",
-    "codes": [
-     "362459"
-    ],
-    "name": "GIRLSコットンラウンジセット(半袖＆ショートパンツ)(キャット)",
-    "price": 1290,
-    "minPrice": 1290,
-    "maxPrice": 1290,
-    "sale": null,
-    "url": "https://www.gu-global.com/jp/ja/products/E362459-000/00",
-    "img": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/362459/item/jpgoods_61_362459_3x4.jpg"
+    "url": "https://www.gu-global.com/jp/ja/products/E362448-000/00",
+    "img": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/362448/item/jpgoods_15_362448_3x4.jpg"
    }
   },
   {
@@ -22476,221 +22242,65 @@
    }
   },
   {
-   "code": "362615",
-   "name": "棉質家居服組(短袖)(老鷹)UL",
-   "gender": "童裝",
-   "category": [
-    "新品預告",
-    "家居服",
-    "2027春夏系列"
-   ],
-   "tw": {
-    "price": 390,
-    "maxPrice": 390,
-    "origin": null,
-    "sale": null,
-    "url": "https://www.gu-global.com/tw/zh_TW/product-detail.html?productCode=u0000000053769",
-    "img": "https://www.gu-global.com/tw/hmall/test/u0000000053769/main/first/561/1.jpg"
-   },
-   "jp": {
-    "id": "E362615-000",
-    "codes": [
-     "362615"
-    ],
-    "name": "KIDSコットンラウンジセット(半袖＆ショートパンツ)(イーグル)",
-    "price": 1290,
-    "minPrice": 1290,
-    "maxPrice": 1290,
-    "sale": null,
-    "url": "https://www.gu-global.com/jp/ja/products/E362615-000/00",
-    "img": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/362615/item/jpgoods_53_362615_3x4.jpg"
-   }
-  },
-  {
-   "code": "362616",
-   "name": "棉質家居服組(短袖)(獅子)UL",
-   "gender": "童裝",
-   "category": [
-    "新品預告",
-    "家居服",
-    "2027春夏系列"
-   ],
-   "tw": {
-    "price": 390,
-    "maxPrice": 390,
-    "origin": null,
-    "sale": null,
-    "url": "https://www.gu-global.com/tw/zh_TW/product-detail.html?productCode=u0000000053745",
-    "img": "https://www.gu-global.com/tw/hmall/test/u0000000053745/main/first/561/1.jpg"
-   },
-   "jp": {
-    "id": "E362616-000",
-    "codes": [
-     "362616"
-    ],
-    "name": "KIDSコットンラウンジセット(半袖＆ショートパンツ)(ライオン)",
-    "price": 1290,
-    "minPrice": 1290,
-    "maxPrice": 1290,
-    "sale": null,
-    "url": "https://www.gu-global.com/jp/ja/products/E362616-000/00",
-    "img": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/362616/item/jpgoods_43_362616_3x4.jpg"
-   }
-  },
-  {
-   "code": "362617",
-   "name": "棉質家居服組(短袖)(犀牛)UL",
-   "gender": "童裝",
-   "category": [
-    "新品預告",
-    "家居服",
-    "2027春夏系列"
-   ],
-   "tw": {
-    "price": 390,
-    "maxPrice": 390,
-    "origin": null,
-    "sale": null,
-    "url": "https://www.gu-global.com/tw/zh_TW/product-detail.html?productCode=u0000000053747",
-    "img": "https://www.gu-global.com/tw/hmall/test/u0000000053747/main/first/561/1.jpg"
-   },
-   "jp": {
-    "id": "E362617-000",
-    "codes": [
-     "362617"
-    ],
-    "name": "KIDSコットンラウンジセット(半袖＆ショートパンツ)(サイ)",
-    "price": 1290,
-    "minPrice": 1290,
-    "maxPrice": 1290,
-    "sale": null,
-    "url": "https://www.gu-global.com/jp/ja/products/E362617-000/00",
-    "img": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/362617/item/jpgoods_65_362617_3x4.jpg"
-   }
-  },
-  {
-   "code": "362771",
-   "name": "Balloon立領外套(防潑水)UL",
-   "gender": "女裝",
-   "category": [
-    "2027春夏系列",
-    "新品預告",
-    "外套",
-    "本季潮流推薦"
-   ],
-   "tw": {
-    "price": 990,
-    "maxPrice": 990,
-    "origin": null,
-    "sale": null,
-    "url": "https://www.gu-global.com/tw/zh_TW/product-detail.html?productCode=u0000000053764",
-    "img": "https://www.gu-global.com/tw/hmall/test/u0000000053764/main/first/561/1.jpg"
-   },
-   "jp": {
-    "id": "E362771-000",
-    "codes": [
-     "362771"
-    ],
-    "name": "スタンドカラーバルーンヘムブルゾン",
-    "price": 3990,
-    "minPrice": 3990,
-    "maxPrice": 3990,
-    "sale": null,
-    "url": "https://www.gu-global.com/jp/ja/products/E362771-000/00",
-    "img": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/362771/item/jpgoods_69_362771_3x4.jpg"
-   }
-  },
-  {
-   "code": "362931",
-   "name": "Balloon外套UL",
+   "code": "362968",
+   "name": "兩件式格紋背心T恤組(短袖)PF",
    "gender": "童裝",
    "category": [
     "新品預告",
     "2027春夏系列",
-    "外套"
-   ],
-   "tw": {
-    "price": 790,
-    "maxPrice": 790,
-    "origin": null,
-    "sale": null,
-    "url": "https://www.gu-global.com/tw/zh_TW/product-detail.html?productCode=u0000000053768",
-    "img": "https://www.gu-global.com/tw/hmall/test/u0000000053768/main/first/561/1.jpg"
-   },
-   "jp": {
-    "id": "E362931-000",
-    "codes": [
-     "362931"
-    ],
-    "name": "GIRLSワークバルーンブルゾン",
-    "price": 2990,
-    "minPrice": 2990,
-    "maxPrice": 2990,
-    "sale": null,
-    "url": "https://www.gu-global.com/jp/ja/products/E362931-000/00",
-    "img": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/362931/item/jpgoods_43_362931_3x4.jpg"
-   }
-  },
-  {
-   "code": "362999",
-   "name": "棉質家居服組(短袖)(荷葉袖)CZ",
-   "gender": "童裝",
-   "category": [
-    "新品預告",
-    "家居服",
-    "2027春夏系列"
-   ],
-   "tw": {
-    "price": 390,
-    "maxPrice": 390,
-    "origin": null,
-    "sale": null,
-    "url": "https://www.gu-global.com/tw/zh_TW/product-detail.html?productCode=u0000000053750",
-    "img": "https://www.gu-global.com/tw/hmall/test/u0000000053750/main/first/561/1.jpg"
-   },
-   "jp": {
-    "id": "E362999-000",
-    "codes": [
-     "362999"
-    ],
-    "name": "GIRLSコットンラウンジセット(半袖＆ショートパンツ)(フリル)",
-    "price": 1290,
-    "minPrice": 1290,
-    "maxPrice": 1290,
-    "sale": null,
-    "url": "https://www.gu-global.com/jp/ja/products/E362999-000/00",
-    "img": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/362999/item/jpgoods_60_362999_3x4.jpg"
-   }
-  },
-  {
-   "code": "363049",
-   "name": "輕型牛仔工作束口褲UL",
-   "gender": "女童",
-   "category": [
-    "新品預告",
-    "褲裝．裙裝",
-    "2027春夏系列"
+    "T恤・休閒上衣・針織上衣"
    ],
    "tw": {
     "price": 590,
     "maxPrice": 590,
     "origin": null,
     "sale": null,
-    "url": "https://www.gu-global.com/tw/zh_TW/product-detail.html?productCode=u0000000053759",
-    "img": "https://www.gu-global.com/tw/hmall/test/u0000000053759/main/first/561/1.jpg"
+    "url": "https://www.gu-global.com/tw/zh_TW/product-detail.html?productCode=u0000000053825",
+    "img": "https://www.gu-global.com/tw/hmall/test/u0000000053825/main/first/561/1.jpg"
    },
    "jp": {
-    "id": "E363049-000",
+    "id": "E362968-000",
     "codes": [
-     "363049"
+     "362968"
     ],
-    "name": "KIDSライトデニムワークジョガーパンツ",
+    "name": "GIRLS2ピースチェックキャミソールT(半袖)",
     "price": 1990,
     "minPrice": 1990,
     "maxPrice": 1990,
     "sale": null,
-    "url": "https://www.gu-global.com/jp/ja/products/E363049-000/00",
-    "img": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/363049/item/jpgoods_08_363049_3x4.jpg"
+    "url": "https://www.gu-global.com/jp/ja/products/E362968-000/00",
+    "img": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/362968/item/jpgoods_44_362968_3x4.jpg"
+   }
+  },
+  {
+   "code": "363004",
+   "name": "男女適穿 DRY寬版工裝褲UL",
+   "gender": "男裝",
+   "category": [
+    "褲裝",
+    "2027春夏系列",
+    "新品預告"
+   ],
+   "tw": {
+    "price": 790,
+    "maxPrice": 790,
+    "origin": null,
+    "sale": null,
+    "url": "https://www.gu-global.com/tw/zh_TW/product-detail.html?productCode=u0000000053846",
+    "img": "https://www.gu-global.com/tw/hmall/test/u0000000053846/main/first/561/1.jpg"
+   },
+   "jp": {
+    "id": "E363004-000",
+    "codes": [
+     "363004"
+    ],
+    "name": "ドライワイドユーティリティパンツ",
+    "price": 2990,
+    "minPrice": 2990,
+    "maxPrice": 2990,
+    "sale": null,
+    "url": "https://www.gu-global.com/jp/ja/products/E363004-000/00",
+    "img": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/363004/item/jpgoods_07_363004_3x4.jpg"
    }
   },
   {
@@ -22756,34 +22366,34 @@
    }
   },
   {
-   "code": "363318",
-   "name": "棉質家居服組(短袖)(熊)CZ",
+   "code": "363201",
+   "name": "兩件式蕾絲背心T恤組(短袖)PF",
    "gender": "童裝",
    "category": [
     "新品預告",
-    "家居服",
-    "2027春夏系列"
+    "2027春夏系列",
+    "T恤・休閒上衣・針織上衣"
    ],
    "tw": {
-    "price": 390,
-    "maxPrice": 390,
+    "price": 590,
+    "maxPrice": 590,
     "origin": null,
     "sale": null,
-    "url": "https://www.gu-global.com/tw/zh_TW/product-detail.html?productCode=u0000000053753",
-    "img": "https://www.gu-global.com/tw/hmall/test/u0000000053753/main/first/561/1.jpg"
+    "url": "https://www.gu-global.com/tw/zh_TW/product-detail.html?productCode=u0000000053822",
+    "img": "https://www.gu-global.com/tw/hmall/test/u0000000053822/main/first/561/1.jpg"
    },
    "jp": {
-    "id": "E363318-000",
+    "id": "E363201-000",
     "codes": [
-     "363318"
+     "363201"
     ],
-    "name": "GIRLSコットンラウンジセット(半袖＆ショートパンツ)(ベア)",
-    "price": 1290,
-    "minPrice": 1290,
-    "maxPrice": 1290,
+    "name": "GIRLS2ピースレースキャミソールT(半袖)",
+    "price": 1990,
+    "minPrice": 1990,
+    "maxPrice": 1990,
     "sale": null,
-    "url": "https://www.gu-global.com/jp/ja/products/E363318-000/00",
-    "img": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/363318/item/jpgoods_30_363318_3x4.jpg"
+    "url": "https://www.gu-global.com/jp/ja/products/E363201-000/00",
+    "img": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/363201/item/goods_01_363201_3x4.jpg"
    }
   },
   {
@@ -22815,6 +22425,38 @@
     "sale": null,
     "url": "https://www.gu-global.com/jp/ja/products/E363452-000/00",
     "img": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/363452/item/goods_34_363452_3x4.jpg"
+   }
+  },
+  {
+   "code": "362065",
+   "name": "可機洗寬羅紋開襟外套(短袖)UL",
+   "gender": "女裝",
+   "category": [
+    "2027春夏系列",
+    "新品預告",
+    "針織上衣・開襟外套",
+    "輕正裝系列"
+   ],
+   "tw": {
+    "price": 590,
+    "maxPrice": 590,
+    "origin": null,
+    "sale": null,
+    "url": "https://www.gu-global.com/tw/zh_TW/product-detail.html?productCode=u0000000053744",
+    "img": "https://www.gu-global.com/tw/hmall/test/u0000000053744/main/first/561/1.jpg"
+   },
+   "jp": {
+    "id": "E362065-000",
+    "codes": [
+     "362065"
+    ],
+    "name": "ウォッシャブルワイドリブカーディガン(半袖)",
+    "price": 1990,
+    "minPrice": 1990,
+    "maxPrice": 1990,
+    "sale": null,
+    "url": "https://www.gu-global.com/jp/ja/products/E362065-000/00",
+    "img": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/362065/item/jpgoods_08_362065_3x4.jpg"
    }
   },
   {
@@ -22915,6 +22557,99 @@
    }
   },
   {
+   "code": "362432",
+   "name": "DRY工作束口褲UL",
+   "gender": "女童",
+   "category": [
+    "新品預告",
+    "褲裝．裙裝",
+    "2027春夏系列"
+   ],
+   "tw": {
+    "price": 590,
+    "maxPrice": 590,
+    "origin": null,
+    "sale": null,
+    "url": "https://www.gu-global.com/tw/zh_TW/product-detail.html?productCode=u0000000053762",
+    "img": "https://www.gu-global.com/tw/hmall/test/u0000000053762/main/first/561/1.jpg"
+   },
+   "jp": {
+    "id": "E362432-000",
+    "codes": [
+     "362432"
+    ],
+    "name": "KIDSドライワークジョガーパンツ",
+    "price": 1990,
+    "minPrice": 1990,
+    "maxPrice": 1990,
+    "sale": null,
+    "url": "https://www.gu-global.com/jp/ja/products/E362432-000/00",
+    "img": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362432/item/goods_02_362432_3x4.jpg"
+   }
+  },
+  {
+   "code": "362457",
+   "name": "棉質家居服組(短袖)(兔子)CZ",
+   "gender": "童裝",
+   "category": [
+    "新品預告",
+    "家居服",
+    "2027春夏系列"
+   ],
+   "tw": {
+    "price": 390,
+    "maxPrice": 390,
+    "origin": null,
+    "sale": null,
+    "url": "https://www.gu-global.com/tw/zh_TW/product-detail.html?productCode=u0000000053756",
+    "img": "https://www.gu-global.com/tw/hmall/test/u0000000053756/main/first/561/1.jpg"
+   },
+   "jp": {
+    "id": "E362457-000",
+    "codes": [
+     "362457"
+    ],
+    "name": "GIRLSコットンラウンジセット(半袖＆ショートパンツ)(ラビット)",
+    "price": 1290,
+    "minPrice": 1290,
+    "maxPrice": 1290,
+    "sale": null,
+    "url": "https://www.gu-global.com/jp/ja/products/E362457-000/00",
+    "img": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/362457/item/jpgoods_11_362457_3x4.jpg"
+   }
+  },
+  {
+   "code": "362459",
+   "name": "棉質家居服組(短袖)(貓)CZ",
+   "gender": "童裝",
+   "category": [
+    "新品預告",
+    "家居服",
+    "2027春夏系列"
+   ],
+   "tw": {
+    "price": 390,
+    "maxPrice": 390,
+    "origin": null,
+    "sale": null,
+    "url": "https://www.gu-global.com/tw/zh_TW/product-detail.html?productCode=u0000000053748",
+    "img": "https://www.gu-global.com/tw/hmall/test/u0000000053748/main/first/561/1.jpg"
+   },
+   "jp": {
+    "id": "E362459-000",
+    "codes": [
+     "362459"
+    ],
+    "name": "GIRLSコットンラウンジセット(半袖＆ショートパンツ)(キャット)",
+    "price": 1290,
+    "minPrice": 1290,
+    "maxPrice": 1290,
+    "sale": null,
+    "url": "https://www.gu-global.com/jp/ja/products/E362459-000/00",
+    "img": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/362459/item/jpgoods_61_362459_3x4.jpg"
+   }
+  },
+  {
    "code": "362489",
    "name": "男女適穿 菱格壓紋夾層外套(防潑水)UL",
    "gender": "男裝",
@@ -23011,6 +22746,99 @@
    }
   },
   {
+   "code": "362615",
+   "name": "棉質家居服組(短袖)(老鷹)UL",
+   "gender": "童裝",
+   "category": [
+    "新品預告",
+    "家居服",
+    "2027春夏系列"
+   ],
+   "tw": {
+    "price": 390,
+    "maxPrice": 390,
+    "origin": null,
+    "sale": null,
+    "url": "https://www.gu-global.com/tw/zh_TW/product-detail.html?productCode=u0000000053769",
+    "img": "https://www.gu-global.com/tw/hmall/test/u0000000053769/main/first/561/1.jpg"
+   },
+   "jp": {
+    "id": "E362615-000",
+    "codes": [
+     "362615"
+    ],
+    "name": "KIDSコットンラウンジセット(半袖＆ショートパンツ)(イーグル)",
+    "price": 1290,
+    "minPrice": 1290,
+    "maxPrice": 1290,
+    "sale": null,
+    "url": "https://www.gu-global.com/jp/ja/products/E362615-000/00",
+    "img": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/362615/item/jpgoods_53_362615_3x4.jpg"
+   }
+  },
+  {
+   "code": "362616",
+   "name": "棉質家居服組(短袖)(獅子)UL",
+   "gender": "童裝",
+   "category": [
+    "新品預告",
+    "家居服",
+    "2027春夏系列"
+   ],
+   "tw": {
+    "price": 390,
+    "maxPrice": 390,
+    "origin": null,
+    "sale": null,
+    "url": "https://www.gu-global.com/tw/zh_TW/product-detail.html?productCode=u0000000053745",
+    "img": "https://www.gu-global.com/tw/hmall/test/u0000000053745/main/first/561/1.jpg"
+   },
+   "jp": {
+    "id": "E362616-000",
+    "codes": [
+     "362616"
+    ],
+    "name": "KIDSコットンラウンジセット(半袖＆ショートパンツ)(ライオン)",
+    "price": 1290,
+    "minPrice": 1290,
+    "maxPrice": 1290,
+    "sale": null,
+    "url": "https://www.gu-global.com/jp/ja/products/E362616-000/00",
+    "img": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/362616/item/jpgoods_43_362616_3x4.jpg"
+   }
+  },
+  {
+   "code": "362617",
+   "name": "棉質家居服組(短袖)(犀牛)UL",
+   "gender": "童裝",
+   "category": [
+    "新品預告",
+    "家居服",
+    "2027春夏系列"
+   ],
+   "tw": {
+    "price": 390,
+    "maxPrice": 390,
+    "origin": null,
+    "sale": null,
+    "url": "https://www.gu-global.com/tw/zh_TW/product-detail.html?productCode=u0000000053747",
+    "img": "https://www.gu-global.com/tw/hmall/test/u0000000053747/main/first/561/1.jpg"
+   },
+   "jp": {
+    "id": "E362617-000",
+    "codes": [
+     "362617"
+    ],
+    "name": "KIDSコットンラウンジセット(半袖＆ショートパンツ)(サイ)",
+    "price": 1290,
+    "minPrice": 1290,
+    "maxPrice": 1290,
+    "sale": null,
+    "url": "https://www.gu-global.com/jp/ja/products/E362617-000/00",
+    "img": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/362617/item/jpgoods_65_362617_3x4.jpg"
+   }
+  },
+  {
    "code": "362639",
    "name": "男女適穿 防風雙面外套(防風)(防潑水)ST",
    "gender": "男裝",
@@ -23043,6 +22871,69 @@
    }
   },
   {
+   "code": "362771",
+   "name": "Balloon立領外套(防潑水)UL",
+   "gender": "女裝",
+   "category": [
+    "2027春夏系列",
+    "新品預告",
+    "外套",
+    "本季潮流推薦"
+   ],
+   "tw": {
+    "price": 990,
+    "maxPrice": 990,
+    "origin": null,
+    "sale": null,
+    "url": "https://www.gu-global.com/tw/zh_TW/product-detail.html?productCode=u0000000053764",
+    "img": "https://www.gu-global.com/tw/hmall/test/u0000000053764/main/first/561/1.jpg"
+   },
+   "jp": {
+    "id": "E362771-000",
+    "codes": [
+     "362771"
+    ],
+    "name": "スタンドカラーバルーンヘムブルゾン",
+    "price": 3990,
+    "minPrice": 3990,
+    "maxPrice": 3990,
+    "sale": null,
+    "url": "https://www.gu-global.com/jp/ja/products/E362771-000/00",
+    "img": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/362771/item/jpgoods_69_362771_3x4.jpg"
+   }
+  },
+  {
+   "code": "362931",
+   "name": "Balloon外套UL",
+   "gender": "童裝",
+   "category": [
+    "新品預告",
+    "2027春夏系列",
+    "外套"
+   ],
+   "tw": {
+    "price": 790,
+    "maxPrice": 790,
+    "origin": null,
+    "sale": null,
+    "url": "https://www.gu-global.com/tw/zh_TW/product-detail.html?productCode=u0000000053768",
+    "img": "https://www.gu-global.com/tw/hmall/test/u0000000053768/main/first/561/1.jpg"
+   },
+   "jp": {
+    "id": "E362931-000",
+    "codes": [
+     "362931"
+    ],
+    "name": "GIRLSワークバルーンブルゾン",
+    "price": 2990,
+    "minPrice": 2990,
+    "maxPrice": 2990,
+    "sale": null,
+    "url": "https://www.gu-global.com/jp/ja/products/E362931-000/00",
+    "img": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/362931/item/jpgoods_43_362931_3x4.jpg"
+   }
+  },
+  {
    "code": "362975",
    "name": "男女適穿 Boxy牛仔拉鍊外套UL",
    "gender": "男裝",
@@ -23072,6 +22963,68 @@
     "sale": null,
     "url": "https://www.gu-global.com/jp/ja/products/E362975-000/00",
     "img": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/362975/item/jpgoods_64_362975_3x4.jpg"
+   }
+  },
+  {
+   "code": "362999",
+   "name": "棉質家居服組(短袖)(荷葉袖)CZ",
+   "gender": "童裝",
+   "category": [
+    "新品預告",
+    "家居服",
+    "2027春夏系列"
+   ],
+   "tw": {
+    "price": 390,
+    "maxPrice": 390,
+    "origin": null,
+    "sale": null,
+    "url": "https://www.gu-global.com/tw/zh_TW/product-detail.html?productCode=u0000000053750",
+    "img": "https://www.gu-global.com/tw/hmall/test/u0000000053750/main/first/561/1.jpg"
+   },
+   "jp": {
+    "id": "E362999-000",
+    "codes": [
+     "362999"
+    ],
+    "name": "GIRLSコットンラウンジセット(半袖＆ショートパンツ)(フリル)",
+    "price": 1290,
+    "minPrice": 1290,
+    "maxPrice": 1290,
+    "sale": null,
+    "url": "https://www.gu-global.com/jp/ja/products/E362999-000/00",
+    "img": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/362999/item/jpgoods_60_362999_3x4.jpg"
+   }
+  },
+  {
+   "code": "363049",
+   "name": "輕型牛仔工作束口褲UL",
+   "gender": "女童",
+   "category": [
+    "新品預告",
+    "褲裝．裙裝",
+    "2027春夏系列"
+   ],
+   "tw": {
+    "price": 590,
+    "maxPrice": 590,
+    "origin": null,
+    "sale": null,
+    "url": "https://www.gu-global.com/tw/zh_TW/product-detail.html?productCode=u0000000053759",
+    "img": "https://www.gu-global.com/tw/hmall/test/u0000000053759/main/first/561/1.jpg"
+   },
+   "jp": {
+    "id": "E363049-000",
+    "codes": [
+     "363049"
+    ],
+    "name": "KIDSライトデニムワークジョガーパンツ",
+    "price": 1990,
+    "minPrice": 1990,
+    "maxPrice": 1990,
+    "sale": null,
+    "url": "https://www.gu-global.com/jp/ja/products/E363049-000/00",
+    "img": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/363049/item/jpgoods_08_363049_3x4.jpg"
    }
   },
   {
@@ -23172,39 +23125,34 @@
    }
   },
   {
-   "code": "360932",
-   "name": "中筒襪(線條)ST",
-   "gender": "女裝",
+   "code": "363318",
+   "name": "棉質家居服組(短袖)(熊)CZ",
+   "gender": "童裝",
    "category": [
-    "新價格商品",
-    "2026秋冬系列",
-    "內搭・內衣內褲",
+    "新品預告",
+    "家居服",
     "2027春夏系列"
    ],
    "tw": {
-    "price": 50,
-    "maxPrice": 50,
-    "origin": 100,
-    "sale": {
-     "type": "discount",
-     "until": null
-    },
-    "url": "https://www.gu-global.com/tw/zh_TW/product-detail.html?productCode=u0000000053788",
-    "img": "https://www.gu-global.com/tw/hmall/test/u0000000053788/main/first/561/1.jpg"
+    "price": 390,
+    "maxPrice": 390,
+    "origin": null,
+    "sale": null,
+    "url": "https://www.gu-global.com/tw/zh_TW/product-detail.html?productCode=u0000000053753",
+    "img": "https://www.gu-global.com/tw/hmall/test/u0000000053753/main/first/561/1.jpg"
    },
    "jp": {
-    "id": "E360932-000",
+    "id": "E363318-000",
     "codes": [
-     "360932",
-     "362699"
+     "363318"
     ],
-    "name": "クルーソックス(ライン)",
-    "price": 290,
-    "minPrice": 290,
-    "maxPrice": 290,
+    "name": "GIRLSコットンラウンジセット(半袖＆ショートパンツ)(ベア)",
+    "price": 1290,
+    "minPrice": 1290,
+    "maxPrice": 1290,
     "sale": null,
-    "url": "https://www.gu-global.com/jp/ja/products/E360932-000/00",
-    "img": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/360932/item/goods_09_360932_3x4.jpg"
+    "url": "https://www.gu-global.com/jp/ja/products/E363318-000/00",
+    "img": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/363318/item/jpgoods_30_363318_3x4.jpg"
    }
   },
   {
@@ -23512,6 +23460,44 @@
     "sale": null,
     "url": "https://www.gu-global.com/jp/ja/products/E360655-000/00",
     "img": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/360655/item/jpgoods_18_360655_3x4.jpg"
+   }
+  },
+  {
+   "code": "360560",
+   "name": "男女適穿 PADDED夾層工裝外套UL",
+   "gender": "男裝",
+   "category": [
+    "外套",
+    "新價格商品",
+    "2026秋冬系列",
+    "零碼搶購商品",
+    "本季潮流推薦"
+   ],
+   "tw": {
+    "price": 790,
+    "maxPrice": 790,
+    "origin": 2490,
+    "sale": {
+     "type": "discount",
+     "until": null
+    },
+    "url": "https://www.gu-global.com/tw/zh_TW/product-detail.html?productCode=u0000000053371",
+    "img": "https://www.gu-global.com/tw/hmall/test/u0000000053371/main/first/561/1.jpg"
+   },
+   "jp": {
+    "id": "E360560-000",
+    "codes": [
+     "360560"
+    ],
+    "name": "パデッドN-2Bジャケット",
+    "price": 3990,
+    "minPrice": 3990,
+    "maxPrice": 3990,
+    "sale": {
+     "type": "discount"
+    },
+    "url": "https://www.gu-global.com/jp/ja/products/E360560-000/00",
+    "img": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/360560/item/jpgoods_69_360560_3x4.jpg"
    }
   },
   {
@@ -24534,44 +24520,6 @@
    }
   },
   {
-   "code": "360944",
-   "name": "羅紋長襪CZ",
-   "gender": "女裝",
-   "category": [
-    "新價格商品",
-    "2026秋冬系列",
-    "內搭・內衣內褲",
-    "2027春夏系列"
-   ],
-   "tw": {
-    "price": 50,
-    "maxPrice": 50,
-    "origin": 150,
-    "sale": {
-     "type": "discount",
-     "until": null
-    },
-    "url": "https://www.gu-global.com/tw/zh_TW/product-detail.html?productCode=u0000000053787",
-    "img": "https://www.gu-global.com/tw/hmall/test/u0000000053787/main/first/561/1.jpg"
-   },
-   "jp": {
-    "id": "E358143-000",
-    "codes": [
-     "358143",
-     "362072",
-     "360944",
-     "359179"
-    ],
-    "name": "リブハイソックス",
-    "price": 490,
-    "minPrice": 490,
-    "maxPrice": 490,
-    "sale": null,
-    "url": "https://www.gu-global.com/jp/ja/products/E358143-000/00",
-    "img": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/358143/item/goods_38_358143_3x4.jpg"
-   }
-  },
-  {
    "code": "360398",
    "name": "直筒牛仔褲CL",
    "gender": "男裝",
@@ -24607,40 +24555,6 @@
    }
   },
   {
-   "code": "358894",
-   "name": "中筒襪(粗羅紋)ST",
-   "gender": "男裝",
-   "category": [
-    "新價格商品",
-    "2026秋冬系列",
-    "內搭・內衣內褲"
-   ],
-   "tw": {
-    "price": 50,
-    "maxPrice": 50,
-    "origin": 100,
-    "sale": {
-     "type": "discount",
-     "until": null
-    },
-    "url": "https://www.gu-global.com/tw/zh_TW/product-detail.html?productCode=u0000000053688",
-    "img": "https://www.gu-global.com/tw/hmall/test/u0000000053688/main/first/561/1.jpg"
-   },
-   "jp": {
-    "id": "E358894-000",
-    "codes": [
-     "358894"
-    ],
-    "name": "ハイアンクルソックス(チャンキーリブ)",
-    "price": 290,
-    "minPrice": 290,
-    "maxPrice": 290,
-    "sale": null,
-    "url": "https://www.gu-global.com/jp/ja/products/E358894-000/00",
-    "img": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/358894/item/goods_01_358894_3x4.jpg"
-   }
-  },
-  {
    "code": "360420",
    "name": "男女適穿 寬版工作褲UL",
    "gender": "男裝",
@@ -24673,43 +24587,6 @@
     "sale": null,
     "url": "https://www.gu-global.com/jp/ja/products/E360420-000/00",
     "img": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/360420/item/jpgoods_01_360420_3x4.jpg"
-   }
-  },
-  {
-   "code": "360668",
-   "name": "橢圓扣雙面腰帶MN",
-   "gender": "女裝",
-   "category": [
-    "2027春夏系列",
-    "2026秋冬系列",
-    "輕正裝系列",
-    "配件"
-   ],
-   "tw": {
-    "price": 190,
-    "maxPrice": 190,
-    "origin": 290,
-    "sale": {
-     "type": "discount",
-     "until": null
-    },
-    "url": "https://www.gu-global.com/tw/zh_TW/product-detail.html?productCode=u0000000053646",
-    "img": "https://www.gu-global.com/tw/hmall/test/u0000000053646/main/first/561/1.jpg"
-   },
-   "jp": {
-    "id": "E359055-000",
-    "codes": [
-     "359055",
-     "362142",
-     "360668"
-    ],
-    "name": "オーバルバックルリバーシブルベルト",
-    "price": 1290,
-    "minPrice": 1290,
-    "maxPrice": 1290,
-    "sale": null,
-    "url": "https://www.gu-global.com/jp/ja/products/E359055-000/00",
-    "img": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/359055/item/goods_36_359055_3x4.jpg"
    }
   },
   {
@@ -24958,6 +24835,77 @@
     "sale": null,
     "url": "https://www.gu-global.com/jp/ja/products/E359162-000/00",
     "img": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/359162/item/goods_51_359162_3x4.jpg"
+   }
+  },
+  {
+   "code": "360666",
+   "name": "D字環腰帶UL",
+   "gender": "女裝",
+   "category": [
+    "新價格商品",
+    "2026秋冬系列",
+    "輕正裝系列",
+    "配件"
+   ],
+   "tw": {
+    "price": 190,
+    "maxPrice": 190,
+    "origin": 290,
+    "sale": {
+     "type": "discount",
+     "until": null
+    },
+    "url": "https://www.gu-global.com/tw/zh_TW/product-detail.html?productCode=u0000000053628",
+    "img": "https://www.gu-global.com/tw/hmall/test/u0000000053628/main/first/561/1.jpg"
+   },
+   "jp": {
+    "id": "E360666-000",
+    "codes": [
+     "360666"
+    ],
+    "name": "Dカンループベルト",
+    "price": 1290,
+    "minPrice": 1290,
+    "maxPrice": 1290,
+    "sale": null,
+    "url": "https://www.gu-global.com/jp/ja/products/E360666-000/00",
+    "img": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/360666/item/goods_09_360666_3x4.jpg"
+   }
+  },
+  {
+   "code": "360660",
+   "name": "雙金屬環腰帶MN",
+   "gender": "女裝",
+   "category": [
+    "新價格商品",
+    "2026秋冬系列",
+    "零碼搶購商品",
+    "2027春夏系列",
+    "配件"
+   ],
+   "tw": {
+    "price": 190,
+    "maxPrice": 190,
+    "origin": 290,
+    "sale": {
+     "type": "discount",
+     "until": null
+    },
+    "url": "https://www.gu-global.com/tw/zh_TW/product-detail.html?productCode=u0000000053629",
+    "img": "https://www.gu-global.com/tw/hmall/test/u0000000053629/main/first/561/1.jpg"
+   },
+   "jp": {
+    "id": "E360660-000",
+    "codes": [
+     "360660"
+    ],
+    "name": "ダブルメタルループベルト",
+    "price": 1290,
+    "minPrice": 990,
+    "maxPrice": 1290,
+    "sale": null,
+    "url": "https://www.gu-global.com/jp/ja/products/E360660-000/00",
+    "img": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/360660/item/goods_09_360660_3x4.jpg"
    }
   },
   {
@@ -25586,26 +25534,6 @@
     "sale": null,
     "url": "https://www.gu-global.com/jp/ja/products/E362780-000/00",
     "img": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/362780/item/jpgoods_01_362780_3x4.jpg"
-   }
-  },
-  {
-   "code": "362778",
-   "name": "ヘビーウェイトスウェットプルオーバー+OS(米国仕様)",
-   "gender": "男裝",
-   "jp": {
-    "id": "E362778-000",
-    "codes": [
-     "362778"
-    ],
-    "name": "ヘビーウェイトスウェットプルオーバー+OS(米国仕様)",
-    "price": 1490,
-    "minPrice": 1490,
-    "maxPrice": 1490,
-    "sale": {
-     "type": "discount"
-    },
-    "url": "https://www.gu-global.com/jp/ja/products/E362778-000/01",
-    "img": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362778/item/goods_55_362778_3x4.jpg"
    }
   },
   {
@@ -26770,6 +26698,26 @@
    }
   },
   {
+   "code": "361776",
+   "name": "コージーメルトンコクーンピーコート(スーパーオーバーサイズフィット)",
+   "gender": "女裝",
+   "jp": {
+    "id": "E361776-000",
+    "codes": [
+     "361776"
+    ],
+    "name": "コージーメルトンコクーンピーコート(スーパーオーバーサイズフィット)",
+    "price": 3990,
+    "minPrice": 3990,
+    "maxPrice": 3990,
+    "sale": {
+     "type": "discount"
+    },
+    "url": "https://www.gu-global.com/jp/ja/products/E361776-000/00",
+    "img": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/361776/item/jpgoods_08_361776_3x4.jpg"
+   }
+  },
+  {
    "code": "361773",
    "name": "ボックスプリーツスカート(フェイクレザー)",
    "gender": "女裝",
@@ -26805,6 +26753,26 @@
     "sale": null,
     "url": "https://www.gu-global.com/jp/ja/products/E361762-000/00",
     "img": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/361762/item/goods_03_361762_3x4.jpg"
+   }
+  },
+  {
+   "code": "361753",
+   "name": "ミラノリブタートルネックセーター",
+   "gender": "男女適穿",
+   "jp": {
+    "id": "E361753-000",
+    "codes": [
+     "361753"
+    ],
+    "name": "ミラノリブタートルネックセーター",
+    "price": 1490,
+    "minPrice": 1490,
+    "maxPrice": 1490,
+    "sale": {
+     "type": "discount"
+    },
+    "url": "https://www.gu-global.com/jp/ja/products/E361753-000/00",
+    "img": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/361753/item/jpgoods_09_361753_3x4.jpg"
    }
   },
   {
@@ -26883,6 +26851,26 @@
     },
     "url": "https://www.gu-global.com/jp/ja/products/E361722-000/00",
     "img": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/361722/item/jpgoods_08_361722_3x4.jpg"
+   }
+  },
+  {
+   "code": "361712",
+   "name": "オーバーサイズシャツ",
+   "gender": "男女適穿",
+   "jp": {
+    "id": "E361712-000",
+    "codes": [
+     "361712"
+    ],
+    "name": "オーバーサイズシャツ",
+    "price": 1290,
+    "minPrice": 1290,
+    "maxPrice": 1290,
+    "sale": {
+     "type": "discount"
+    },
+    "url": "https://www.gu-global.com/jp/ja/products/E361712-000/00",
+    "img": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/361712/item/jpgoods_09_361712_3x4.jpg"
    }
   },
   {
@@ -27400,6 +27388,26 @@
    }
   },
   {
+   "code": "361575",
+   "name": "フリースコクーンフルジップパーカ(ボーダー)(オーバーサイズフィット)",
+   "gender": "男女適穿",
+   "jp": {
+    "id": "E361575-000",
+    "codes": [
+     "361575"
+    ],
+    "name": "フリースコクーンフルジップパーカ(ボーダー)(オーバーサイズフィット)",
+    "price": 1990,
+    "minPrice": 1990,
+    "maxPrice": 1990,
+    "sale": {
+     "type": "discount"
+    },
+    "url": "https://www.gu-global.com/jp/ja/products/E361575-000/00",
+    "img": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/361575/item/jpgoods_67_361575_3x4.jpg"
+   }
+  },
+  {
    "code": "361571",
    "name": "フェイクレザースニーカー",
    "gender": "男女適穿",
@@ -27415,6 +27423,26 @@
     "sale": null,
     "url": "https://www.gu-global.com/jp/ja/products/E361571-000/00",
     "img": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/361571/item/goods_01_361571_3x4.jpg"
+   }
+  },
+  {
+   "code": "361567",
+   "name": "ケーブルニットボンネット",
+   "gender": "女裝",
+   "jp": {
+    "id": "E361567-000",
+    "codes": [
+     "361567"
+    ],
+    "name": "ケーブルニットボンネット",
+    "price": 590,
+    "minPrice": 590,
+    "maxPrice": 590,
+    "sale": {
+     "type": "discount"
+    },
+    "url": "https://www.gu-global.com/jp/ja/products/E361567-000/00",
+    "img": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/361567/item/goods_45_361567_3x4.jpg"
    }
   },
   {
@@ -27476,6 +27504,26 @@
    }
   },
   {
+   "code": "361554",
+   "name": "ボックスプリーツスカート(ツイーディー)",
+   "gender": "女裝",
+   "jp": {
+    "id": "E361554-000",
+    "codes": [
+     "361554"
+    ],
+    "name": "ボックスプリーツスカート(ツイーディー)",
+    "price": 990,
+    "minPrice": 990,
+    "maxPrice": 990,
+    "sale": {
+     "type": "discount"
+    },
+    "url": "https://www.gu-global.com/jp/ja/products/E361554-000/00",
+    "img": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/361554/item/jpgoods_08_361554_3x4.jpg"
+   }
+  },
+  {
    "code": "361553",
    "name": "タックテーパードパンツ(チェック)(丈長め)",
    "gender": "女裝",
@@ -27494,24 +27542,6 @@
    }
   },
   {
-   "code": "361552",
-   "name": "タックテーパードパンツ(ツイーディー)(丈長め)",
-   "gender": "女裝",
-   "jp": {
-    "id": "E361552-000",
-    "codes": [
-     "361552"
-    ],
-    "name": "タックテーパードパンツ(ツイーディー)(丈長め)",
-    "price": 2990,
-    "minPrice": 2990,
-    "maxPrice": 2990,
-    "sale": null,
-    "url": "https://www.gu-global.com/jp/ja/products/E361552-000/00",
-    "img": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/361552/item/jpgoods_08_361552_3x4.jpg"
-   }
-  },
-  {
    "code": "361551",
    "name": "タックテーパードパンツ(チェック)",
    "gender": "女裝",
@@ -27527,24 +27557,6 @@
     "sale": null,
     "url": "https://www.gu-global.com/jp/ja/products/E361551-000/00",
     "img": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/361551/item/jpgoods_18_361551_3x4.jpg"
-   }
-  },
-  {
-   "code": "361550",
-   "name": "タックテーパードパンツ(ツイーディー)",
-   "gender": "女裝",
-   "jp": {
-    "id": "E361550-000",
-    "codes": [
-     "361550"
-    ],
-    "name": "タックテーパードパンツ(ツイーディー)",
-    "price": 2990,
-    "minPrice": 2990,
-    "maxPrice": 2990,
-    "sale": null,
-    "url": "https://www.gu-global.com/jp/ja/products/E361550-000/00",
-    "img": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/361550/item/jpgoods_08_361550_3x4.jpg"
    }
   },
   {
@@ -27628,6 +27640,26 @@
    }
   },
   {
+   "code": "361513",
+   "name": "スーパーオーバーサイズニットガウン",
+   "gender": "女裝",
+   "jp": {
+    "id": "E361513-000",
+    "codes": [
+     "361513"
+    ],
+    "name": "スーパーオーバーサイズニットガウン",
+    "price": 1990,
+    "minPrice": 1990,
+    "maxPrice": 1990,
+    "sale": {
+     "type": "discount"
+    },
+    "url": "https://www.gu-global.com/jp/ja/products/E361513-000/00",
+    "img": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/361513/item/jpgoods_69_361513_3x4.jpg"
+   }
+  },
+  {
    "code": "361506",
    "name": "スムーススウェットハイネックT(長袖)",
    "gender": "女裝",
@@ -27668,6 +27700,26 @@
    }
   },
   {
+   "code": "361495",
+   "name": "フラッフィーボストンバッグ",
+   "gender": "女裝",
+   "jp": {
+    "id": "E361495-000",
+    "codes": [
+     "361495"
+    ],
+    "name": "フラッフィーボストンバッグ",
+    "price": 790,
+    "minPrice": 790,
+    "maxPrice": 790,
+    "sale": {
+     "type": "discount"
+    },
+    "url": "https://www.gu-global.com/jp/ja/products/E361495-000/00",
+    "img": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/361495/item/goods_30_361495_3x4.jpg"
+   }
+  },
+  {
    "code": "361488",
    "name": "ブラフィールレースジャカードタンクトップ",
    "gender": "女裝",
@@ -27705,26 +27757,6 @@
     },
     "url": "https://www.gu-global.com/jp/ja/products/E361482-000/00",
     "img": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/361482/item/jpgoods_09_361482_3x4.jpg"
-   }
-  },
-  {
-   "code": "361480",
-   "name": "ダブルブレストロングコート",
-   "gender": "女裝",
-   "jp": {
-    "id": "E361480-000",
-    "codes": [
-     "361480"
-    ],
-    "name": "ダブルブレストロングコート",
-    "price": 3990,
-    "minPrice": 3990,
-    "maxPrice": 3990,
-    "sale": {
-     "type": "discount"
-    },
-    "url": "https://www.gu-global.com/jp/ja/products/E361480-000/00",
-    "img": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/361480/item/jpgoods_69_361480_3x4.jpg"
    }
   },
   {
@@ -27783,24 +27815,6 @@
     },
     "url": "https://www.gu-global.com/jp/ja/products/E361459-000/00",
     "img": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/361459/item/jpgoods_30_361459_3x4.jpg"
-   }
-  },
-  {
-   "code": "361455",
-   "name": "ランダムプリーツスカート",
-   "gender": "女裝",
-   "jp": {
-    "id": "E361455-000",
-    "codes": [
-     "361455"
-    ],
-    "name": "ランダムプリーツスカート",
-    "price": 2990,
-    "minPrice": 1490,
-    "maxPrice": 2990,
-    "sale": null,
-    "url": "https://www.gu-global.com/jp/ja/products/E361455-000/00",
-    "img": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/361455/item/jpgoods_38_361455_3x4.jpg"
    }
   },
   {
@@ -27875,6 +27889,26 @@
     "sale": null,
     "url": "https://www.gu-global.com/jp/ja/products/E361434-000/00",
     "img": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/361434/item/jpgoods_46_361434_3x4.jpg"
+   }
+  },
+  {
+   "code": "361430",
+   "name": "フラッフィーボアCPOジャケット(オーバーサイズフィット)",
+   "gender": "男女適穿",
+   "jp": {
+    "id": "E361430-000",
+    "codes": [
+     "361430"
+    ],
+    "name": "フラッフィーボアCPOジャケット(オーバーサイズフィット)",
+    "price": 1990,
+    "minPrice": 1990,
+    "maxPrice": 1990,
+    "sale": {
+     "type": "discount"
+    },
+    "url": "https://www.gu-global.com/jp/ja/products/E361430-000/00",
+    "img": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/361430/item/jpgoods_31_361430_3x4.jpg"
    }
   },
   {
@@ -28065,26 +28099,6 @@
     },
     "url": "https://www.gu-global.com/jp/ja/products/E361386-000/00",
     "img": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/361386/item/goods_09_361386_3x4.jpg"
-   }
-  },
-  {
-   "code": "361377",
-   "name": "ファインゲージニットタートルネックセーター",
-   "gender": "男裝",
-   "jp": {
-    "id": "E361377-000",
-    "codes": [
-     "361377"
-    ],
-    "name": "ファインゲージニットタートルネックセーター",
-    "price": 990,
-    "minPrice": 990,
-    "maxPrice": 990,
-    "sale": {
-     "type": "discount"
-    },
-    "url": "https://www.gu-global.com/jp/ja/products/E361377-000/00",
-    "img": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/361377/item/jpgoods_18_361377_3x4.jpg"
    }
   },
   {
@@ -28312,6 +28326,26 @@
    }
   },
   {
+   "code": "361327",
+   "name": "パデッドキルティングブルゾン by rokh (スーパーオーバーサイズフィット)",
+   "gender": "女裝",
+   "jp": {
+    "id": "E361327-000",
+    "codes": [
+     "361327"
+    ],
+    "name": "パデッドキルティングブルゾン by rokh (スーパーオーバーサイズフィット)",
+    "price": 2990,
+    "minPrice": 2990,
+    "maxPrice": 2990,
+    "sale": {
+     "type": "discount"
+    },
+    "url": "https://www.gu-global.com/jp/ja/products/E361327-000/00",
+    "img": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/361327/item/jpgoods_57_361327_3x4.jpg"
+   }
+  },
+  {
    "code": "361318",
    "name": "ポロカーディガン by rokh",
    "gender": "女裝",
@@ -28329,26 +28363,6 @@
     },
     "url": "https://www.gu-global.com/jp/ja/products/E361318-000/00",
     "img": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/361318/item/jpgoods_69_361318_3x4.jpg"
-   }
-  },
-  {
-   "code": "361317",
-   "name": "パフィータッチニットカラーコンビネーションセーター by rokh",
-   "gender": "女裝",
-   "jp": {
-    "id": "E361317-000",
-    "codes": [
-     "361317"
-    ],
-    "name": "パフィータッチニットカラーコンビネーションセーター by rokh",
-    "price": 1990,
-    "minPrice": 1990,
-    "maxPrice": 1990,
-    "sale": {
-     "type": "discount"
-    },
-    "url": "https://www.gu-global.com/jp/ja/products/E361317-000/00",
-    "img": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/361317/item/jpgoods_06_361317_3x4.jpg"
    }
   },
   {
@@ -28744,7 +28758,7 @@
     ],
     "name": "スムーススウェット3Dバレルパンツ(丈長め)",
     "price": 2990,
-    "minPrice": 1990,
+    "minPrice": 2990,
     "maxPrice": 2990,
     "sale": null,
     "url": "https://www.gu-global.com/jp/ja/products/E361129-000/00",
@@ -29541,23 +29555,23 @@
    }
   },
   {
-   "code": "360835",
-   "name": "フラワージャカードオーバーサイズニットチュニック",
+   "code": "360838",
+   "name": "フラッフィーカラーカーディガン",
    "gender": "女裝",
    "jp": {
-    "id": "E360835-000",
+    "id": "E360838-000",
     "codes": [
-     "360835"
+     "360838"
     ],
-    "name": "フラワージャカードオーバーサイズニットチュニック",
-    "price": 990,
-    "minPrice": 990,
-    "maxPrice": 990,
+    "name": "フラッフィーカラーカーディガン",
+    "price": 1490,
+    "minPrice": 1490,
+    "maxPrice": 1490,
     "sale": {
      "type": "discount"
     },
-    "url": "https://www.gu-global.com/jp/ja/products/E360835-000/00",
-    "img": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/360835/item/jpgoods_69_360835_3x4.jpg"
+    "url": "https://www.gu-global.com/jp/ja/products/E360838-000/00",
+    "img": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/360838/item/jpgoods_30_360838_3x4.jpg"
    }
   },
   {
@@ -29998,6 +30012,24 @@
    }
   },
   {
+   "code": "360627",
+   "name": "KIDS裏フリースバレルイージーパンツ",
+   "gender": "童裝",
+   "jp": {
+    "id": "E360627-000",
+    "codes": [
+     "360627"
+    ],
+    "name": "KIDS裏フリースバレルイージーパンツ",
+    "price": 1990,
+    "minPrice": 1990,
+    "maxPrice": 1990,
+    "sale": null,
+    "url": "https://www.gu-global.com/jp/ja/products/E360627-000/00",
+    "img": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/360627/item/jpgoods_09_360627_3x4.jpg"
+   }
+  },
+  {
    "code": "360617",
    "name": "GIRLSショーツ2P(キャット)",
    "gender": "童裝",
@@ -30241,26 +30273,6 @@
     "sale": null,
     "url": "https://www.gu-global.com/jp/ja/products/E360585-000/00",
     "img": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/360585/item/goods_11_360585_3x4.jpg"
-   }
-  },
-  {
-   "code": "360560",
-   "name": "パデッドN-2Bジャケット",
-   "gender": "男女適穿",
-   "jp": {
-    "id": "E360560-000",
-    "codes": [
-     "360560"
-    ],
-    "name": "パデッドN-2Bジャケット",
-    "price": 3990,
-    "minPrice": 3990,
-    "maxPrice": 3990,
-    "sale": {
-     "type": "discount"
-    },
-    "url": "https://www.gu-global.com/jp/ja/products/E360560-000/00",
-    "img": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/360560/item/jpgoods_69_360560_3x4.jpg"
    }
   },
   {
@@ -31187,6 +31199,26 @@
    }
   },
   {
+   "code": "359821",
+   "name": "キャミソールチュニック",
+   "gender": "女裝",
+   "jp": {
+    "id": "E359821-000",
+    "codes": [
+     "359821"
+    ],
+    "name": "キャミソールチュニック",
+    "price": 990,
+    "minPrice": 990,
+    "maxPrice": 990,
+    "sale": {
+     "type": "discount"
+    },
+    "url": "https://www.gu-global.com/jp/ja/products/E359821-000/00",
+    "img": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/359821/item/goods_01_359821_3x4.jpg"
+   }
+  },
+  {
    "code": "359799",
    "name": "グラフィックT 米村知倫",
    "gender": "男女適穿",
@@ -32020,6 +32052,24 @@
     "sale": null,
     "url": "https://www.gu-global.com/jp/ja/products/E358928-000/00",
     "img": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/358928/item/goods_29_358928_3x4.jpg"
+   }
+  },
+  {
+   "code": "358894",
+   "name": "ハイアンクルソックス(チャンキーリブ)",
+   "gender": "男裝",
+   "jp": {
+    "id": "E358894-000",
+    "codes": [
+     "358894"
+    ],
+    "name": "ハイアンクルソックス(チャンキーリブ)",
+    "price": 290,
+    "minPrice": 290,
+    "maxPrice": 290,
+    "sale": null,
+    "url": "https://www.gu-global.com/jp/ja/products/E358894-000/00",
+    "img": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/358894/item/goods_01_358894_3x4.jpg"
    }
   },
   {
@@ -33705,24 +33755,6 @@
    }
   },
   {
-   "code": "363201",
-   "name": "GIRLS2ピースレースキャミソールT(半袖)",
-   "gender": "童裝",
-   "jp": {
-    "id": "E363201-000",
-    "codes": [
-     "363201"
-    ],
-    "name": "GIRLS2ピースレースキャミソールT(半袖)",
-    "price": 1990,
-    "minPrice": 1990,
-    "maxPrice": 1990,
-    "sale": null,
-    "url": "https://www.gu-global.com/jp/ja/products/E363201-000/00",
-    "img": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/363201/item/goods_01_363201_3x4.jpg"
-   }
-  },
-  {
    "code": "363181",
    "name": "ベビーシャツ(8分袖)",
    "gender": "女裝",
@@ -33849,24 +33881,6 @@
    }
   },
   {
-   "code": "363004",
-   "name": "ドライワイドユーティリティパンツ",
-   "gender": "男女適穿",
-   "jp": {
-    "id": "E363004-000",
-    "codes": [
-     "363004"
-    ],
-    "name": "ドライワイドユーティリティパンツ",
-    "price": 2990,
-    "minPrice": 2990,
-    "maxPrice": 2990,
-    "sale": null,
-    "url": "https://www.gu-global.com/jp/ja/products/E363004-000/00",
-    "img": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/363004/item/jpgoods_07_363004_3x4.jpg"
-   }
-  },
-  {
    "code": "363000",
    "name": "GIRLSブラフィールプチクロップドレイヤードタンクトップ",
    "gender": "童裝",
@@ -33882,24 +33896,6 @@
     "sale": null,
     "url": "https://www.gu-global.com/jp/ja/products/E363000-000/00",
     "img": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/363000/item/goods_03_363000_3x4.jpg"
-   }
-  },
-  {
-   "code": "362968",
-   "name": "GIRLS2ピースチェックキャミソールT(半袖)",
-   "gender": "童裝",
-   "jp": {
-    "id": "E362968-000",
-    "codes": [
-     "362968"
-    ],
-    "name": "GIRLS2ピースチェックキャミソールT(半袖)",
-    "price": 1990,
-    "minPrice": 1990,
-    "maxPrice": 1990,
-    "sale": null,
-    "url": "https://www.gu-global.com/jp/ja/products/E362968-000/00",
-    "img": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/362968/item/jpgoods_44_362968_3x4.jpg"
    }
   },
   {
@@ -34047,24 +34043,6 @@
    }
   },
   {
-   "code": "362814",
-   "name": "GIRLSライトデニムバルーンパンツ",
-   "gender": "童裝",
-   "jp": {
-    "id": "E362814-000",
-    "codes": [
-     "362814"
-    ],
-    "name": "GIRLSライトデニムバルーンパンツ",
-    "price": 1990,
-    "minPrice": 1990,
-    "maxPrice": 1990,
-    "sale": null,
-    "url": "https://www.gu-global.com/jp/ja/products/E362814-000/00",
-    "img": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/362814/item/jpgoods_06_362814_3x4.jpg"
-   }
-  },
-  {
    "code": "362782",
    "name": "サテンパジャマ(長袖)(リラックスフィット)Sanrio characters",
    "gender": "女裝",
@@ -34191,24 +34169,6 @@
    }
   },
   {
-   "code": "362448",
-   "name": "GIRLS2ピースニットキャミソールT(半袖)",
-   "gender": "童裝",
-   "jp": {
-    "id": "E362448-000",
-    "codes": [
-     "362448"
-    ],
-    "name": "GIRLS2ピースニットキャミソールT(半袖)",
-    "price": 1990,
-    "minPrice": 1990,
-    "maxPrice": 1990,
-    "sale": null,
-    "url": "https://www.gu-global.com/jp/ja/products/E362448-000/00",
-    "img": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/362448/item/jpgoods_15_362448_3x4.jpg"
-   }
-  },
-  {
    "code": "362429",
    "name": "KIDSスウェットショーツ",
    "gender": "童裝",
@@ -34260,24 +34220,6 @@
     "sale": null,
     "url": "https://www.gu-global.com/jp/ja/products/E362272-000/00",
     "img": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/362272/item/jpgoods_08_362272_3x4.jpg"
-   }
-  },
-  {
-   "code": "362235",
-   "name": "ユーティリティコーチシャツ",
-   "gender": "男女適穿",
-   "jp": {
-    "id": "E362235-000",
-    "codes": [
-     "362235"
-    ],
-    "name": "ユーティリティコーチシャツ",
-    "price": 2990,
-    "minPrice": 2990,
-    "maxPrice": 2990,
-    "sale": null,
-    "url": "https://www.gu-global.com/jp/ja/products/E362235-000/00",
-    "img": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/362235/item/jpgoods_09_362235_3x4.jpg"
    }
   },
   {
